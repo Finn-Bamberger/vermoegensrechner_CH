@@ -6,7 +6,7 @@
  "rank": 80,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-27T19:50:24Z",
+ "updated_at": "2026-11-29T00:18:59Z",
  "periodic_accs": [
   "0001035267-19-000038",
   "0001035267-19-000088",
@@ -3932,102 +3932,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001280628-25-000004",
-   "date": "2025-10-24",
-   "name": "GUTHART GARY S",
-   "role": "Executive Chair of the Board o",
-   "code": "M",
-   "shares": 36000.0,
-   "price": 109.4856,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000128062825000004/"
-  },
-  {
-   "acc": "0001280628-25-000004",
-   "date": "2025-10-24",
-   "name": "GUTHART GARY S",
-   "role": "Executive Chair of the Board o",
-   "code": "S",
-   "shares": 28800.0,
-   "price": 547.5571,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000128062825000004/"
-  },
-  {
-   "acc": "0001280628-25-000004",
-   "date": "2025-10-24",
-   "name": "GUTHART GARY S",
-   "role": "Executive Chair of the Board o",
-   "code": "S",
-   "shares": 1400.0,
-   "price": 546.3499,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000128062825000004/"
-  },
-  {
-   "acc": "0001280628-25-000004",
-   "date": "2025-10-24",
-   "name": "GUTHART GARY S",
-   "role": "Executive Chair of the Board o",
-   "code": "S",
-   "shares": 1400.0,
-   "price": 546.184,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000128062825000004/"
-  },
-  {
-   "acc": "0001277620-25-000005",
-   "date": "2025-10-24",
-   "name": "BARRATT CRAIG H",
-   "role": "Director",
-   "code": "M",
-   "shares": 2193.0,
-   "price": 71.3233,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000127762025000005/"
-  },
-  {
-   "acc": "0001277620-25-000005",
-   "date": "2025-10-24",
-   "name": "BARRATT CRAIG H",
-   "role": "Director",
-   "code": "S",
-   "shares": 2193.0,
-   "price": 548.01,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000127762025000005/"
-  },
-  {
-   "acc": "0001519593-25-000004",
-   "date": "2025-10-24",
-   "name": "Rosa David J.",
-   "role": "Chief Executive Officer (CEO)",
-   "code": "M",
-   "shares": 27000.0,
-   "price": 79.6378,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000151959325000004/"
-  },
-  {
-   "acc": "0001519593-25-000004",
-   "date": "2025-10-24",
-   "name": "Rosa David J.",
-   "role": "Chief Executive Officer (CEO)",
-   "code": "S",
-   "shares": 24500.0,
-   "price": 547.5502,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000151959325000004/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-27T19:25:17Z",
+ "updated_at": "2026-11-29T00:16:21Z",
  "periodic_accs": [
   "0001104659-14-057288",
   "0001104659-14-076813",
@@ -1685,66 +1685,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104350/"
-  },
-  {
-   "acc": "0001104659-25-102586",
-   "date": "2025-10-24",
-   "name": "WALTER LUC",
-   "role": "President, HES Division",
-   "code": "M",
-   "shares": 212800.0,
-   "price": 33.295,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102586/"
-  },
-  {
-   "acc": "0001104659-25-102586",
-   "date": "2025-10-24",
-   "name": "WALTER LUC",
-   "role": "President, HES Division",
-   "code": "S",
-   "shares": 212800.0,
-   "price": 134.6508,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102586/"
-  },
-  {
-   "acc": "0001104659-25-102586",
-   "date": "2025-10-24",
-   "name": "WALTER LUC",
-   "role": "President, HES Division",
-   "code": "M",
-   "shares": 152318.0,
-   "price": 43.25,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102586/"
-  },
-  {
-   "acc": "0001104659-25-102586",
-   "date": "2025-10-24",
-   "name": "WALTER LUC",
-   "role": "President, HES Division",
-   "code": "S",
-   "shares": 152318.0,
-   "price": 134.6508,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102586/"
-  },
-  {
-   "acc": "0001104659-25-102586",
-   "date": "2025-10-24",
-   "name": "WALTER LUC",
-   "role": "President, HES Division",
-   "code": "G",
-   "shares": 80000.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102586/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 44,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-11-27T19:23:19Z",
+ "updated_at": "2026-11-29T00:14:57Z",
  "periodic_accs": [
   "0001535527-21-000007",
   "0001535527-21-000013",
@@ -31161,126 +31161,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861025000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 538.0,
-   "price": 525.38,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 714.0,
-   "price": 526.67,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 1628.0,
-   "price": 527.41,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 501.0,
-   "price": 528.53,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 212.0,
-   "price": 529.39,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 265.0,
-   "price": 530.74,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 273.0,
-   "price": 532.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 515.0,
-   "price": 532.99,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 225.0,
-   "price": 533.89,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
-  },
-  {
-   "acc": "0001201326-25-000007",
-   "date": "2025-10-24",
-   "name": "GANDHI SAMEER K",
-   "role": "Director",
-   "code": "S",
-   "shares": 129.0,
-   "price": 534.8,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132625000007/"
   }
  ]
 }

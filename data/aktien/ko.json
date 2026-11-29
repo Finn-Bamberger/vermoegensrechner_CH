@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-28T02:06:39Z",
+ "updated_at": "2026-11-29T00:13:02Z",
  "periodic_accs": [
   "0000021344-18-000042",
   "0000021344-19-000014",
@@ -2153,54 +2153,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000079/"
-  },
-  {
-   "acc": "0000021344-25-000077",
-   "date": "2025-10-24",
-   "name": "Douglas Monica Howard",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 5435.0,
-   "price": 43.515,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000077/"
-  },
-  {
-   "acc": "0000021344-25-000077",
-   "date": "2025-10-24",
-   "name": "Douglas Monica Howard",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 8113.0,
-   "price": 40.89,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000077/"
-  },
-  {
-   "acc": "0000021344-25-000077",
-   "date": "2025-10-24",
-   "name": "Douglas Monica Howard",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 13548.0,
-   "price": 69.9339,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000077/"
-  },
-  {
-   "acc": "0000021344-25-000075",
-   "date": "2025-10-24",
-   "name": "Levchin Max R",
-   "role": "Director",
-   "code": "P",
-   "shares": 7206.0,
-   "price": 69.8706,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000075/"
   }
  ]
 }

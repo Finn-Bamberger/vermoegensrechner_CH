@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-11-27T19:20:34Z",
+ "updated_at": "2026-11-29T00:12:52Z",
  "periodic_accs": [
   "0000909832-16-000040",
   "0000909832-17-000004",
@@ -1917,30 +1917,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000146/"
-  },
-  {
-   "acc": "0000909832-25-000144",
-   "date": "2025-10-24",
-   "name": "Barbre Tiffany Marie",
-   "role": "",
-   "code": "S",
-   "shares": 1239.383,
-   "price": 934.6204,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000144/"
-  },
-  {
-   "acc": "0000909832-25-000126",
-   "date": "2025-10-24",
-   "name": "Adamo Claudine",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 2700.0,
-   "price": 935.68,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000126/"
   }
  ]
 }

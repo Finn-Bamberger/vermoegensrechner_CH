@@ -6,7 +6,7 @@
  "rank": 98,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-28T02:13:36Z",
+ "updated_at": "2026-11-29T00:21:27Z",
  "periodic_accs": [
   "0000936468-17-000014",
   "0000936468-18-000009",
@@ -1892,30 +1892,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009808/"
-  },
-  {
-   "acc": "0001225208-25-008753",
-   "date": "2025-10-24",
-   "name": "Ricciardone Maria A.",
-   "role": "VP, Treasurer & Investor Rel.",
-   "code": "M",
-   "shares": 446.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008753/"
-  },
-  {
-   "acc": "0001225208-25-008753",
-   "date": "2025-10-24",
-   "name": "Ricciardone Maria A.",
-   "role": "VP, Treasurer & Investor Rel.",
-   "code": "F",
-   "shares": 196.0,
-   "price": 485.41,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008753/"
   }
  ]
 }

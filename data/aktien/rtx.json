@@ -6,7 +6,7 @@
  "rank": 45,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-27T19:23:20Z",
+ "updated_at": "2026-11-29T00:14:57Z",
  "periodic_accs": [
   "0000101829-17-000044",
   "0000101829-18-000005",
@@ -1619,54 +1619,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008800/"
-  },
-  {
-   "acc": "0001225208-25-008756",
-   "date": "2025-10-24",
-   "name": "Atkinson Tracy A",
-   "role": "Director",
-   "code": "S",
-   "shares": 2800.0,
-   "price": 178.91,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008756/"
-  },
-  {
-   "acc": "0001225208-25-008757",
-   "date": "2025-10-24",
-   "name": "Mitchill Neil G. JR",
-   "role": "EVP, Chief Financial Officer",
-   "code": "M",
-   "shares": 8938.0,
-   "price": 82.35,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008757/"
-  },
-  {
-   "acc": "0001225208-25-008757",
-   "date": "2025-10-24",
-   "name": "Mitchill Neil G. JR",
-   "role": "EVP, Chief Financial Officer",
-   "code": "D",
-   "shares": 4089.0,
-   "price": 179.98,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008757/"
-  },
-  {
-   "acc": "0001225208-25-008757",
-   "date": "2025-10-24",
-   "name": "Mitchill Neil G. JR",
-   "role": "EVP, Chief Financial Officer",
-   "code": "S",
-   "shares": 4849.0,
-   "price": 180.146,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008757/"
   }
  ]
 }
