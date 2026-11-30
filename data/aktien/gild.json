@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-27T19:27:05Z",
+ "updated_at": "2026-11-30T04:05:08Z",
  "periodic_accs": [
   "0000882095-18-000015",
   "0000882095-18-000022",
@@ -2996,30 +2996,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864325000011/"
-  },
-  {
-   "acc": "0001860008-25-000007",
-   "date": "2025-10-25",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "M",
-   "shares": 515.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000007/"
-  },
-  {
-   "acc": "0001860008-25-000007",
-   "date": "2025-10-25",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "F",
-   "shares": 241.0,
-   "price": 120.94,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000007/"
   }
  ]
 }
