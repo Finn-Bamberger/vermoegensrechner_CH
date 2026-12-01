@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-11-28T02:05:43Z",
+ "updated_at": "2026-12-01T05:59:21Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -20,9 +20,18 @@
   "0000104169-25-000191",
   "0000104169-26-000055",
   "0000104169-26-000102",
-  "0000104169-26-000154"
+  "0000104169-26-000154",
+  "0000104169-26-000174"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-11-30",
+   "report_date": "2026-10-31",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-19",
@@ -334,28 +343,9 @@
    "items": "8.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000146/wmt-20240906.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000146/0000104169-24-000146-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2024-08-30",
-   "report_date": "2024-07-31",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/0000104169-24-000141-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-31",
-   "revenue": 134708000000,
-   "operating_income": 5778000000,
-   "net_income": 5135000000,
-   "op_cash_flow": 3924000000,
-   "capex": 2869000000,
-   "diluted_shares": 2849000000,
-   "cash": 14325000000,
-   "debt": 40849000000
-  },
   {
    "end": "2021-01-31",
    "revenue": 152079000000,
@@ -602,6 +592,17 @@
    "diluted_shares": 7978000000,
    "cash": 11529000000,
    "debt": 36462000000
+  },
+  {
+   "end": "2026-10-31",
+   "revenue": 188835000000,
+   "operating_income": 7770000000,
+   "net_income": 4945000000,
+   "op_cash_flow": 9726000000,
+   "capex": 8440000000,
+   "diluted_shares": 7952000000,
+   "cash": 13432000000,
+   "debt": 41962000000
   }
  ],
  "annual": [
@@ -717,13 +718,13 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 7933746241,
-  "as_of": "2026-08-26",
-  "filed": "2026-08-28"
+  "shares": 7918469898,
+  "as_of": "2026-11-25",
+  "filed": "2026-11-30"
  },
  "quote": {
-  "price": 133.13,
-  "date": "2026-11-27",
+  "price": 130.03,
+  "date": "2026-11-30",
   "source": "Yahoo Finance"
  },
  "insiders": [

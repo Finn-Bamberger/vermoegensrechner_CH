@@ -6,7 +6,7 @@
  "rank": 2,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0925",
- "updated_at": "2026-11-27T19:18:22Z",
+ "updated_at": "2026-12-01T05:58:20Z",
  "periodic_accs": [
   "0000320193-17-000009",
   "0000320193-17-000070",
@@ -848,11 +848,35 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 358.54,
-  "date": "2026-11-27",
+  "price": 354.0,
+  "date": "2026-11-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001140361-26-046128",
+   "date": "2026-11-27",
+   "name": "Khan Sabih",
+   "role": "COO",
+   "code": "S",
+   "shares": 55000.0,
+   "price": 356.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/"
+  },
+  {
+   "acc": "0001140361-26-046128",
+   "date": "2026-11-25",
+   "name": "Khan Sabih",
+   "role": "COO",
+   "code": "S",
+   "shares": 55000.0,
+   "price": 349.38,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/"
+  },
   {
    "acc": "0001140361-26-045775",
    "date": "2026-11-24",

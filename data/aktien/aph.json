@@ -6,7 +6,7 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-11-29T00:16:21Z",
+ "updated_at": "2026-12-01T06:08:31Z",
  "periodic_accs": [
   "0001104659-14-057288",
   "0001104659-14-076813",
@@ -829,11 +829,71 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 75.14,
-  "date": "2026-11-27",
+  "price": 79.28,
+  "date": "2026-11-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-132798",
+   "date": "2026-11-30",
+   "name": "WALTER LUC",
+   "role": "President, HES Division",
+   "code": "M",
+   "shares": 100000.0,
+   "price": 18.95,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/"
+  },
+  {
+   "acc": "0001104659-26-132798",
+   "date": "2026-11-30",
+   "name": "WALTER LUC",
+   "role": "President, HES Division",
+   "code": "S",
+   "shares": 100000.0,
+   "price": 77.6816,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/"
+  },
+  {
+   "acc": "0001104659-26-132798",
+   "date": "2026-11-27",
+   "name": "WALTER LUC",
+   "role": "President, HES Division",
+   "code": "M",
+   "shares": 291460.0,
+   "price": 18.95,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/"
+  },
+  {
+   "acc": "0001104659-26-132798",
+   "date": "2026-11-27",
+   "name": "WALTER LUC",
+   "role": "President, HES Division",
+   "code": "S",
+   "shares": 291460.0,
+   "price": 75.0382,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/"
+  },
+  {
+   "acc": "0001104659-26-132798",
+   "date": "2026-11-27",
+   "name": "WALTER LUC",
+   "role": "President, HES Division",
+   "code": "S",
+   "shares": 177000.0,
+   "price": 75.0264,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/"
+  },
   {
    "acc": "0001104659-26-121973",
    "date": "2026-11-02",

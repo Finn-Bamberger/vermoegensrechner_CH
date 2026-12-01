@@ -6,7 +6,7 @@
  "rank": 33,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1026",
- "updated_at": "2026-11-27T19:21:53Z",
+ "updated_at": "2026-12-01T06:01:29Z",
  "periodic_accs": [
   "0000006951-13-000017",
   "0000006951-13-000034",
@@ -863,8 +863,8 @@
   "filed": "2026-08-20"
  },
  "quote": {
-  "price": 322.04,
-  "date": "2026-11-27",
+  "price": 331.63,
+  "date": "2026-11-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2007,54 +2007,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025053663/"
-  },
-  {
-   "acc": "0001628280-25-046877",
-   "date": "2025-10-26",
-   "name": "DICKERSON GARY E",
-   "role": "President and CEO",
-   "code": "A",
-   "shares": 116145.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025046877/"
-  },
-  {
-   "acc": "0001628280-25-046877",
-   "date": "2025-10-26",
-   "name": "DICKERSON GARY E",
-   "role": "President and CEO",
-   "code": "F",
-   "shares": 114514.0,
-   "price": 228.75,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025046877/"
-  },
-  {
-   "acc": "0001628280-25-046876",
-   "date": "2025-10-26",
-   "name": "Raja Prabu G.",
-   "role": "President, Semi. Products Grp.",
-   "code": "A",
-   "shares": 33769.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025046876/"
-  },
-  {
-   "acc": "0001628280-25-046876",
-   "date": "2025-10-26",
-   "name": "Raja Prabu G.",
-   "role": "President, Semi. Products Grp.",
-   "code": "F",
-   "shares": 32830.0,
-   "price": 228.75,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025046876/"
   }
  ]
 }
