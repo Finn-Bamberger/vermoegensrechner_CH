@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T05:58:54Z",
+ "updated_at": "2026-12-02T01:41:48Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -740,8 +740,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 633.47,
-  "date": "2026-11-30",
+  "price": 647.97,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -7740,18 +7740,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325013997/"
-  },
-  {
-   "acc": "0000950103-25-013838",
-   "date": "2025-10-27",
-   "name": "Olivan Javier",
-   "role": "Chief Operating Officer",
-   "code": "S",
-   "shares": 517.0,
-   "price": 749.57,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325013838/"
   }
  ]
 }

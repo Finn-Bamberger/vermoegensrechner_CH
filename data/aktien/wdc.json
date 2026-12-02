@@ -6,9 +6,8 @@
  "rank": 86,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0703",
- "updated_at": "2026-12-01T06:42:09Z",
+ "updated_at": "2026-12-02T02:24:49Z",
  "periodic_accs": [
-  "0000106040-19-000009",
   "0000106040-19-000028",
   "0000106040-19-000058",
   "0000106040-19-000075",
@@ -810,11 +809,35 @@
   "filed": "2026-10-23"
  },
  "quote": {
-  "price": 321.63,
-  "date": "2026-11-30",
+  "price": 337.22,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001266824-26-000263",
+   "date": "2026-12-01",
+   "name": "Tan Irving",
+   "role": "Chief Executive Officer",
+   "code": "G",
+   "shares": 209000.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000263/"
+  },
+  {
+   "acc": "0001266824-26-000263",
+   "date": "2026-12-01",
+   "name": "Tan Irving",
+   "role": "Chief Executive Officer",
+   "code": "G",
+   "shares": 209000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000263/"
+  },
   {
    "acc": "0001266824-26-000260",
    "date": "2026-11-27",

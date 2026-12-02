@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:00:41Z",
+ "updated_at": "2026-12-02T01:43:23Z",
  "periodic_accs": [
   "0000021344-18-000042",
   "0000021344-19-000014",
@@ -805,11 +805,59 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 95.94,
-  "date": "2026-11-30",
+  "price": 93.98,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000021344-26-000179",
+   "date": "2026-11-27",
+   "name": "Braun Henrique",
+   "role": "CEO",
+   "code": "M",
+   "shares": 38387.0,
+   "price": 44.475,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/"
+  },
+  {
+   "acc": "0000021344-26-000179",
+   "date": "2026-11-27",
+   "name": "Braun Henrique",
+   "role": "CEO",
+   "code": "S",
+   "shares": 38387.0,
+   "price": 97.1277,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/"
+  },
+  {
+   "acc": "0000021344-26-000179",
+   "date": "2026-11-27",
+   "name": "Braun Henrique",
+   "role": "CEO",
+   "code": "M",
+   "shares": 55500.0,
+   "price": 40.89,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/"
+  },
+  {
+   "acc": "0000021344-26-000179",
+   "date": "2026-11-27",
+   "name": "Braun Henrique",
+   "role": "CEO",
+   "code": "S",
+   "shares": 55500.0,
+   "price": 97.3928,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/"
+  },
   {
    "acc": "0000021344-26-000177",
    "date": "2026-11-17",

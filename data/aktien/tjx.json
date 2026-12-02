@@ -6,7 +6,7 @@
  "rank": 79,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0201",
- "updated_at": "2026-12-01T06:34:25Z",
+ "updated_at": "2026-12-02T02:17:00Z",
  "periodic_accs": [
   "0000109198-20-000004",
   "0000109198-20-000007",
@@ -35,6 +35,7 @@
   "0000109198-26-000008",
   "0000109198-26-000034",
   "0000109198-26-000048",
+  "0000109198-26-000062",
   "0001193125-13-138497",
   "0001193125-13-243027",
   "0001193125-13-353659",
@@ -65,6 +66,14 @@
   "0001628280-19-014690"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-01",
+   "report_date": "2026-10-31",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/0000109198-26-000062-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-18",
@@ -376,29 +385,9 @@
    "items": "",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919823000031/tjx-20230429.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919823000031/0000109198-23-000031-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2023-05-17",
-   "report_date": "2023-05-17",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/109198/000115752323000869/a53401711.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/109198/000115752323000869/0001157523-23-000869-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-31",
-   "revenue": 10117289000,
-   "net_income": 866656000,
-   "op_cash_flow": 4079985000,
-   "gross_profit": 3055004000,
-   "capex": 123694000,
-   "sbc": 31262000,
-   "diluted_shares": 1214195000,
-   "cash": 10581993000,
-   "debt": 5447208000
-  },
   {
    "end": "2021-01-30",
    "revenue": 10943210000,
@@ -646,6 +635,17 @@
    "diluted_shares": 1117000000,
    "cash": 6004000000,
    "debt": 1871000000
+  },
+  {
+   "end": "2026-10-31",
+   "revenue": 15952000000,
+   "net_income": 1543000000,
+   "op_cash_flow": 1697000000,
+   "capex": 563000000,
+   "sbc": 69000000,
+   "diluted_shares": 1109000000,
+   "cash": 4610000000,
+   "debt": 1872000000
   }
  ],
  "annual": [
@@ -767,13 +767,13 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 1099974061,
-  "as_of": "2026-08-21",
-  "filed": "2026-08-28"
+  "shares": 1094143141,
+  "as_of": "2026-11-20",
+  "filed": "2026-12-01"
  },
  "quote": {
-  "price": 138.75,
-  "date": "2026-11-30",
+  "price": 136.33,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [

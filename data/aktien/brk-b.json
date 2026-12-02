@@ -6,7 +6,7 @@
  "rank": 10,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T05:59:07Z",
+ "updated_at": "2026-12-02T01:42:02Z",
  "periodic_accs": [
   "0000950123-19-009995",
   "0000950170-22-022287",
@@ -621,8 +621,8 @@
   "filed": "2011-05-06"
  },
  "quote": {
-  "price": 574.12,
-  "date": "2026-11-30",
+  "price": 573.72,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1777,18 +1777,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525267252/"
-  },
-  {
-   "acc": "0001193125-25-256858",
-   "date": "2025-10-27",
-   "name": "BERKSHIRE HATHAWAY INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 401514.0,
-   "price": 135.3558,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525256858/"
   }
  ]
 }

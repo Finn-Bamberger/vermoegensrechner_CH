@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-01T06:03:38Z",
+ "updated_at": "2026-12-02T01:46:22Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -29,9 +29,26 @@
   "0001835632-25-000197",
   "0001835632-26-000011",
   "0001835632-26-000019",
-  "0001835632-26-000025"
+  "0001835632-26-000025",
+  "0001835632-26-000034"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-01",
+   "report_date": "2026-10-31",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm"
+  },
+  {
+   "form": "8-K",
+   "date": "2026-12-01",
+   "report_date": "2026-12-01",
+   "items": "2.02,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-12",
@@ -335,36 +352,9 @@
    "items": "",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000117/mrvl-20250503.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000117/0001835632-25-000117-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2025-05-29",
-   "report_date": "2025-05-29",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000115/mrvl-20250529.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000115/0001835632-25-000115-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2025-05-06",
-   "report_date": "2025-05-06",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525113881/d920821d8k.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525113881/0001193125-25-113881-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-31",
-   "revenue": 750143000,
-   "operating_income": -9390000,
-   "net_income": -22908000,
-   "op_cash_flow": 257534000,
-   "gross_profit": 381060000,
-   "capex": 35359000,
-   "sbc": 59787000,
-   "diluted_shares": 670487000
-  },
   {
    "end": "2021-01-30",
    "revenue": 797819000,
@@ -657,6 +647,19 @@
    "diluted_shares": 921200000,
    "cash": 3932800000,
    "debt": 4962900000
+  },
+  {
+   "end": "2026-10-31",
+   "revenue": 3155200000,
+   "operating_income": 643900000,
+   "net_income": 693100000,
+   "op_cash_flow": 775500000,
+   "gross_profit": 1667300000,
+   "capex": 181500000,
+   "sbc": 299400000,
+   "diluted_shares": 922300000,
+   "cash": 3922000000,
+   "debt": 4964700000
   }
  ],
  "annual": [
@@ -751,13 +754,13 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 876900000,
-  "as_of": "2026-08-21",
-  "filed": "2026-08-28"
+  "shares": 878200000,
+  "as_of": "2026-11-24",
+  "filed": "2026-12-01"
  },
  "quote": {
-  "price": 144.93,
-  "date": "2026-11-30",
+  "price": 153.67,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [

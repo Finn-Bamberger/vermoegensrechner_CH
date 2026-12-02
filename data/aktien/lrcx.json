@@ -6,7 +6,7 @@
  "rank": 31,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0627",
- "updated_at": "2026-12-01T06:01:26Z",
+ "updated_at": "2026-12-02T01:44:10Z",
  "periodic_accs": [
   "0000707549-16-000014",
   "0000707549-16-000050",
@@ -809,8 +809,8 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 198.08,
-  "date": "2026-11-30",
+  "price": 207.14,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2757,42 +2757,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000196546225000003/"
-  },
-  {
-   "acc": "0001642415-25-000005",
-   "date": "2025-10-27",
-   "name": "Harter Ava",
-   "role": "Chief Legal Officer",
-   "code": "S",
-   "shares": 3000.0,
-   "price": 157.48,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000164241525000005/"
-  },
-  {
-   "acc": "0001642415-25-000005",
-   "date": "2025-10-27",
-   "name": "Harter Ava",
-   "role": "Chief Legal Officer",
-   "code": "M",
-   "shares": 6010.0,
-   "price": 77.039,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000164241525000005/"
-  },
-  {
-   "acc": "0001642415-25-000005",
-   "date": "2025-10-27",
-   "name": "Harter Ava",
-   "role": "Chief Legal Officer",
-   "code": "S",
-   "shares": 6010.0,
-   "price": 157.46,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000164241525000005/"
   }
  ]
 }

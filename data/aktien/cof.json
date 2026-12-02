@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:58:09Z",
+ "updated_at": "2026-12-02T02:41:15Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -664,8 +664,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 183.87,
-  "date": "2026-11-30",
+  "price": 182.54,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3176,114 +3176,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "M",
-   "shares": 53486.0,
-   "price": 63.73,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 12768.0,
-   "price": 224.53,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 17167.0,
-   "price": 225.39,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 21429.0,
-   "price": 226.43,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 2122.0,
-   "price": 227.42,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 12674.0,
-   "price": 224.56,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 15837.0,
-   "price": 225.43,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 19466.0,
-   "price": 226.43,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
-  },
-  {
-   "acc": "0001238032-25-000006",
-   "date": "2025-10-27",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 2023.0,
-   "price": 227.42,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000006/"
   }
  ]
 }

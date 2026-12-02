@@ -6,7 +6,7 @@
  "rank": 4,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-01T05:58:32Z",
+ "updated_at": "2026-12-02T01:41:24Z",
  "periodic_accs": [
   "0000950170-23-014423",
   "0000950170-23-035122",
@@ -835,11 +835,35 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 487.2,
-  "date": "2026-11-30",
+  "price": 475.46,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000789019-26-000240",
+   "date": "2026-11-30",
+   "name": "Jolla Alice L.",
+   "role": "Chief Accounting Officer",
+   "code": "F",
+   "shares": 442.395,
+   "price": 492.85,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/"
+  },
+  {
+   "acc": "0000789019-26-000239",
+   "date": "2026-11-30",
+   "name": "Coleman Amy",
+   "role": "EVP, Chief Human Resources Off",
+   "code": "F",
+   "shares": 449.257,
+   "price": 492.85,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/"
+  },
   {
    "acc": "0000789019-26-000236",
    "date": "2026-11-16",

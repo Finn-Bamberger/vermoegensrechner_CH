@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-01T05:58:18Z",
+ "updated_at": "2026-12-02T01:41:14Z",
  "periodic_accs": [
   "0001045810-20-000189",
   "0001045810-21-000010",
@@ -821,8 +821,8 @@
   "filed": "2026-08-26"
  },
  "quote": {
-  "price": 152.55,
-  "date": "2026-11-30",
+  "price": 156.67,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4278,54 +4278,6 @@
    "code": "S",
    "shares": 500.0,
    "price": 202.6359,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000054/"
-  },
-  {
-   "acc": "0001197649-25-000054",
-   "date": "2025-10-27",
-   "name": "HUANG JEN HSUN",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 1029.0,
-   "price": 189.1441,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000054/"
-  },
-  {
-   "acc": "0001197649-25-000054",
-   "date": "2025-10-27",
-   "name": "HUANG JEN HSUN",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 7966.0,
-   "price": 190.2997,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000054/"
-  },
-  {
-   "acc": "0001197649-25-000054",
-   "date": "2025-10-27",
-   "name": "HUANG JEN HSUN",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 15825.0,
-   "price": 191.0344,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000054/"
-  },
-  {
-   "acc": "0001197649-25-000054",
-   "date": "2025-10-27",
-   "name": "HUANG JEN HSUN",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 180.0,
-   "price": 191.7022,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000054/"

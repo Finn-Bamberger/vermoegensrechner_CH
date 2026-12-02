@@ -6,7 +6,7 @@
  "rank": 43,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:02:33Z",
+ "updated_at": "2026-12-02T01:45:19Z",
  "periodic_accs": [
   "0000886982-26-000091",
   "0000886982-26-000118",
@@ -528,11 +528,35 @@
   "filed": "2026-11-02"
  },
  "quote": {
-  "price": 830.53,
-  "date": "2026-11-30",
+  "price": 849.02,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001910388-26-000018",
+   "date": "2026-11-27",
+   "name": "LESLIE ERICKA T",
+   "role": "Chief Administrative Officer",
+   "code": "S",
+   "shares": 279.0,
+   "price": 812.28,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/"
+  },
+  {
+   "acc": "0001910388-26-000018",
+   "date": "2026-11-27",
+   "name": "LESLIE ERICKA T",
+   "role": "Chief Administrative Officer",
+   "code": "S",
+   "shares": 21.0,
+   "price": 812.88,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/"
+  },
   {
    "acc": "0001910388-26-000015",
    "date": "2026-10-28",

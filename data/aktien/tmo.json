@@ -6,7 +6,7 @@
  "rank": 47,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:03:01Z",
+ "updated_at": "2026-12-02T01:45:48Z",
  "periodic_accs": [
   "0000097745-19-000049",
   "0000097745-20-000009",
@@ -764,8 +764,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 687.9,
-  "date": "2026-11-30",
+  "price": 676.96,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3744,150 +3744,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000161/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "M",
-   "shares": 7250.0,
-   "price": 253.99,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 109.0,
-   "price": 561.68,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 241.0,
-   "price": 562.63,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 1193.0,
-   "price": 563.72,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 2513.0,
-   "price": 564.44,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 937.0,
-   "price": 565.47,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 181.0,
-   "price": 566.47,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 141.0,
-   "price": 567.57,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 189.0,
-   "price": 568.98,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 670.0,
-   "price": 569.93,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 728.0,
-   "price": 570.91,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
-  },
-  {
-   "acc": "0000097745-25-000152",
-   "date": "2025-10-27",
-   "name": "CASPER MARC N",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 348.0,
-   "price": 571.99,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000152/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 45,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:02:47Z",
+ "updated_at": "2026-12-02T01:45:34Z",
  "periodic_accs": [
   "0000101829-17-000044",
   "0000101829-18-000005",
@@ -775,8 +775,8 @@
   "filed": "2026-10-20"
  },
  "quote": {
-  "price": 199.02,
-  "date": "2026-11-30",
+  "price": 200.21,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1583,42 +1583,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520826001618/"
-  },
-  {
-   "acc": "0001225208-25-008800",
-   "date": "2025-10-27",
-   "name": "Calio Christopher T.",
-   "role": "Chairman, President and CEO",
-   "code": "M",
-   "shares": 8938.0,
-   "price": 82.35,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008800/"
-  },
-  {
-   "acc": "0001225208-25-008800",
-   "date": "2025-10-27",
-   "name": "Calio Christopher T.",
-   "role": "Chairman, President and CEO",
-   "code": "D",
-   "shares": 4125.0,
-   "price": 178.4,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008800/"
-  },
-  {
-   "acc": "0001225208-25-008800",
-   "date": "2025-10-27",
-   "name": "Calio Christopher T.",
-   "role": "Chairman, President and CEO",
-   "code": "S",
-   "shares": 4813.0,
-   "price": 178.325,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/101829/000122520825008800/"
   }
  ]
 }

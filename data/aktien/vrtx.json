@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:47:52Z",
+ "updated_at": "2026-12-02T02:30:47Z",
  "periodic_accs": [
   "0000875320-20-000030",
   "0000875320-20-000043",
@@ -772,11 +772,35 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 517.73,
-  "date": "2026-11-30",
+  "price": 519.73,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000875320-26-000303",
+   "date": "2026-11-27",
+   "name": "Garber Alan M",
+   "role": "Director",
+   "code": "M",
+   "shares": 5320.0,
+   "price": 125.11,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/"
+  },
+  {
+   "acc": "0000875320-26-000303",
+   "date": "2026-11-27",
+   "name": "Garber Alan M",
+   "role": "Director",
+   "code": "S",
+   "shares": 1291.0,
+   "price": 517.09,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/"
+  },
   {
    "acc": "0000875320-26-000301",
    "date": "2026-11-25",

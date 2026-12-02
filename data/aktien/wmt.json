@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-01T05:59:21Z",
+ "updated_at": "2026-12-02T01:42:16Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -723,11 +723,23 @@
   "filed": "2026-11-30"
  },
  "quote": {
-  "price": 130.03,
-  "date": "2026-11-30",
+  "price": 127.35,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001781198-26-000010",
+   "date": "2026-11-27",
+   "name": "Kumar Suresh",
+   "role": "Chief Technology Officer",
+   "code": "S",
+   "shares": 33268.0,
+   "price": 131.86,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/"
+  },
   {
    "acc": "0002110643-26-000023",
    "date": "2026-11-24",

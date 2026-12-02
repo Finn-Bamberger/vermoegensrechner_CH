@@ -6,7 +6,7 @@
  "rank": 87,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-01T06:43:24Z",
+ "updated_at": "2026-12-02T02:26:13Z",
  "periodic_accs": [
   "0001174947-18-000697",
   "0001262039-18-000009",
@@ -801,11 +801,23 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 144.42,
-  "date": "2026-11-30",
+  "price": 145.5,
+  "date": "2026-12-01",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001821008-26-000009",
+   "date": "2026-11-30",
+   "name": "Napolitano Janet",
+   "role": "Director",
+   "code": "S",
+   "shares": 665.0,
+   "price": 141.7,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000182100826000009/"
+  },
   {
    "acc": "0001475587-26-000017",
    "date": "2026-11-20",
