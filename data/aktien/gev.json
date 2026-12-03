@@ -6,7 +6,7 @@
  "rank": 46,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:45:43Z",
+ "updated_at": "2026-12-02T23:47:25Z",
  "periodic_accs": [
   "0001996810-24-000008",
   "0001996810-24-000067",
@@ -466,11 +466,59 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 802.72,
-  "date": "2026-12-01",
+  "price": 819.28,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001831149-26-000004",
+   "date": "2026-12-01",
+   "name": "Koziner Pablo M.",
+   "role": "Chief Com. & Opp. Officer",
+   "code": "M",
+   "shares": 3547.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000183114926000004/"
+  },
+  {
+   "acc": "0001831149-26-000004",
+   "date": "2026-12-01",
+   "name": "Koziner Pablo M.",
+   "role": "Chief Com. & Opp. Officer",
+   "code": "F",
+   "shares": 1396.0,
+   "price": 776.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000183114926000004/"
+  },
+  {
+   "acc": "0001551256-26-000005",
+   "date": "2026-12-01",
+   "name": "Parks Kenneth Scott",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 17730.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000155125626000005/"
+  },
+  {
+   "acc": "0001551256-26-000005",
+   "date": "2026-12-01",
+   "name": "Parks Kenneth Scott",
+   "role": "Chief Financial Officer",
+   "code": "F",
+   "shares": 8573.0,
+   "price": 776.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000155125626000005/"
+  },
   {
    "acc": "0001763642-26-000005",
    "date": "2026-11-23",

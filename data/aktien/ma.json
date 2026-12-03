@@ -6,7 +6,7 @@
  "rank": 19,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:42:51Z",
+ "updated_at": "2026-12-02T23:45:01Z",
  "periodic_accs": [
   "0001141391-19-000076",
   "0001141391-19-000128",
@@ -774,11 +774,23 @@
   "filed": "2010-11-02"
  },
  "quote": {
-  "price": 661.42,
-  "date": "2026-12-01",
+  "price": 672.19,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001141391-26-000128",
+   "date": "2026-12-01",
+   "name": "Kramer Jill",
+   "role": "Chief Mktg & Comms Officer",
+   "code": "F",
+   "shares": 2142.0,
+   "price": 663.29,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000128/"
+  },
   {
    "acc": "0001141391-26-000126",
    "date": "2026-11-02",

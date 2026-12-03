@@ -6,7 +6,7 @@
  "rank": 11,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:42:05Z",
+ "updated_at": "2026-12-02T23:44:18Z",
  "periodic_accs": [
   "0000059478-22-000068",
   "0000059478-22-000133",
@@ -730,11 +730,35 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 1376.94,
-  "date": "2026-12-01",
+  "price": 1410.55,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001724605-26-000009",
+   "date": "2026-12-01",
+   "name": "Ho Carole",
+   "role": "EVP & Pres, Lilly Neuroscience",
+   "code": "M",
+   "shares": 904.631,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000172460526000009/"
+  },
+  {
+   "acc": "0001724605-26-000009",
+   "date": "2026-12-01",
+   "name": "Ho Carole",
+   "role": "EVP & Pres, Lilly Neuroscience",
+   "code": "F",
+   "shares": 332.445,
+   "price": 1394.32,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000172460526000009/"
+  },
   {
    "acc": "0000059478-26-000120",
    "date": "2026-11-16",

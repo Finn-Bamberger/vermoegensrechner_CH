@@ -6,7 +6,7 @@
  "rank": 80,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T02:18:03Z",
+ "updated_at": "2026-12-03T00:12:13Z",
  "periodic_accs": [
   "0001035267-19-000038",
   "0001035267-19-000088",
@@ -808,8 +808,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 416.49,
-  "date": "2026-12-01",
+  "price": 420.49,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3857,78 +3857,6 @@
    "code": "S",
    "shares": 125.0,
    "price": 543.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "M",
-   "shares": 5030.0,
-   "price": 242.3367,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "S",
-   "shares": 5030.0,
-   "price": 548.4254,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "M",
-   "shares": 1153.0,
-   "price": 229.39,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "S",
-   "shares": 1153.0,
-   "price": 548.4254,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "M",
-   "shares": 1379.0,
-   "price": 208.9,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-28",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "S",
-   "shares": 1379.0,
-   "price": 548.4254,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"

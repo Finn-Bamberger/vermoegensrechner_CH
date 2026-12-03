@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:55:20Z",
+ "updated_at": "2026-12-02T23:49:53Z",
  "periodic_accs": [
   "0000882095-18-000015",
   "0000882095-18-000022",
@@ -784,11 +784,47 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 174.36,
-  "date": "2026-12-01",
+  "price": 174.21,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001638643-26-000042",
+   "date": "2026-12-01",
+   "name": "O'Day Daniel Patrick",
+   "role": "Chairman & CEO",
+   "code": "S",
+   "shares": 7704.0,
+   "price": 174.2652,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864326000042/"
+  },
+  {
+   "acc": "0001638643-26-000042",
+   "date": "2026-12-01",
+   "name": "O'Day Daniel Patrick",
+   "role": "Chairman & CEO",
+   "code": "S",
+   "shares": 7196.0,
+   "price": 174.9164,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864326000042/"
+  },
+  {
+   "acc": "0001638643-26-000042",
+   "date": "2026-12-01",
+   "name": "O'Day Daniel Patrick",
+   "role": "Chairman & CEO",
+   "code": "S",
+   "shares": 100.0,
+   "price": 175.69,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864326000042/"
+  },
   {
    "acc": "0001782135-26-000037",
    "date": "2026-11-16",

@@ -6,7 +6,7 @@
  "rank": 30,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:43:59Z",
+ "updated_at": "2026-12-02T23:45:59Z",
  "periodic_accs": [
   "0000070858-26-000157",
   "0000070858-26-000249",
@@ -449,11 +449,35 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 48.7,
-  "date": "2026-12-01",
+  "price": 48.5,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000070858-26-000611",
+   "date": "2026-11-30",
+   "name": "Okpara Johnbull",
+   "role": "Chief Accounting Officer",
+   "code": "M",
+   "shares": 26784.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000611/"
+  },
+  {
+   "acc": "0000070858-26-000611",
+   "date": "2026-11-30",
+   "name": "Okpara Johnbull",
+   "role": "Chief Accounting Officer",
+   "code": "F",
+   "shares": 13674.0,
+   "price": 48.64,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000611/"
+  },
   {
    "acc": "0000070858-26-000609",
    "date": "2026-11-23",

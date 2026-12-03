@@ -6,7 +6,7 @@
  "rank": 93,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T02:32:54Z",
+ "updated_at": "2026-12-03T00:27:16Z",
  "periodic_accs": [
   "0000080661-22-000071",
   "0000080661-22-000080",
@@ -675,11 +675,35 @@
   "filed": "2026-11-02"
  },
  "quote": {
-  "price": 226.57,
-  "date": "2026-12-01",
+  "price": 229.37,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000080661-26-000390",
+   "date": "2026-11-30",
+   "name": "Clawson William L. II",
+   "role": "Chief Human Resources Officer",
+   "code": "S",
+   "shares": 2733.0,
+   "price": 236.22,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000390/"
+  },
+  {
+   "acc": "0000080661-26-000388",
+   "date": "2026-11-30",
+   "name": "Bauer Jonathan S.",
+   "role": "Chief Investment Officer",
+   "code": "G",
+   "shares": 475.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000388/"
+  },
   {
    "acc": "0000080661-26-000386",
    "date": "2026-11-20",

@@ -6,7 +6,7 @@
  "rank": 78,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T02:15:42Z",
+ "updated_at": "2026-12-03T00:09:56Z",
  "periodic_accs": [
   "0000732717-22-000093",
   "0000732717-22-000102",
@@ -702,11 +702,59 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 22.77,
-  "date": "2026-12-01",
+  "price": 23.05,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000732717-26-000422",
+   "date": "2026-11-30",
+   "name": "Sabrina Sanders S",
+   "role": "SVP-ChiefActngOfcr&Controller",
+   "code": "A",
+   "shares": 227.274,
+   "price": 23.1,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000422/"
+  },
+  {
+   "acc": "0000732717-26-000421",
+   "date": "2026-11-30",
+   "name": "McElfresh Jeffery S.",
+   "role": "Chief Operating Officer",
+   "code": "A",
+   "shares": 541.124,
+   "price": 23.1,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000421/"
+  },
+  {
+   "acc": "0000732717-26-000420",
+   "date": "2026-11-30",
+   "name": "Lee Lori M",
+   "role": "Global Mktg Ofr & SEVP Intl",
+   "code": "A",
+   "shares": 389.612,
+   "price": 23.1,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000420/"
+  },
+  {
+   "acc": "0000732717-26-000419",
+   "date": "2026-11-30",
+   "name": "Desroches Pascal",
+   "role": "Sr. Exec VP and CFO",
+   "code": "A",
+   "shares": 1939.032,
+   "price": 23.1,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000419/"
+  },
   {
    "acc": "0000732717-26-000400",
    "date": "2026-10-30",

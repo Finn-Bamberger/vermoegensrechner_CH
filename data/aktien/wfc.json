@@ -6,7 +6,7 @@
  "rank": 49,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T01:46:02Z",
+ "updated_at": "2026-12-02T23:47:43Z",
  "periodic_accs": [
   "0000072971-26-000133",
   "0000072971-26-000217",
@@ -438,11 +438,35 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 81.49,
-  "date": "2026-12-01",
+  "price": 81.86,
+  "date": "2026-12-02",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000072971-26-000344",
+   "date": "2026-11-30",
+   "name": "Patterson Ellen R",
+   "role": "Sr. EVP and General Counsel",
+   "code": "G",
+   "shares": 47619.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000344/"
+  },
+  {
+   "acc": "0000072971-26-000344",
+   "date": "2026-11-30",
+   "name": "Patterson Ellen R",
+   "role": "Sr. EVP and General Counsel",
+   "code": "G",
+   "shares": 47619.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000344/"
+  },
   {
    "acc": "0000072971-26-000338",
    "date": "2026-11-10",
