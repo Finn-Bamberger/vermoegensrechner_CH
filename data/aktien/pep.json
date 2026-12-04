@@ -6,7 +6,7 @@
  "rank": 65,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-02T23:55:25Z",
+ "updated_at": "2026-12-03T23:39:53Z",
  "periodic_accs": [
   "0000077476-15-000021",
   "0000077476-15-000036",
@@ -796,11 +796,83 @@
   "filed": "2026-10-08"
  },
  "quote": {
-  "price": 141.37,
-  "date": "2026-12-02",
+  "price": 139.51,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-077072",
+   "date": "2026-12-01",
+   "name": "Bailey Jennifer",
+   "role": "Director",
+   "code": "A",
+   "shares": 424.6885,
+   "price": 141.28,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077072/"
+  },
+  {
+   "acc": "0001628280-26-077070",
+   "date": "2026-12-01",
+   "name": "Duato Joaquin",
+   "role": "Director",
+   "code": "A",
+   "shares": 1000.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077070/"
+  },
+  {
+   "acc": "0001628280-26-077070",
+   "date": "2026-12-01",
+   "name": "Duato Joaquin",
+   "role": "Director",
+   "code": "A",
+   "shares": 1179.6904,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077070/"
+  },
+  {
+   "acc": "0001628280-26-077069",
+   "date": "2026-12-01",
+   "name": "Diamond Susan M",
+   "role": "Director",
+   "code": "A",
+   "shares": 566.2514,
+   "price": 141.28,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077069/"
+  },
+  {
+   "acc": "0001628280-26-077068",
+   "date": "2026-12-01",
+   "name": "Gibbs David W",
+   "role": "Director",
+   "code": "A",
+   "shares": 424.6885,
+   "price": 141.28,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077068/"
+  },
+  {
+   "acc": "0001628280-26-077066",
+   "date": "2026-12-01",
+   "name": "VASELLA DANIEL",
+   "role": "Director",
+   "code": "A",
+   "shares": 424.6885,
+   "price": 141.28,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077066/"
+  },
   {
    "acc": "0002091921-26-000004",
    "date": "2026-11-10",

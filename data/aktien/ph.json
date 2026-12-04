@@ -6,7 +6,7 @@
  "rank": 97,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-03T00:32:17Z",
+ "updated_at": "2026-12-04T00:15:38Z",
  "periodic_accs": [
   "0000076334-18-000011",
   "0000076334-18-000046",
@@ -784,11 +784,35 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 955.17,
-  "date": "2026-12-02",
+  "price": 960.65,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000076334-26-000174",
+   "date": "2026-12-01",
+   "name": "Ives Angela R",
+   "role": "VP & Controller",
+   "code": "G",
+   "shares": 20.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000174/"
+  },
+  {
+   "acc": "0000076334-26-000174",
+   "date": "2026-12-01",
+   "name": "Ives Angela R",
+   "role": "VP & Controller",
+   "code": "G",
+   "shares": 20.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000174/"
+  },
   {
    "acc": "0000076334-26-000165",
    "date": "2026-11-01",

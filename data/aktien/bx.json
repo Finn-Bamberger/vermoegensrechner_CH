@@ -6,7 +6,7 @@
  "rank": 89,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T00:22:47Z",
+ "updated_at": "2026-12-04T00:06:36Z",
  "periodic_accs": [
   "0001193125-17-251308",
   "0001193125-17-335723",
@@ -747,8 +747,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 122.49,
-  "date": "2026-12-02",
+  "price": 124.05,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3031,18 +3031,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267167/"
-  },
-  {
-   "acc": "0001193125-25-261005",
-   "date": "2025-10-29",
-   "name": "BREYER JAMES",
-   "role": "Director",
-   "code": "P",
-   "shares": 13170.0,
-   "price": 151.23,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525261005/"
   }
  ]
 }

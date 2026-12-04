@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:43:59Z",
+ "updated_at": "2026-12-03T23:22:38Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -778,11 +778,23 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 262.47,
-  "date": "2026-12-02",
+  "price": 258.78,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001018724-26-000060",
+   "date": "2026-12-01",
+   "name": "Herrington Douglas J",
+   "role": "CEO Worldwide Amazon Stores",
+   "code": "S",
+   "shares": 1000.0,
+   "price": 254.52,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/"
+  },
   {
    "acc": "0001557979-26-000010",
    "date": "2026-11-24",

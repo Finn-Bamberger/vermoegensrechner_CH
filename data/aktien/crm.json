@@ -6,7 +6,7 @@
  "rank": 59,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-02T23:48:48Z",
+ "updated_at": "2026-12-03T23:32:58Z",
  "periodic_accs": [
   "0001108524-23-000040",
   "0001108524-23-000048",
@@ -20,9 +20,18 @@
   "0001108524-25-000238",
   "0001108524-26-000060",
   "0001108524-26-000127",
-  "0001108524-26-000190"
+  "0001108524-26-000190",
+  "0001108524-26-000260"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-03",
+   "report_date": "2026-10-31",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-02",
@@ -334,31 +343,9 @@
    "items": "2.02,5.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/crm-20240828.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/0001108524-24-000020-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-07-01",
-   "report_date": "2024-06-27",
-   "items": "5.02,5.03,5.07,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000014/crm-20240627.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000014/0001108524-24-000014-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-31",
-   "revenue": 5419000000,
-   "operating_income": 224000000,
-   "net_income": 1081000000,
-   "op_cash_flow": 339000000,
-   "gross_profit": 4025000000,
-   "capex": 124000000,
-   "sbc": 566000000,
-   "diluted_shares": 939000000,
-   "cash": 3724000000,
-   "securities": 5768000000,
-   "debt": 2691000000
-  },
   {
    "end": "2021-01-31",
    "revenue": 5817000000,
@@ -674,6 +661,20 @@
    "cash": 8310000000,
    "securities": 3093000000,
    "debt": 39288000000
+  },
+  {
+   "end": "2026-10-31",
+   "revenue": 11630000000,
+   "operating_income": 2657000000,
+   "net_income": 2034000000,
+   "op_cash_flow": 1634000000,
+   "gross_profit": 9049000000,
+   "capex": 168000000,
+   "sbc": 990000000,
+   "diluted_shares": 823000000,
+   "cash": 6624000000,
+   "securities": 702000000,
+   "debt": 39295000000
   }
  ],
  "annual": [
@@ -818,13 +819,13 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 823000000,
-  "as_of": "2026-08-20",
-  "filed": "2026-08-27"
+  "shares": 796000000,
+  "as_of": "2026-11-27",
+  "filed": "2026-12-03"
  },
  "quote": {
-  "price": 192.37,
-  "date": "2026-12-02",
+  "price": 182.88,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3383,78 +3384,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000197/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "M",
-   "shares": 2250.0,
-   "price": 161.5,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 291.0,
-   "price": 254.5898,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 223.0,
-   "price": 255.6047,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 376.0,
-   "price": 256.7197,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 1216.0,
-   "price": 257.8767,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
-  },
-  {
-   "acc": "0001108524-25-000195",
-   "date": "2025-10-28",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 144.0,
-   "price": 258.3719,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000195/"
   }
  ]
 }

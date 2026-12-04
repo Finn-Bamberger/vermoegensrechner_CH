@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-02T23:46:34Z",
+ "updated_at": "2026-12-03T23:24:57Z",
  "periodic_accs": [
   "0001327567-19-000038",
   "0001327567-20-000007",
@@ -820,11 +820,23 @@
   "filed": "2026-11-19"
  },
  "quote": {
-  "price": 404.58,
-  "date": "2026-12-02",
+  "price": 461.91,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001493152-26-055266",
+   "date": "2026-12-01",
+   "name": "Paul Josh D.",
+   "role": "Chief Accounting Officer",
+   "code": "S",
+   "shares": 900.0,
+   "price": 394.71,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226055266/"
+  },
   {
    "acc": "0001493152-26-055018",
    "date": "2026-12-01",

@@ -6,7 +6,7 @@
  "rank": 61,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1003",
- "updated_at": "2026-12-02T23:50:55Z",
+ "updated_at": "2026-12-03T23:35:05Z",
  "periodic_accs": [
   "0001193125-23-014219",
   "0001744489-20-000102",
@@ -39,6 +39,14 @@
   "0001744489-26-000066"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-03",
+   "report_date": "2026-12-03",
+   "items": "5.02,8.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/dis-20261203.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-23",
@@ -350,14 +358,6 @@
    "items": "",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000152/dis-20240330.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000152/0001744489-24-000152-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-05-07",
-   "report_date": "2024-05-07",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000149/dis-20240507.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000149/0001744489-24-000149-index.htm"
   }
  ],
  "quarters": [
@@ -739,8 +739,8 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 131.35,
-  "date": "2026-12-02",
+  "price": 129.95,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [

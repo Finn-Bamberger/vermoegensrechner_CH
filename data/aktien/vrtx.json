@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T00:25:08Z",
+ "updated_at": "2026-12-04T00:08:51Z",
  "periodic_accs": [
   "0000875320-20-000030",
   "0000875320-20-000043",
@@ -772,11 +772,95 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 539.87,
-  "date": "2026-12-02",
+  "price": 532.75,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000875320-26-000317",
+   "date": "2026-12-01",
+   "name": "WAGNER CHARLES F JR",
+   "role": "EVP, CO & FO",
+   "code": "F",
+   "shares": 447.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000317/"
+  },
+  {
+   "acc": "0000875320-26-000315",
+   "date": "2026-12-01",
+   "name": "Tatsis Ourania",
+   "role": "EVP, Chief Prod Affairs  Off.",
+   "code": "F",
+   "shares": 494.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000315/"
+  },
+  {
+   "acc": "0000875320-26-000313",
+   "date": "2026-12-01",
+   "name": "Sachdev Amit",
+   "role": "EVP Chief Patient & Ext Af Off",
+   "code": "F",
+   "shares": 519.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000313/"
+  },
+  {
+   "acc": "0000875320-26-000311",
+   "date": "2026-12-01",
+   "name": "McKechnie Duncan",
+   "role": "EVP, Chief Commercial Officer",
+   "code": "F",
+   "shares": 376.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000311/"
+  },
+  {
+   "acc": "0000875320-26-000309",
+   "date": "2026-12-01",
+   "name": "Bunnage Mark E.",
+   "role": "EVP, Chief Scientific Officer",
+   "code": "F",
+   "shares": 222.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000309/"
+  },
+  {
+   "acc": "0000875320-26-000307",
+   "date": "2026-12-01",
+   "name": "Bozic Carmen",
+   "role": "EVP and CMO",
+   "code": "F",
+   "shares": 351.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000307/"
+  },
+  {
+   "acc": "0000875320-26-000305",
+   "date": "2026-12-01",
+   "name": "Atkinson Edward Morrow III",
+   "role": "EVP, Chief Technical Ops. Off.",
+   "code": "F",
+   "shares": 310.0,
+   "price": 520.42,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000305/"
+  },
   {
    "acc": "0000875320-26-000303",
    "date": "2026-11-27",

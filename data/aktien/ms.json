@@ -6,7 +6,7 @@
  "rank": 41,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:47:00Z",
+ "updated_at": "2026-12-03T23:25:21Z",
  "periodic_accs": [
   "0000895421-26-000086",
   "0000895421-26-000121",
@@ -421,11 +421,71 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 174.79,
-  "date": "2026-12-02",
+  "price": 173.73,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-077099",
+   "date": "2026-12-01",
+   "name": "GLOCER THOMAS H",
+   "role": "Director",
+   "code": "A",
+   "shares": 612.822,
+   "price": 175.418,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026077099/"
+  },
+  {
+   "acc": "0001628280-26-077096",
+   "date": "2026-12-01",
+   "name": "GOOD LYNN J",
+   "role": "Director",
+   "code": "A",
+   "shares": 327.788,
+   "price": 175.418,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026077096/"
+  },
+  {
+   "acc": "0001628280-26-077094",
+   "date": "2026-12-01",
+   "name": "TRAQUINA PERRY M",
+   "role": "Director",
+   "code": "A",
+   "shares": 441.801,
+   "price": 175.418,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026077094/"
+  },
+  {
+   "acc": "0001628280-26-077093",
+   "date": "2026-12-01",
+   "name": "Peterson Douglas L.",
+   "role": "Director",
+   "code": "A",
+   "shares": 327.788,
+   "price": 175.418,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026077093/"
+  },
+  {
+   "acc": "0001628280-26-077092",
+   "date": "2026-12-01",
+   "name": "NALLY DENNIS M",
+   "role": "Director",
+   "code": "A",
+   "shares": 413.298,
+   "price": 175.418,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026077092/"
+  },
   {
    "acc": "0001628280-26-075270",
    "date": "2026-11-18",

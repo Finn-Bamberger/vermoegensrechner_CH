@@ -6,7 +6,7 @@
  "rank": 68,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:58:29Z",
+ "updated_at": "2026-12-03T23:42:57Z",
  "periodic_accs": [
   "0001163165-22-000006",
   "0001163165-22-000013",
@@ -684,11 +684,107 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 140.68,
-  "date": "2026-12-02",
+  "price": 137.51,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-487149",
+   "date": "2026-12-01",
+   "name": "Olds Nicholas G",
+   "role": "Executive Vice President",
+   "code": "M",
+   "shares": 501.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487149/"
+  },
+  {
+   "acc": "0001193125-26-487149",
+   "date": "2026-12-01",
+   "name": "Olds Nicholas G",
+   "role": "Executive Vice President",
+   "code": "F",
+   "shares": 501.0,
+   "price": 140.985,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487149/"
+  },
+  {
+   "acc": "0001193125-26-487145",
+   "date": "2026-12-01",
+   "name": "Dao Khoa M",
+   "role": "Senior Vice President",
+   "code": "M",
+   "shares": 145.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487145/"
+  },
+  {
+   "acc": "0001193125-26-487145",
+   "date": "2026-12-01",
+   "name": "Dao Khoa M",
+   "role": "Senior Vice President",
+   "code": "F",
+   "shares": 145.0,
+   "price": 140.985,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487145/"
+  },
+  {
+   "acc": "0001193125-26-487140",
+   "date": "2026-12-01",
+   "name": "LUNDQUIST ANDREW D",
+   "role": "Senior Vice President",
+   "code": "M",
+   "shares": 212.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487140/"
+  },
+  {
+   "acc": "0001193125-26-487140",
+   "date": "2026-12-01",
+   "name": "LUNDQUIST ANDREW D",
+   "role": "Senior Vice President",
+   "code": "F",
+   "shares": 212.0,
+   "price": 140.985,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487140/"
+  },
+  {
+   "acc": "0001193125-26-487138",
+   "date": "2026-12-01",
+   "name": "Lance Ryan Michael",
+   "role": "Director",
+   "code": "M",
+   "shares": 2247.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487138/"
+  },
+  {
+   "acc": "0001193125-26-487138",
+   "date": "2026-12-01",
+   "name": "Lance Ryan Michael",
+   "role": "Director",
+   "code": "F",
+   "shares": 2247.0,
+   "price": 140.985,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487138/"
+  },
   {
    "acc": "0001193125-26-482117",
    "date": "2026-11-25",

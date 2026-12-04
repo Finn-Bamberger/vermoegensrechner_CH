@@ -6,7 +6,7 @@
  "rank": 3,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:43:44Z",
+ "updated_at": "2026-12-03T23:22:14Z",
  "periodic_accs": [
   "0001652044-23-000094",
   "0001652044-24-000022",
@@ -741,8 +741,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 288.49,
-  "date": "2026-12-02",
+  "price": 287.74,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -757,6 +757,54 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526025268/"
+  },
+  {
+   "acc": "0001193125-26-485640",
+   "date": "2026-12-01",
+   "name": "ARNOLD FRANCES",
+   "role": "Director",
+   "code": "S",
+   "shares": 82.0,
+   "price": 291.67,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/"
+  },
+  {
+   "acc": "0001193125-26-485643",
+   "date": "2026-11-30",
+   "name": "Sergey Brin",
+   "role": "Director",
+   "code": "C",
+   "shares": 58220.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/"
+  },
+  {
+   "acc": "0001193125-26-485643",
+   "date": "2026-11-30",
+   "name": "Sergey Brin",
+   "role": "Director",
+   "code": "G",
+   "shares": 58220.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/"
+  },
+  {
+   "acc": "0001193125-26-485643",
+   "date": "2026-11-30",
+   "name": "Sergey Brin",
+   "role": "Director",
+   "code": "G",
+   "shares": 58220.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/"
   },
   {
    "acc": "0001193125-26-482552",

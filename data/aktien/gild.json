@@ -6,9 +6,8 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:49:53Z",
+ "updated_at": "2026-12-03T23:34:02Z",
  "periodic_accs": [
-  "0000882095-18-000015",
   "0000882095-18-000022",
   "0000882095-18-000029",
   "0000882095-19-000006",
@@ -784,11 +783,83 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 174.21,
-  "date": "2026-12-02",
+  "price": 171.8,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 78515.0,
+   "price": 57.92,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 49483.0,
+   "price": 75.12,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 60584.0,
+   "price": 79.5,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 91303.0,
+   "price": 174.2511,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 96279.0,
+   "price": 174.9009,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
+  {
+   "acc": "0001310204-26-000035",
+   "date": "2026-12-01",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 1000.0,
+   "price": 175.651,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000035/"
+  },
   {
    "acc": "0001638643-26-000042",
    "date": "2026-12-01",
@@ -3008,30 +3079,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001638643-25-000011",
-   "date": "2025-10-28",
-   "name": "O'Day Daniel Patrick",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 7978.0,
-   "price": 119.5371,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864325000011/"
-  },
-  {
-   "acc": "0001638643-25-000011",
-   "date": "2025-10-28",
-   "name": "O'Day Daniel Patrick",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 2022.0,
-   "price": 118.8223,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864325000011/"
   }
  ]
 }

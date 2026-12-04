@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-02T23:44:29Z",
+ "updated_at": "2026-12-03T23:23:06Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -723,11 +723,71 @@
   "filed": "2026-11-30"
  },
  "quote": {
-  "price": 126.64,
-  "date": "2026-12-02",
+  "price": 126.04,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001579299-26-000031",
+   "date": "2026-12-01",
+   "name": "Bartlett Daniel J",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 3220.0,
+   "price": 129.335,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000157929926000031/"
+  },
+  {
+   "acc": "0002110304-26-000026",
+   "date": "2026-12-01",
+   "name": "Guggina David W",
+   "role": "Executive Vice President",
+   "code": "F",
+   "shares": 117.725,
+   "price": 130.03,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000211030426000026/"
+  },
+  {
+   "acc": "0002110643-26-000024",
+   "date": "2026-12-01",
+   "name": "Milum Dwayne M",
+   "role": "SVP & Controller",
+   "code": "F",
+   "shares": 121.609,
+   "price": 130.03,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000211064326000024/"
+  },
+  {
+   "acc": "0002058309-26-000022",
+   "date": "2026-12-01",
+   "name": "Dallaire Seth",
+   "role": "Executive Vice President",
+   "code": "F",
+   "shares": 386.619,
+   "price": 130.03,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000022/"
+  },
+  {
+   "acc": "0001886367-26-000032",
+   "date": "2026-12-01",
+   "name": "Watkins Latriece",
+   "role": "Executive Vice President",
+   "code": "F",
+   "shares": 227.113,
+   "price": 130.03,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000188636726000032/"
+  },
   {
    "acc": "0001781198-26-000010",
    "date": "2026-11-27",

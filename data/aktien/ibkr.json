@@ -6,7 +6,7 @@
  "rank": 83,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T00:15:44Z",
+ "updated_at": "2026-12-04T00:00:01Z",
  "periodic_accs": [
   "0001047469-18-001166",
   "0001140361-19-004097",
@@ -678,8 +678,8 @@
   "filed": "2011-05-06"
  },
  "quote": {
-  "price": 76.61,
-  "date": "2026-12-02",
+  "price": 77.15,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1318,18 +1318,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000162/"
-  },
-  {
-   "acc": "0001381197-25-000155",
-   "date": "2025-10-29",
-   "name": "Harris Lawrence E",
-   "role": "Director",
-   "code": "S",
-   "shares": 10645.0,
-   "price": 69.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000155/"
   }
  ]
 }

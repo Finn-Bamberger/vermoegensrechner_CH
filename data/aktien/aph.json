@@ -6,7 +6,7 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-02T23:48:41Z",
+ "updated_at": "2026-12-03T23:29:51Z",
  "periodic_accs": [
   "0001104659-14-057288",
   "0001104659-14-076813",
@@ -829,11 +829,119 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 81.86,
-  "date": "2026-12-02",
+  "price": 82.08,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-134310",
+   "date": "2026-12-03",
+   "name": "Ivas Michael R.",
+   "role": "VP & Corporate Controller",
+   "code": "M",
+   "shares": 100000.0,
+   "price": 11.185,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134310/"
+  },
+  {
+   "acc": "0001104659-26-134310",
+   "date": "2026-12-03",
+   "name": "Ivas Michael R.",
+   "role": "VP & Corporate Controller",
+   "code": "S",
+   "shares": 100000.0,
+   "price": 83.4661,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134310/"
+  },
+  {
+   "acc": "0001104659-26-134307",
+   "date": "2026-12-02",
+   "name": "Silverman David M",
+   "role": "EVP, Human Resources",
+   "code": "M",
+   "shares": 240000.0,
+   "price": 10.9975,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134307/"
+  },
+  {
+   "acc": "0001104659-26-134307",
+   "date": "2026-12-02",
+   "name": "Silverman David M",
+   "role": "EVP, Human Resources",
+   "code": "S",
+   "shares": 240000.0,
+   "price": 83.1917,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134307/"
+  },
+  {
+   "acc": "0001104659-26-134305",
+   "date": "2026-12-02",
+   "name": "Straub Peter",
+   "role": "President, ISS Division",
+   "code": "M",
+   "shares": 88000.0,
+   "price": 11.275,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134305/"
+  },
+  {
+   "acc": "0001104659-26-134305",
+   "date": "2026-12-02",
+   "name": "Straub Peter",
+   "role": "President, ISS Division",
+   "code": "S",
+   "shares": 88000.0,
+   "price": 83.0332,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134305/"
+  },
+  {
+   "acc": "0001104659-26-134305",
+   "date": "2026-12-02",
+   "name": "Straub Peter",
+   "role": "President, ISS Division",
+   "code": "M",
+   "shares": 168000.0,
+   "price": 16.6475,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134305/"
+  },
+  {
+   "acc": "0001104659-26-134305",
+   "date": "2026-12-02",
+   "name": "Straub Peter",
+   "role": "President, ISS Division",
+   "code": "S",
+   "shares": 168000.0,
+   "price": 83.0332,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134305/"
+  },
+  {
+   "acc": "0001104659-26-134302",
+   "date": "2026-12-02",
+   "name": "Lampo Craig A",
+   "role": "EVP& CFO",
+   "code": "G",
+   "shares": 237508.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926134302/"
+  },
   {
    "acc": "0001104659-26-132798",
    "date": "2026-11-30",
@@ -1721,30 +1829,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104348/"
-  },
-  {
-   "acc": "0001104659-25-104350",
-   "date": "2025-10-28",
-   "name": "NORWITT RICHARD ADAM",
-   "role": "President & CEO",
-   "code": "G",
-   "shares": 75000.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104350/"
-  },
-  {
-   "acc": "0001104659-25-104350",
-   "date": "2025-10-28",
-   "name": "NORWITT RICHARD ADAM",
-   "role": "President & CEO",
-   "code": "M",
-   "shares": 75000.0,
-   "price": 22.3725,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104350/"
   }
  ]
 }

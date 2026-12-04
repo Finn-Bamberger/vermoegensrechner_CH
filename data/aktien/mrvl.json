@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-02T23:48:03Z",
+ "updated_at": "2026-12-03T23:26:17Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -759,11 +759,23 @@
   "filed": "2026-12-01"
  },
  "quote": {
-  "price": 153.92,
-  "date": "2026-12-02",
+  "price": 161.45,
+  "date": "2026-12-03",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-076881",
+   "date": "2026-12-01",
+   "name": "Koopmans Chris",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 10000.0,
+   "price": 150.44,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026076881/"
+  },
   {
    "acc": "0001628280-26-074618",
    "date": "2026-11-16",
