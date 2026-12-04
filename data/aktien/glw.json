@@ -6,7 +6,7 @@
  "rank": 95,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-04T00:13:13Z",
+ "updated_at": "2026-12-04T20:24:13Z",
  "periodic_accs": [
   "0000024741-25-000121",
   "0000024741-26-000124",
@@ -716,6 +716,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000024741-26-000285",
+   "date": "2026-12-03",
+   "name": "Seetharam Soumya",
+   "role": "Senior Vice President & CDIO",
+   "code": "F",
+   "shares": 2198.0,
+   "price": 119.63,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000285/"
+  },
   {
    "acc": "0000024741-26-000259",
    "date": "2026-09-04",
