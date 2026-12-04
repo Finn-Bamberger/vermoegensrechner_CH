@@ -6,7 +6,7 @@
  "rank": 12,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0902",
- "updated_at": "2026-12-03T23:22:58Z",
+ "updated_at": "2026-12-04T11:36:58Z",
  "periodic_accs": [
   "0000723125-17-000131",
   "0000723125-17-000166",
@@ -5748,42 +5748,6 @@
    "code": "S",
    "shares": 212.0,
    "price": 226.79,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000018/"
-  },
-  {
-   "acc": "0001242654-25-000018",
-   "date": "2025-10-29",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "G",
-   "shares": 10000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000018/"
-  },
-  {
-   "acc": "0001242654-25-000018",
-   "date": "2025-10-29",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 8968.0,
-   "price": 230.23,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000018/"
-  },
-  {
-   "acc": "0001242654-25-000018",
-   "date": "2025-10-29",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 2930.0,
-   "price": 231.45,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000018/"

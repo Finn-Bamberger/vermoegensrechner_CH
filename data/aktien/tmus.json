@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:46:22Z",
+ "updated_at": "2026-12-04T11:41:47Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -1720,30 +1720,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000158/"
-  },
-  {
-   "acc": "0001140361-25-040006",
-   "date": "2025-10-29",
-   "name": "DEUTSCHE TELEKOM AG",
-   "role": "Director",
-   "code": "S",
-   "shares": 1334.0,
-   "price": 220.4353,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000114036125040006/"
-  },
-  {
-   "acc": "0001140361-25-040006",
-   "date": "2025-10-29",
-   "name": "DEUTSCHE TELEKOM AG",
-   "role": "Director",
-   "code": "S",
-   "shares": 40.0,
-   "price": 221.2556,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000114036125040006/"
   }
  ]
 }

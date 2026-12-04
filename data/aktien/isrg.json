@@ -6,7 +6,7 @@
  "rank": 80,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:56:36Z",
+ "updated_at": "2026-12-04T11:42:57Z",
  "periodic_accs": [
   "0001035267-19-000038",
   "0001035267-19-000088",
@@ -3836,30 +3836,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1035267/000151959325000006/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-29",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "M",
-   "shares": 125.0,
-   "price": 208.9,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
-  },
-  {
-   "acc": "0001632901-25-000004",
-   "date": "2025-10-29",
-   "name": "Curet Myriam",
-   "role": "EVP & Chief Medical Officer",
-   "code": "S",
-   "shares": 125.0,
-   "price": 543.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000163290125000004/"
   }
  ]
 }

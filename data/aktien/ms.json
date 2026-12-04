@@ -6,7 +6,7 @@
  "rank": 41,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:25:21Z",
+ "updated_at": "2026-12-04T11:39:14Z",
  "periodic_accs": [
   "0000895421-26-000086",
   "0000895421-26-000121",
@@ -1913,18 +1913,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828025047850/"
-  },
-  {
-   "acc": "0001628280-25-047851",
-   "date": "2025-10-29",
-   "name": "SIMKOWITZ DANIEL A",
-   "role": "Co-President",
-   "code": "G",
-   "shares": 10000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828025047851/"
   }
  ]
 }

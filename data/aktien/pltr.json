@@ -6,7 +6,7 @@
  "rank": 22,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:23:46Z",
+ "updated_at": "2026-12-04T11:37:39Z",
  "periodic_accs": [
   "0000950123-21-010430",
   "0001193125-20-292177",
@@ -777,6 +777,42 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001840244-26-000025",
+   "date": "2026-12-01",
+   "name": "Stat Lauren Elaina Friedman",
+   "role": "Director",
+   "code": "S",
+   "shares": 1389.0,
+   "price": 180.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/"
+  },
+  {
+   "acc": "0001824159-26-000023",
+   "date": "2026-12-01",
+   "name": "Sankar Shyam",
+   "role": "See Remarks",
+   "code": "C",
+   "shares": 115320.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/"
+  },
+  {
+   "acc": "0001824159-26-000023",
+   "date": "2026-12-01",
+   "name": "Sankar Shyam",
+   "role": "See Remarks",
+   "code": "S",
+   "shares": 115320.0,
+   "price": 175.0168,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/"
+  },
   {
    "acc": "0001705189-26-000019",
    "date": "2026-11-24",

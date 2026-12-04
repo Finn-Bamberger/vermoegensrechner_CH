@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:24:00Z",
+ "updated_at": "2026-12-04T11:37:53Z",
  "periodic_accs": [
   "0000021344-18-000042",
   "0000021344-19-000014",
@@ -2189,18 +2189,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312525274202/"
-  },
-  {
-   "acc": "0000021344-25-000079",
-   "date": "2025-10-29",
-   "name": "MURPHY JOHN",
-   "role": "President and CFO",
-   "code": "G",
-   "shares": 33000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000079/"
   }
  ]
 }

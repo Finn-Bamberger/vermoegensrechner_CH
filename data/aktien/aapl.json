@@ -6,7 +6,7 @@
  "rank": 2,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0925",
- "updated_at": "2026-12-03T23:22:10Z",
+ "updated_at": "2026-12-04T11:36:23Z",
  "periodic_accs": [
   "0000320193-17-000009",
   "0000320193-17-000070",
@@ -853,6 +853,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001140361-26-046868",
+   "date": "2026-12-01",
+   "name": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "code": "S",
+   "shares": 2398.0,
+   "price": 350.93,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/"
+  },
   {
    "acc": "0001140361-26-046128",
    "date": "2026-11-27",

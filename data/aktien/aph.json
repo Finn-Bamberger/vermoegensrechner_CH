@@ -6,9 +6,8 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:29:51Z",
+ "updated_at": "2026-12-04T11:40:41Z",
  "periodic_accs": [
-  "0001104659-14-057288",
   "0001104659-14-076813",
   "0001104659-15-012575",
   "0001104659-15-036125",
@@ -1781,54 +1780,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925105531/"
-  },
-  {
-   "acc": "0001104659-25-104351",
-   "date": "2025-10-29",
-   "name": "Doherty William J",
-   "role": "President, CS Division",
-   "code": "M",
-   "shares": 80000.0,
-   "price": 33.295,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104351/"
-  },
-  {
-   "acc": "0001104659-25-104351",
-   "date": "2025-10-29",
-   "name": "Doherty William J",
-   "role": "President, CS Division",
-   "code": "S",
-   "shares": 80000.0,
-   "price": 141.0366,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104351/"
-  },
-  {
-   "acc": "0001104659-25-104348",
-   "date": "2025-10-29",
-   "name": "D'AMICO LANCE E",
-   "role": "Sr. VP, Secretary & GenCounsel",
-   "code": "M",
-   "shares": 120000.0,
-   "price": 22.5525,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104348/"
-  },
-  {
-   "acc": "0001104659-25-104348",
-   "date": "2025-10-29",
-   "name": "D'AMICO LANCE E",
-   "role": "Sr. VP, Secretary & GenCounsel",
-   "code": "S",
-   "shares": 120000.0,
-   "price": 140.0129,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925104348/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 42,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:25:23Z",
+ "updated_at": "2026-12-04T11:39:15Z",
  "periodic_accs": [
   "0000097476-19-000009",
   "0000097476-20-000009",
@@ -2559,42 +2559,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000065/"
-  },
-  {
-   "acc": "0000097476-25-000062",
-   "date": "2025-10-29",
-   "name": "TEMPLETON RICHARD K",
-   "role": "Chairman",
-   "code": "G",
-   "shares": 1760.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000062/"
-  },
-  {
-   "acc": "0000097476-25-000062",
-   "date": "2025-10-29",
-   "name": "TEMPLETON RICHARD K",
-   "role": "Chairman",
-   "code": "G",
-   "shares": 660.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000062/"
-  },
-  {
-   "acc": "0000097476-25-000062",
-   "date": "2025-10-29",
-   "name": "TEMPLETON RICHARD K",
-   "role": "Chairman",
-   "code": "G",
-   "shares": 660.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000062/"
   }
  ]
 }

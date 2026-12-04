@@ -6,7 +6,7 @@
  "rank": 81,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:57:40Z",
+ "updated_at": "2026-12-04T11:43:00Z",
  "periodic_accs": [
   "0000012927-19-000030",
   "0000012927-19-000063",
@@ -844,6 +844,114 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001225208-26-009443",
+   "date": "2026-12-01",
+   "name": "Ruhmann Donald W.",
+   "role": "Chief Aerospace Safety Officer",
+   "code": "F",
+   "shares": 257.88,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009443/"
+  },
+  {
+   "acc": "0001225208-26-009442",
+   "date": "2026-12-01",
+   "name": "Raymond David Christopher",
+   "role": "EVP, Pres. & CEO, BGS",
+   "code": "F",
+   "shares": 563.636,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009442/"
+  },
+  {
+   "acc": "0001225208-26-009441",
+   "date": "2026-12-01",
+   "name": "Pope Stephanie F",
+   "role": "EVP, Pres. & CEO, BCA",
+   "code": "F",
+   "shares": 315.418,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009441/"
+  },
+  {
+   "acc": "0001225208-26-009440",
+   "date": "2026-12-01",
+   "name": "Parker Stephen Kenneth",
+   "role": "EVP, Pres. & CEO, BDS",
+   "code": "F",
+   "shares": 270.613,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009440/"
+  },
+  {
+   "acc": "0001225208-26-009439",
+   "date": "2026-12-01",
+   "name": "Ortberg Robert Kelly",
+   "role": "President & CEO",
+   "code": "F",
+   "shares": 2167.111,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009439/"
+  },
+  {
+   "acc": "0001225208-26-009438",
+   "date": "2026-12-01",
+   "name": "McKenzie Howard E",
+   "role": "Chief Engineer & EVP, ET&T",
+   "code": "F",
+   "shares": 96.397,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009438/"
+  },
+  {
+   "acc": "0001225208-26-009437",
+   "date": "2026-12-01",
+   "name": "Gerry Brett C.",
+   "role": "CLO & EVP, Global Compliance",
+   "code": "F",
+   "shares": 299.09,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009437/"
+  },
+  {
+   "acc": "0001225208-26-009436",
+   "date": "2026-12-01",
+   "name": "DEASY DANA S",
+   "role": "CIDO, SVP IDT&S",
+   "code": "F",
+   "shares": 315.53,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009436/"
+  },
+  {
+   "acc": "0001225208-26-009435",
+   "date": "2026-12-01",
+   "name": "Cleary Michael J",
+   "role": "Controller",
+   "code": "F",
+   "shares": 138.8,
+   "price": 171.385,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009435/"
+  },
   {
    "acc": "0001225208-26-009059",
    "date": "2026-11-17",
