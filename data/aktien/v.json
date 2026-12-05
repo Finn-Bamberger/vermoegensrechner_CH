@@ -6,7 +6,7 @@
  "rank": 16,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0930",
- "updated_at": "2026-12-03T23:23:20Z",
+ "updated_at": "2026-12-05T02:35:18Z",
  "periodic_accs": [
   "0001403161-16-000015",
   "0001403161-16-000022",
@@ -760,11 +760,59 @@
   "filed": "2010-02-03"
  },
  "quote": {
-  "price": 430.33,
-  "date": "2026-12-03",
+  "price": 430.97,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001403161-26-000170",
+   "date": "2026-12-03",
+   "name": "Fabara Paul D",
+   "role": "CHIEF RISK & CLIENT SVCS OFC",
+   "code": "S",
+   "shares": 6902.0,
+   "price": 423.99,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/"
+  },
+  {
+   "acc": "0001403161-26-000169",
+   "date": "2026-12-03",
+   "name": "Taneja Rajat",
+   "role": "PRESIDENT, TECHNOLOGY",
+   "code": "S",
+   "shares": 10880.0,
+   "price": 424.03,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/"
+  },
+  {
+   "acc": "0001403161-26-000169",
+   "date": "2026-12-03",
+   "name": "Taneja Rajat",
+   "role": "PRESIDENT, TECHNOLOGY",
+   "code": "S",
+   "shares": 4187.0,
+   "price": 426.28,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/"
+  },
+  {
+   "acc": "0001403161-26-000169",
+   "date": "2026-12-03",
+   "name": "Taneja Rajat",
+   "role": "PRESIDENT, TECHNOLOGY",
+   "code": "S",
+   "shares": 4172.0,
+   "price": 426.87,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/"
+  },
   {
    "acc": "0001403161-26-000163",
    "date": "2026-12-01",

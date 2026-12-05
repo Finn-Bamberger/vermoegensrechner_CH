@@ -6,7 +6,7 @@
  "rank": 28,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-03T23:24:06Z",
+ "updated_at": "2026-12-05T02:36:10Z",
  "periodic_accs": [
   "0000080424-22-000102",
   "0000080424-23-000014",
@@ -729,8 +729,8 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 175.15,
-  "date": "2026-12-03",
+  "price": 175.88,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2413,18 +2413,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000258/"
-  },
-  {
-   "acc": "0000080424-25-000253",
-   "date": "2025-10-30",
-   "name": "Janzaruk Matthew W.",
-   "role": "SVP - Chief Accounting Officer",
-   "code": "S",
-   "shares": 725.0,
-   "price": 149.57,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000253/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-04T11:39:46Z",
+ "updated_at": "2026-12-05T02:38:37Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -783,11 +783,71 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 201.15,
-  "date": "2026-12-03",
+  "price": 196.05,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001596532-26-000316",
+   "date": "2026-12-02",
+   "name": "Ullal Jayshree",
+   "role": "CEO and Chairperson",
+   "code": "S",
+   "shares": 44272.0,
+   "price": 199.2351,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/"
+  },
+  {
+   "acc": "0001596532-26-000316",
+   "date": "2026-12-02",
+   "name": "Ullal Jayshree",
+   "role": "CEO and Chairperson",
+   "code": "S",
+   "shares": 44272.0,
+   "price": 199.2351,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/"
+  },
+  {
+   "acc": "0001596532-26-000316",
+   "date": "2026-12-02",
+   "name": "Ullal Jayshree",
+   "role": "CEO and Chairperson",
+   "code": "S",
+   "shares": 929.0,
+   "price": 199.2351,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/"
+  },
+  {
+   "acc": "0001596532-26-000316",
+   "date": "2026-12-02",
+   "name": "Ullal Jayshree",
+   "role": "CEO and Chairperson",
+   "code": "S",
+   "shares": 929.0,
+   "price": 199.2351,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/"
+  },
+  {
+   "acc": "0001596532-26-000316",
+   "date": "2026-12-02",
+   "name": "Ullal Jayshree",
+   "role": "CEO and Chairperson",
+   "code": "S",
+   "shares": 210234.0,
+   "price": 199.2351,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/"
+  },
   {
    "acc": "0001596532-26-000314",
    "date": "2026-12-01",

@@ -6,7 +6,7 @@
  "rank": 68,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:42:57Z",
+ "updated_at": "2026-12-05T03:00:20Z",
  "periodic_accs": [
   "0001163165-22-000006",
   "0001163165-22-000013",
@@ -684,11 +684,47 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 137.51,
-  "date": "2026-12-03",
+  "price": 137.33,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-488401",
+   "date": "2026-12-03",
+   "name": "Kinney Shannon Browning",
+   "role": "SVP & General Counsel",
+   "code": "S",
+   "shares": 139.0,
+   "price": 138.16,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/"
+  },
+  {
+   "acc": "0001193125-26-488401",
+   "date": "2026-12-03",
+   "name": "Kinney Shannon Browning",
+   "role": "SVP & General Counsel",
+   "code": "S",
+   "shares": 21.0,
+   "price": 138.16,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/"
+  },
+  {
+   "acc": "0001193125-26-488401",
+   "date": "2026-12-03",
+   "name": "Kinney Shannon Browning",
+   "role": "SVP & General Counsel",
+   "code": "S",
+   "shares": 22.0,
+   "price": 138.16,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/"
+  },
   {
    "acc": "0001193125-26-487149",
    "date": "2026-12-01",

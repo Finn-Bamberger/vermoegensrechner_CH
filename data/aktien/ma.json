@@ -6,7 +6,7 @@
  "rank": 19,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-03T23:23:36Z",
+ "updated_at": "2026-12-05T02:35:34Z",
  "periodic_accs": [
   "0001141391-19-000076",
   "0001141391-19-000128",
@@ -774,11 +774,35 @@
   "filed": "2010-11-02"
  },
  "quote": {
-  "price": 666.83,
-  "date": "2026-12-03",
+  "price": 668.06,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001141391-26-000130",
+   "date": "2026-12-04",
+   "name": "Uggla Lance Darrell Gordon",
+   "role": "Director",
+   "code": "G",
+   "shares": 4863.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/"
+  },
+  {
+   "acc": "0001141391-26-000130",
+   "date": "2026-12-04",
+   "name": "Uggla Lance Darrell Gordon",
+   "role": "Director",
+   "code": "G",
+   "shares": 4863.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/"
+  },
   {
    "acc": "0001141391-26-000128",
    "date": "2026-12-01",

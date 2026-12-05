@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-04T11:36:22Z",
+ "updated_at": "2026-12-05T02:34:12Z",
  "periodic_accs": [
   "0001045810-20-000189",
   "0001045810-21-000010",
@@ -821,11 +821,23 @@
   "filed": "2026-08-26"
  },
  "quote": {
-  "price": 150.57,
-  "date": "2026-12-03",
+  "price": 138.81,
+  "date": "2026-12-04",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001197647-26-000015",
+   "date": "2026-12-02",
+   "name": "COXE TENCH",
+   "role": "Director",
+   "code": "G",
+   "shares": 500000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/"
+  },
   {
    "acc": "0001696841-26-000016",
    "date": "2026-11-19",
