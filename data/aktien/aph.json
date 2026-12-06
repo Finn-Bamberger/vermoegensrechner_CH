@@ -6,7 +6,7 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:47:34Z",
+ "updated_at": "2026-12-06T01:10:45Z",
  "periodic_accs": [
   "0001104659-14-076813",
   "0001104659-15-012575",
@@ -1756,30 +1756,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925105535/"
-  },
-  {
-   "acc": "0001104659-25-105531",
-   "date": "2025-10-31",
-   "name": "Ivas Michael R.",
-   "role": "VP & Corporate Controller",
-   "code": "M",
-   "shares": 120000.0,
-   "price": 22.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925105531/"
-  },
-  {
-   "acc": "0001104659-25-105531",
-   "date": "2025-10-31",
-   "name": "Ivas Michael R.",
-   "role": "VP & Corporate Controller",
-   "code": "S",
-   "shares": 120000.0,
-   "price": 141.3032,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925105531/"
   }
  ]
 }

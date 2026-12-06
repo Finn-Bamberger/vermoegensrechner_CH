@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:34:43Z",
+ "updated_at": "2026-12-06T01:06:14Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -7728,66 +7728,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014374/"
-  },
-  {
-   "acc": "0000950103-25-014304",
-   "date": "2025-10-31",
-   "name": "Zuckerberg Mark",
-   "role": "COB and CEO",
-   "code": "C",
-   "shares": 242340.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014304/"
-  },
-  {
-   "acc": "0000950103-25-014304",
-   "date": "2025-10-31",
-   "name": "Zuckerberg Mark",
-   "role": "COB and CEO",
-   "code": "G",
-   "shares": 242340.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014304/"
-  },
-  {
-   "acc": "0000950103-25-014304",
-   "date": "2025-10-31",
-   "name": "Zuckerberg Mark",
-   "role": "COB and CEO",
-   "code": "G",
-   "shares": 397007.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014304/"
-  },
-  {
-   "acc": "0000950103-25-014304",
-   "date": "2025-10-31",
-   "name": "Zuckerberg Mark",
-   "role": "COB and CEO",
-   "code": "G",
-   "shares": 639347.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014304/"
-  },
-  {
-   "acc": "0000950103-25-014302",
-   "date": "2025-10-31",
-   "name": "Alford Peggy",
-   "role": "Director",
-   "code": "S",
-   "shares": 601.0,
-   "price": 674.4,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014302/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 19,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:35:34Z",
+ "updated_at": "2026-12-06T01:07:04Z",
  "periodic_accs": [
   "0001141391-19-000076",
   "0001141391-19-000128",
@@ -2698,30 +2698,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000201/"
-  },
-  {
-   "acc": "0001184231-25-000006",
-   "date": "2025-10-31",
-   "name": "GENACHOWSKI JULIUS",
-   "role": "Director",
-   "code": "G",
-   "shares": 45.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000118423125000006/"
-  },
-  {
-   "acc": "0001184231-25-000006",
-   "date": "2025-10-31",
-   "name": "GENACHOWSKI JULIUS",
-   "role": "Director",
-   "code": "G",
-   "shares": 45.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000118423125000006/"
   }
  ]
 }

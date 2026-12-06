@@ -6,7 +6,7 @@
  "rank": 55,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:46:30Z",
+ "updated_at": "2026-12-06T01:10:41Z",
  "periodic_accs": [
   "0000831001-26-000011",
   "0000831001-26-000019",
@@ -2146,42 +2146,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526004455/"
-  },
-  {
-   "acc": "0001193125-25-263392",
-   "date": "2025-10-31",
-   "name": "CITIGROUP INC",
-   "role": "10%-Aktionär",
-   "code": "P",
-   "shares": 24773.0,
-   "price": 26.67,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312525263392/"
-  },
-  {
-   "acc": "0001193125-25-263392",
-   "date": "2025-10-31",
-   "name": "CITIGROUP INC",
-   "role": "10%-Aktionär",
-   "code": "P",
-   "shares": 53530.0,
-   "price": 27.46,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312525263392/"
-  },
-  {
-   "acc": "0001193125-25-263392",
-   "date": "2025-10-31",
-   "name": "CITIGROUP INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 194423.0,
-   "price": 26.18,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312525263392/"
   }
  ]
 }

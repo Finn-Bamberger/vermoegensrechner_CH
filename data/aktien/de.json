@@ -6,7 +6,7 @@
  "rank": 66,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-05T02:58:18Z",
+ "updated_at": "2026-12-06T01:11:33Z",
  "periodic_accs": [
   "0001047469-15-009300",
   "0001047469-16-009947",
@@ -1770,18 +1770,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000155614425000005/"
-  },
-  {
-   "acc": "0001953147-25-000004",
-   "date": "2025-10-31",
-   "name": "Rose Justin Ryan",
-   "role": "Pres Ag & Turf, Sml Ag & Turf",
-   "code": "F",
-   "shares": 3034.0,
-   "price": 461.63,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/315189/000195314725000004/"
   }
  ]
 }

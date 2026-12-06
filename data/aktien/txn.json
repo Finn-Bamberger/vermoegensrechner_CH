@@ -6,7 +6,7 @@
  "rank": 42,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:37:52Z",
+ "updated_at": "2026-12-06T01:09:05Z",
  "periodic_accs": [
   "0000097476-19-000009",
   "0000097476-20-000009",
@@ -2535,30 +2535,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000069/"
-  },
-  {
-   "acc": "0000097476-25-000067",
-   "date": "2025-10-31",
-   "name": "Witzsche Christine",
-   "role": "Sr. Vice President",
-   "code": "F",
-   "shares": 1403.0,
-   "price": 160.51,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000067/"
-  },
-  {
-   "acc": "0000097476-25-000065",
-   "date": "2025-10-31",
-   "name": "Kane Katharine",
-   "role": "SVP and  General Counsel",
-   "code": "F",
-   "shares": 822.0,
-   "price": 160.51,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000065/"
   }
  ]
 }

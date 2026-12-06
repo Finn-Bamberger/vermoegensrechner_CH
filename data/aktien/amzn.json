@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T02:34:38Z",
+ "updated_at": "2026-12-06T01:06:10Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -4247,30 +4247,6 @@
    "code": "S",
    "shares": 2500.0,
    "price": 255.44,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600625000005/"
-  },
-  {
-   "acc": "0001209522-25-000004",
-   "date": "2025-10-31",
-   "name": "RUBINSTEIN JONATHAN",
-   "role": "Director",
-   "code": "S",
-   "shares": 8173.0,
-   "price": 250.03,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000120952225000004/"
-  },
-  {
-   "acc": "0001936006-25-000005",
-   "date": "2025-10-31",
-   "name": "Herrington Douglas J",
-   "role": "CEO Worldwide Amazon Stores",
-   "code": "S",
-   "shares": 22000.0,
-   "price": 250.03,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600625000005/"

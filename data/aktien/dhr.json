@@ -6,7 +6,7 @@
  "rank": 77,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T03:10:32Z",
+ "updated_at": "2026-12-06T01:12:49Z",
  "periodic_accs": [
   "0000313616-20-000093",
   "0000313616-20-000120",
@@ -2133,42 +2133,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000200/"
-  },
-  {
-   "acc": "0001193125-25-264810",
-   "date": "2025-10-31",
-   "name": "RALES MITCHELL P",
-   "role": "Chairman of Exec. Committee",
-   "code": "S",
-   "shares": 308423.0,
-   "price": 215.67,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312525264810/"
-  },
-  {
-   "acc": "0001193125-25-264810",
-   "date": "2025-10-31",
-   "name": "RALES MITCHELL P",
-   "role": "Chairman of Exec. Committee",
-   "code": "S",
-   "shares": 223449.0,
-   "price": 216.26,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312525264810/"
-  },
-  {
-   "acc": "0001193125-25-264810",
-   "date": "2025-10-31",
-   "name": "RALES MITCHELL P",
-   "role": "Chairman of Exec. Committee",
-   "code": "S",
-   "shares": 68128.0,
-   "price": 217.17,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312525264810/"
   }
  ]
 }

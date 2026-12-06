@@ -6,7 +6,7 @@
  "rank": 31,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0627",
- "updated_at": "2026-12-05T02:36:53Z",
+ "updated_at": "2026-12-06T01:08:12Z",
  "periodic_accs": [
   "0000707549-16-000014",
   "0000707549-16-000050",
@@ -2745,18 +2745,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000140569325000007/"
-  },
-  {
-   "acc": "0001965462-25-000003",
-   "date": "2025-10-31",
-   "name": "Kang Ho Kyu",
-   "role": "Director",
-   "code": "F",
-   "shares": 664.0,
-   "price": 157.46,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000196546225000003/"
   }
  ]
 }
