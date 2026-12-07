@@ -6,7 +6,7 @@
  "rank": 69,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T03:01:30Z",
+ "updated_at": "2026-12-07T22:44:19Z",
  "periodic_accs": [
   "0000100885-21-000068",
   "0000100885-21-000162",
@@ -735,11 +735,23 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 302.24,
-  "date": "2026-12-04",
+  "price": 299.25,
+  "date": "2026-12-07",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000100885-26-000331",
+   "date": "2026-12-03",
+   "name": "Hamann Jennifer L",
+   "role": "EVP & CHIEF FINANCIAL OFFICER",
+   "code": "G",
+   "shares": 300.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000331/"
+  },
   {
    "acc": "0000100885-26-000329",
    "date": "2026-11-18",
