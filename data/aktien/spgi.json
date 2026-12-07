@@ -6,7 +6,7 @@
  "rank": 99,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T03:35:36Z",
+ "updated_at": "2026-12-07T00:39:20Z",
  "periodic_accs": [
   "0000064040-18-000125",
   "0000064040-18-000162",
@@ -2091,30 +2091,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/64040/000208213226000004/"
-  },
-  {
-   "acc": "0002043268-25-000003",
-   "date": "2025-11-01",
-   "name": "Twomey Christina",
-   "role": "Chief Communications Officer",
-   "code": "M",
-   "shares": 188.0,
-   "price": 487.21,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/64040/000204326825000003/"
-  },
-  {
-   "acc": "0002043268-25-000003",
-   "date": "2025-11-01",
-   "name": "Twomey Christina",
-   "role": "Chief Communications Officer",
-   "code": "F",
-   "shares": 65.0,
-   "price": 487.21,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/64040/000204326825000003/"
   }
  ]
 }

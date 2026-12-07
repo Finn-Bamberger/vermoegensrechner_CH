@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-05T02:37:18Z",
+ "updated_at": "2026-12-07T00:31:31Z",
  "periodic_accs": [
   "0001327567-19-000038",
   "0001327567-20-000007",
@@ -3236,138 +3236,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265144/"
-  },
-  {
-   "acc": "0001193125-25-265166",
-   "date": "2025-11-01",
-   "name": "Paul Josh D.",
-   "role": "Chief Accounting Officer",
-   "code": "A",
-   "shares": 31201.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265166/"
-  },
-  {
-   "acc": "0001193125-25-265166",
-   "date": "2025-11-01",
-   "name": "Paul Josh D.",
-   "role": "Chief Accounting Officer",
-   "code": "F",
-   "shares": 15470.0,
-   "price": 220.24,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265166/"
-  },
-  {
-   "acc": "0001193125-25-265150",
-   "date": "2025-11-01",
-   "name": "Jenkins William D Jr",
-   "role": "President",
-   "code": "A",
-   "shares": 312025.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265150/"
-  },
-  {
-   "acc": "0001193125-25-265150",
-   "date": "2025-11-01",
-   "name": "Jenkins William D Jr",
-   "role": "President",
-   "code": "F",
-   "shares": 164219.0,
-   "price": 220.24,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265150/"
-  },
-  {
-   "acc": "0001193125-25-265144",
-   "date": "2025-11-01",
-   "name": "Klarich Lee",
-   "role": "EVP Chief Product & Tech Ofcr",
-   "code": "A",
-   "shares": 468038.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265144/"
-  },
-  {
-   "acc": "0001193125-25-265144",
-   "date": "2025-11-01",
-   "name": "Klarich Lee",
-   "role": "EVP Chief Product & Tech Ofcr",
-   "code": "F",
-   "shares": 232055.0,
-   "price": 220.24,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265144/"
-  },
-  {
-   "acc": "0001193125-25-265131",
-   "date": "2025-11-01",
-   "name": "Golechha Dipak",
-   "role": "EVP, Chief Financial Officer",
-   "code": "A",
-   "shares": 280820.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265131/"
-  },
-  {
-   "acc": "0001193125-25-265131",
-   "date": "2025-11-01",
-   "name": "Golechha Dipak",
-   "role": "EVP, Chief Financial Officer",
-   "code": "D",
-   "shares": 140410.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265131/"
-  },
-  {
-   "acc": "0001193125-25-265131",
-   "date": "2025-11-01",
-   "name": "Golechha Dipak",
-   "role": "EVP, Chief Financial Officer",
-   "code": "F",
-   "shares": 73926.0,
-   "price": 220.24,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265131/"
-  },
-  {
-   "acc": "0001193125-25-265124",
-   "date": "2025-11-01",
-   "name": "Arora Nikesh",
-   "role": "Chief Executive Officer",
-   "code": "A",
-   "shares": 1185721.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265124/"
-  },
-  {
-   "acc": "0001193125-25-265124",
-   "date": "2025-11-01",
-   "name": "Arora Nikesh",
-   "role": "Chief Executive Officer",
-   "code": "D",
-   "shares": 1185721.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525265124/"
   }
  ]
 }

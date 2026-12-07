@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-05T03:03:46Z",
+ "updated_at": "2026-12-07T00:35:07Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -1684,42 +1684,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000162/"
-  },
-  {
-   "acc": "0001283699-25-000160",
-   "date": "2025-11-01",
-   "name": "Gopalan Srini",
-   "role": "President and CEO",
-   "code": "A",
-   "shares": 35094.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000160/"
-  },
-  {
-   "acc": "0001283699-25-000160",
-   "date": "2025-11-01",
-   "name": "Gopalan Srini",
-   "role": "President and CEO",
-   "code": "A",
-   "shares": 6370.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000160/"
-  },
-  {
-   "acc": "0001283699-25-000158",
-   "date": "2025-11-01",
-   "name": "Drobac Daniel James",
-   "role": "VP & Chief Accounting Officer",
-   "code": "F",
-   "shares": 58.632,
-   "price": 210.05,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000158/"
   }
  ]
 }
