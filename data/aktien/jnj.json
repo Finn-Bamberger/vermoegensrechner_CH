@@ -6,7 +6,7 @@
  "rank": 18,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0103",
- "updated_at": "2026-12-07T22:26:01Z",
+ "updated_at": "2026-12-08T19:59:09Z",
  "periodic_accs": [
   "0000200406-18-000055",
   "0000200406-19-000009",
@@ -43,6 +43,14 @@
   "0000200406-26-000197"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-08",
+   "report_date": "2026-12-08",
+   "items": "7.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/0000200406-26-000207-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-01",
@@ -354,14 +362,6 @@
    "items": "5.03,5.07,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000043/jnj-20240425.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000043/0000200406-24-000043-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-04-16",
-   "report_date": "2024-04-16",
-   "items": "2.02,8.01,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000031/jnj-20240416.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000031/0000200406-24-000031-index.htm"
   }
  ],
  "quarters": [
