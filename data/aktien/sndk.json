@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-07T22:31:18Z",
+ "updated_at": "2026-12-08T07:53:19Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -454,6 +454,78 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001242648-26-000072",
+   "date": "2026-12-04",
+   "name": "Shek Bernard",
+   "role": "Chief Legal Officer and Secty.",
+   "code": "G",
+   "shares": 9448.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000072/"
+  },
+  {
+   "acc": "0001242648-26-000075",
+   "date": "2026-12-03",
+   "name": "Pokorny Michael",
+   "role": "VP, Chief Accounting Officer",
+   "code": "F",
+   "shares": 2566.0,
+   "price": 101.12,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000075/"
+  },
+  {
+   "acc": "0001242648-26-000074",
+   "date": "2026-12-03",
+   "name": "Visoso Luis Felipe",
+   "role": "EVP & CFO",
+   "code": "F",
+   "shares": 11678.0,
+   "price": 101.12,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000074/"
+  },
+  {
+   "acc": "0001242648-26-000073",
+   "date": "2026-12-03",
+   "name": "Goeckeler David",
+   "role": "CEO & Chairman",
+   "code": "F",
+   "shares": 21078.0,
+   "price": 101.12,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000073/"
+  },
+  {
+   "acc": "0001242648-26-000072",
+   "date": "2026-12-03",
+   "name": "Shek Bernard",
+   "role": "Chief Legal Officer and Secty.",
+   "code": "F",
+   "shares": 4542.0,
+   "price": 101.12,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000072/"
+  },
+  {
+   "acc": "0001242648-26-000071",
+   "date": "2026-12-03",
+   "name": "Ilkbahar Alper",
+   "role": "EVP & Chief Technology Officer",
+   "code": "F",
+   "shares": 6486.0,
+   "price": 101.12,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000071/"
+  },
   {
    "acc": "0001242648-26-000063",
    "date": "2026-11-27",

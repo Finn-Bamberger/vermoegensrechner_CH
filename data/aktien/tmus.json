@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:46:35Z",
+ "updated_at": "2026-12-08T07:54:23Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -761,6 +761,42 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001283699-26-000136",
+   "date": "2026-12-03",
+   "name": "SAW JOHN",
+   "role": "Chief Technology Officer",
+   "code": "A",
+   "shares": 6985.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000136/"
+  },
+  {
+   "acc": "0001283699-26-000136",
+   "date": "2026-12-03",
+   "name": "SAW JOHN",
+   "role": "Chief Technology Officer",
+   "code": "A",
+   "shares": 12305.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000136/"
+  },
+  {
+   "acc": "0001283699-26-000134",
+   "date": "2026-12-03",
+   "name": "Almeida Andre",
+   "role": "Chief Commercial Officer",
+   "code": "A",
+   "shares": 5157.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000134/"
+  },
   {
    "acc": "0001283699-26-000132",
    "date": "2026-11-02",

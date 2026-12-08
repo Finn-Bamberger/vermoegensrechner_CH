@@ -6,7 +6,7 @@
  "rank": 86,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0703",
- "updated_at": "2026-12-07T23:03:33Z",
+ "updated_at": "2026-12-08T07:56:12Z",
  "periodic_accs": [
   "0000106040-19-000028",
   "0000106040-19-000058",
@@ -814,6 +814,90 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001266824-26-000269",
+   "date": "2026-12-04",
+   "name": "Tregillis Cynthia L",
+   "role": "Chief Legal Officer & Corp Sec",
+   "code": "S",
+   "shares": 432.0,
+   "price": 312.84,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000269/"
+  },
+  {
+   "acc": "0001266824-26-000269",
+   "date": "2026-12-03",
+   "name": "Tregillis Cynthia L",
+   "role": "Chief Legal Officer & Corp Sec",
+   "code": "M",
+   "shares": 7.688,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000269/"
+  },
+  {
+   "acc": "0001266824-26-000269",
+   "date": "2026-12-03",
+   "name": "Tregillis Cynthia L",
+   "role": "Chief Legal Officer & Corp Sec",
+   "code": "F",
+   "shares": 700.7,
+   "price": 329.78,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000269/"
+  },
+  {
+   "acc": "0001266824-26-000268",
+   "date": "2026-12-03",
+   "name": "Gubbi Vidyadhara K",
+   "role": "Chief of Global Operations",
+   "code": "M",
+   "shares": 15.372,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000268/"
+  },
+  {
+   "acc": "0001266824-26-000268",
+   "date": "2026-12-03",
+   "name": "Gubbi Vidyadhara K",
+   "role": "Chief of Global Operations",
+   "code": "F",
+   "shares": 1765.232,
+   "price": 329.78,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000268/"
+  },
+  {
+   "acc": "0001266824-26-000267",
+   "date": "2026-12-03",
+   "name": "Davis Brian Scott",
+   "role": "Chief Sales & Mrktng Officer",
+   "code": "M",
+   "shares": 7.688,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000267/"
+  },
+  {
+   "acc": "0001266824-26-000267",
+   "date": "2026-12-03",
+   "name": "Davis Brian Scott",
+   "role": "Chief Sales & Mrktng Officer",
+   "code": "F",
+   "shares": 882.865,
+   "price": 329.78,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000267/"
+  },
   {
    "acc": "0001266824-26-000263",
    "date": "2026-12-01",
