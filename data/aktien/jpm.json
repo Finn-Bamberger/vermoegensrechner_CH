@@ -6,7 +6,7 @@
  "rank": 15,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-09T04:37:53Z",
+ "updated_at": "2026-12-09T18:40:00Z",
  "periodic_accs": [
   "0001628280-26-008131",
   "0001628280-26-029344",
@@ -253,14 +253,6 @@
    "items": "2.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026001902/jpm-20260113.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026001902/0001628280-26-001902-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2025-12-08",
-   "report_date": "2025-12-07",
-   "items": "5.02",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725001100/jpm-20251207.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725001100/0000019617-25-001100-index.htm"
   }
  ],
  "quarters": [
