@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-08T07:52:00Z",
+ "updated_at": "2026-12-09T04:41:42Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -783,8 +783,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 191.2,
-  "date": "2026-12-07",
+  "price": 193.62,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -11731,54 +11731,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000290/"
-  },
-  {
-   "acc": "0001596532-25-000288",
-   "date": "2025-11-03",
-   "name": "Giancarlo Charles H",
-   "role": "Director",
-   "code": "S",
-   "shares": 2168.0,
-   "price": 156.3252,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000288/"
-  },
-  {
-   "acc": "0001596532-25-000288",
-   "date": "2025-11-03",
-   "name": "Giancarlo Charles H",
-   "role": "Director",
-   "code": "S",
-   "shares": 5232.0,
-   "price": 157.3273,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000288/"
-  },
-  {
-   "acc": "0001596532-25-000288",
-   "date": "2025-11-03",
-   "name": "Giancarlo Charles H",
-   "role": "Director",
-   "code": "S",
-   "shares": 500.0,
-   "price": 158.011,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000288/"
-  },
-  {
-   "acc": "0001596532-25-000288",
-   "date": "2025-11-03",
-   "name": "Giancarlo Charles H",
-   "role": "Director",
-   "code": "S",
-   "shares": 100.0,
-   "price": 159.02,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000288/"
   }
  ]
 }

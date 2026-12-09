@@ -6,7 +6,7 @@
  "rank": 80,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:56:53Z",
+ "updated_at": "2026-12-09T05:10:10Z",
  "periodic_accs": [
   "0001035267-19-000038",
   "0001035267-19-000088",
@@ -808,11 +808,23 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 419.33,
-  "date": "2026-12-07",
+  "price": 423.17,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0002010300-26-000043",
+   "date": "2026-12-07",
+   "name": "Brosius Mark",
+   "role": "EVP & Chief Mfg and Supply Cha",
+   "code": "S",
+   "shares": 40.0,
+   "price": 422.29,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000201030026000043/"
+  },
   {
    "acc": "0002010300-26-000041",
    "date": "2026-11-20",
@@ -3824,18 +3836,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1035267/000189797025000003/"
-  },
-  {
-   "acc": "0001519593-25-000006",
-   "date": "2025-11-03",
-   "name": "Rosa David J.",
-   "role": "Chief Executive Officer (CEO)",
-   "code": "G",
-   "shares": 5454.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000151959325000006/"
   }
  ]
 }

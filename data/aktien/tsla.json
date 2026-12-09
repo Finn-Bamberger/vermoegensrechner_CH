@@ -6,7 +6,7 @@
  "rank": 9,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:25:30Z",
+ "updated_at": "2026-12-09T04:37:36Z",
  "periodic_accs": [
   "0000950170-21-000046",
   "0000950170-21-000524",
@@ -838,11 +838,35 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 368.12,
-  "date": "2026-12-07",
+  "price": 364.7,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-135696",
+   "date": "2026-12-07",
+   "name": "Taneja Vaibhav",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 2897.5,
+   "price": 364.722,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/"
+  },
+  {
+   "acc": "0001104659-26-135696",
+   "date": "2026-12-05",
+   "name": "Taneja Vaibhav",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 6538.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/"
+  },
   {
    "acc": "0001104659-26-106432",
    "date": "2026-09-08",

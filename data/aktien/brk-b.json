@@ -6,7 +6,7 @@
  "rank": 10,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:25:32Z",
+ "updated_at": "2026-12-09T04:37:38Z",
  "periodic_accs": [
   "0000950123-19-009995",
   "0000950170-22-022287",
@@ -621,8 +621,8 @@
   "filed": "2011-05-06"
  },
  "quote": {
-  "price": 576.28,
-  "date": "2026-12-07",
+  "price": 577.37,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1753,30 +1753,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525277658/"
-  },
-  {
-   "acc": "0001193125-25-267252",
-   "date": "2025-11-03",
-   "name": "GUYMAN CHARLOTTE",
-   "role": "Director",
-   "code": "C",
-   "shares": 1500.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525267252/"
-  },
-  {
-   "acc": "0001193125-25-267252",
-   "date": "2025-11-03",
-   "name": "GUYMAN CHARLOTTE",
-   "role": "Director",
-   "code": "G",
-   "shares": 410.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525267252/"
   }
  ]
 }

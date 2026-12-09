@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-12-07T22:26:36Z",
+ "updated_at": "2026-12-09T04:38:50Z",
  "periodic_accs": [
   "0000909832-16-000040",
   "0000909832-17-000004",
@@ -797,11 +797,23 @@
   "filed": "2026-10-07"
  },
  "quote": {
-  "price": 1096.73,
-  "date": "2026-12-07",
+  "price": 1085.86,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000909832-26-000173",
+   "date": "2026-12-04",
+   "name": "POLIT JAVIER",
+   "role": "Executive Vice President",
+   "code": "A",
+   "shares": 236.369,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000173/"
+  },
   {
    "acc": "0000909832-26-000169",
    "date": "2026-12-04",

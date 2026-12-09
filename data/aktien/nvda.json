@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-07T22:24:49Z",
+ "updated_at": "2026-12-09T04:36:48Z",
  "periodic_accs": [
   "0001045810-20-000189",
   "0001045810-21-000010",
@@ -821,8 +821,8 @@
   "filed": "2026-08-26"
  },
  "quote": {
-  "price": 130.87,
-  "date": "2026-12-07",
+  "price": 129.86,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3897,186 +3897,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822425000005/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 4280.0,
-   "price": 207.0334,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 14830.0,
-   "price": 207.9239,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 4011.0,
-   "price": 208.9187,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 2297.0,
-   "price": 209.9018,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 2222.0,
-   "price": 210.8573,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 1508.0,
-   "price": 207.0374,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 5402.0,
-   "price": 207.9283,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 1475.0,
-   "price": 208.92,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 854.0,
-   "price": 209.9028,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 761.0,
-   "price": 210.8431,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 1514.0,
-   "price": 207.0295,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 5360.0,
-   "price": 207.9333,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 1521.0,
-   "price": 208.9188,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 873.0,
-   "price": 209.9023,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
-  },
-  {
-   "acc": "0001588670-25-000013",
-   "date": "2025-11-03",
-   "name": "Kress Colette",
-   "role": "EVP & Chief Financial Officer",
-   "code": "S",
-   "shares": 732.0,
-   "price": 210.8336,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867025000013/"
   }
  ]
 }

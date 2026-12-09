@@ -6,7 +6,7 @@
  "rank": 35,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0129",
- "updated_at": "2026-12-07T22:27:51Z",
+ "updated_at": "2026-12-09T04:40:10Z",
  "periodic_accs": [
   "0001571996-24-000036",
   "0001571996-24-000062",
@@ -18,9 +18,18 @@
   "0001571996-25-000127",
   "0001571996-26-000008",
   "0001571996-26-000030",
-  "0001571996-26-000046"
+  "0001571996-26-000046",
+  "0001571996-26-000054"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-08",
+   "report_date": "2026-10-30",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/0001571996-26-000054-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-24",
@@ -332,30 +341,9 @@
    "items": "3.02",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000136/dell-20241129.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000136/0001571996-24-000136-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-11-26",
-   "report_date": "2024-11-26",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000130/dell-20241126.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000130/0001571996-24-000130-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-30",
-   "revenue": 21589000000,
-   "operating_income": 1129000000,
-   "net_income": 832000000,
-   "op_cash_flow": 2994000000,
-   "gross_profit": 5024000000,
-   "capex": 480000000,
-   "sbc": 436000000,
-   "diluted_shares": 771000000,
-   "cash": 11304000000,
-   "debt": 49861000000
-  },
   {
    "end": "2021-01-29",
    "revenue": 24150000000,
@@ -648,6 +636,19 @@
    "diluted_shares": 652000000,
    "cash": 11569000000,
    "debt": 34466000000
+  },
+  {
+   "end": "2026-10-30",
+   "revenue": 54937000000,
+   "operating_income": 7442000000,
+   "net_income": 5673000000,
+   "op_cash_flow": 4459000000,
+   "gross_profit": 11559000000,
+   "capex": 985000000,
+   "sbc": 184000000,
+   "diluted_shares": 643000000,
+   "cash": 13553000000,
+   "debt": 37697000000
   }
  ],
  "annual": [
@@ -783,8 +784,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 334.14,
-  "date": "2026-12-07",
+  "price": 341.99,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [

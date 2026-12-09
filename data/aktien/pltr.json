@@ -6,7 +6,7 @@
  "rank": 22,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:26:27Z",
+ "updated_at": "2026-12-09T04:38:41Z",
  "periodic_accs": [
   "0000950123-21-010430",
   "0001193125-20-292177",
@@ -772,8 +772,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 177.56,
-  "date": "2026-12-07",
+  "price": 184.42,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -6632,66 +6632,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395125000002/"
-  },
-  {
-   "acc": "0001823952-25-000006",
-   "date": "2025-11-03",
-   "name": "Moore Alexander D.",
-   "role": "Director",
-   "code": "S",
-   "shares": 2305.0,
-   "price": 202.6273,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000006/"
-  },
-  {
-   "acc": "0001823952-25-000006",
-   "date": "2025-11-03",
-   "name": "Moore Alexander D.",
-   "role": "Director",
-   "code": "S",
-   "shares": 6202.0,
-   "price": 203.4624,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000006/"
-  },
-  {
-   "acc": "0001823952-25-000006",
-   "date": "2025-11-03",
-   "name": "Moore Alexander D.",
-   "role": "Director",
-   "code": "S",
-   "shares": 3667.0,
-   "price": 204.559,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000006/"
-  },
-  {
-   "acc": "0001823952-25-000006",
-   "date": "2025-11-03",
-   "name": "Moore Alexander D.",
-   "role": "Director",
-   "code": "S",
-   "shares": 3992.0,
-   "price": 205.3429,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000006/"
-  },
-  {
-   "acc": "0001823952-25-000006",
-   "date": "2025-11-03",
-   "name": "Moore Alexander D.",
-   "role": "Director",
-   "code": "S",
-   "shares": 3834.0,
-   "price": 206.6015,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000006/"
   }
  ]
 }

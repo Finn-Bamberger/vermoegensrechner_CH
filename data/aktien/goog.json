@@ -6,7 +6,7 @@
  "rank": 3,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-07T22:24:57Z",
+ "updated_at": "2026-12-09T04:36:56Z",
  "periodic_accs": [
   "0001652044-23-000094",
   "0001652044-24-000022",
@@ -741,8 +741,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 283.98,
-  "date": "2026-12-07",
+  "price": 280.06,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -11053,18 +11053,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-265136",
-   "date": "2025-11-03",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 954.0,
-   "price": 282.33,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525265136/"
   }
  ]
 }

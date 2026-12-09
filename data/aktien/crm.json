@@ -6,7 +6,7 @@
  "rank": 59,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-07T22:33:20Z",
+ "updated_at": "2026-12-09T04:46:08Z",
  "periodic_accs": [
   "0001108524-23-000040",
   "0001108524-23-000048",
@@ -824,8 +824,8 @@
   "filed": "2026-12-03"
  },
  "quote": {
-  "price": 180.21,
-  "date": "2026-12-07",
+  "price": 183.38,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3048,78 +3048,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000210/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "M",
-   "shares": 122.0,
-   "price": 161.5,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 17.0,
-   "price": 255.7606,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 12.0,
-   "price": 257.915,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 24.0,
-   "price": 258.5675,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 50.0,
-   "price": 259.9208,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
-  },
-  {
-   "acc": "0001108524-25-000203",
-   "date": "2025-11-03",
-   "name": "Benioff Marc",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 19.0,
-   "price": 260.7316,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000203/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 4,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-07T22:24:59Z",
+ "updated_at": "2026-12-09T04:36:57Z",
  "periodic_accs": [
   "0000950170-23-014423",
   "0000950170-23-035122",
@@ -835,11 +835,47 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 458.57,
-  "date": "2026-12-07",
+  "price": 476.88,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000789019-26-000263",
+   "date": "2026-12-07",
+   "name": "STANTON JOHN W",
+   "role": "Director",
+   "code": "A",
+   "shares": 137.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000263/"
+  },
+  {
+   "acc": "0000789019-26-000262",
+   "date": "2026-12-07",
+   "name": "SCHARF CHARLES W",
+   "role": "Director",
+   "code": "A",
+   "shares": 137.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000262/"
+  },
+  {
+   "acc": "0000789019-26-000256",
+   "date": "2026-12-07",
+   "name": "List Teri",
+   "role": "Director",
+   "code": "A",
+   "shares": 137.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000256/"
+  },
   {
    "acc": "0000789019-26-000240",
    "date": "2026-11-30",

@@ -6,7 +6,7 @@
  "rank": 26,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0531",
- "updated_at": "2026-12-07T22:26:42Z",
+ "updated_at": "2026-12-09T04:38:52Z",
  "periodic_accs": [
   "0000950170-23-028914",
   "0000950170-23-047713",
@@ -808,11 +808,35 @@
   "filed": "2026-09-11"
  },
  "quote": {
-  "price": 94.8,
-  "date": "2026-12-07",
+  "price": 97.18,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001341439-26-000129",
+   "date": "2026-12-07",
+   "name": "Smith Maria",
+   "role": "EVP, Chief  Accounting Officer",
+   "code": "F",
+   "shares": 5767.0,
+   "price": 97.52,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/"
+  },
+  {
+   "acc": "0001341439-26-000129",
+   "date": "2026-12-05",
+   "name": "Smith Maria",
+   "role": "EVP, Chief  Accounting Officer",
+   "code": "M",
+   "shares": 11016.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/"
+  },
   {
    "acc": "0001341439-26-000127",
    "date": "2026-11-18",

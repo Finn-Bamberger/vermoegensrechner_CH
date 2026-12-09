@@ -6,7 +6,7 @@
  "rank": 61,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1003",
- "updated_at": "2026-12-07T22:35:28Z",
+ "updated_at": "2026-12-09T04:48:16Z",
  "periodic_accs": [
   "0001193125-23-014219",
   "0001744489-20-000102",
@@ -739,11 +739,35 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 132.94,
-  "date": "2026-12-07",
+  "price": 133.07,
+  "date": "2026-12-08",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-077977",
+   "date": "2026-12-07",
+   "name": "WOODFORD BRENT",
+   "role": "EVP, Control, Fin Plan & Tax",
+   "code": "M",
+   "shares": 2400.0,
+   "price": 111.58,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026077977/"
+  },
+  {
+   "acc": "0001628280-26-077977",
+   "date": "2026-12-07",
+   "name": "WOODFORD BRENT",
+   "role": "EVP, Control, Fin Plan & Tax",
+   "code": "S",
+   "shares": 2400.0,
+   "price": 132.3,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026077977/"
+  },
   {
    "acc": "0001628280-26-076801",
    "date": "2026-12-01",
