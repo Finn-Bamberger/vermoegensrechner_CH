@@ -6,7 +6,7 @@
  "rank": 59,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-09T04:46:08Z",
+ "updated_at": "2026-12-10T08:17:09Z",
  "periodic_accs": [
   "0001108524-23-000040",
   "0001108524-23-000048",
@@ -824,11 +824,95 @@
   "filed": "2026-12-03"
  },
  "quote": {
-  "price": 183.38,
-  "date": "2026-12-08",
+  "price": 174.77,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "M",
+   "shares": 138725.0,
+   "price": 154.14,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 19650.0,
+   "price": 181.3274,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 34585.0,
+   "price": 182.3502,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 63669.0,
+   "price": 183.2276,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 13092.0,
+   "price": 183.9157,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 4854.0,
+   "price": 185.2269,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
+  {
+   "acc": "0001108524-26-000264",
+   "date": "2026-12-08",
+   "name": "Harris Parker",
+   "role": "Co-Founder",
+   "code": "S",
+   "shares": 2875.0,
+   "price": 186.0036,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
+  },
   {
    "acc": "0001108524-26-000255",
    "date": "2026-11-22",

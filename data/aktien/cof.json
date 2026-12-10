@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-09T05:33:29Z",
+ "updated_at": "2026-12-10T09:03:45Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -664,8 +664,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 176.17,
-  "date": "2026-12-08",
+  "price": 173.66,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3044,138 +3044,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/927628/000190601525000006/"
-  },
-  {
-   "acc": "0001727277-25-000010",
-   "date": "2025-11-04",
-   "name": "Cooper Matthew W",
-   "role": "General Counsel & Corp Secy",
-   "code": "S",
-   "shares": 2000.0,
-   "price": 219.41,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000172727725000010/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "M",
-   "shares": 53487.0,
-   "price": 63.73,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 2100.0,
-   "price": 218.07,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 6102.0,
-   "price": 219.07,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 5679.0,
-   "price": 220.23,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 34437.0,
-   "price": 221.04,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 5169.0,
-   "price": 221.75,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 3881.0,
-   "price": 218.47,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 4389.0,
-   "price": 219.31,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 16347.0,
-   "price": 220.65,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
-  },
-  {
-   "acc": "0001238032-25-000008",
-   "date": "2025-11-04",
-   "name": "FAIRBANK RICHARD D",
-   "role": "Chairman and CEO",
-   "code": "S",
-   "shares": 25383.0,
-   "price": 221.29,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000123803225000008/"
   }
  ]
 }

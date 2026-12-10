@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-09T04:44:06Z",
+ "updated_at": "2026-12-10T08:15:07Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -449,11 +449,23 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 89.6,
-  "date": "2026-12-08",
+  "price": 93.42,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001242648-26-000077",
+   "date": "2026-12-07",
+   "name": "Caulfield Thomas",
+   "role": "Director",
+   "code": "G",
+   "shares": 4500.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000077/"
+  },
   {
    "acc": "0001242648-26-000072",
    "date": "2026-12-04",

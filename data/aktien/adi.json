@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-09T04:45:07Z",
+ "updated_at": "2026-12-10T08:16:08Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -808,8 +808,8 @@
   "filed": "2026-11-24"
  },
  "quote": {
-  "price": 338.2,
-  "date": "2026-12-08",
+  "price": 345.51,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4565,66 +4565,6 @@
    "code": "S",
    "shares": 421.0,
    "price": 237.996,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-04",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 1308.0,
-   "price": 229.446,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-04",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 1149.0,
-   "price": 230.402,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-04",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 582.0,
-   "price": 231.195,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-04",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 66.0,
-   "price": 232.115,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-04",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 20.0,
-   "price": 233.74,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"

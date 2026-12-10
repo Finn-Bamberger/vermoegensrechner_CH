@@ -6,7 +6,7 @@
  "rank": 8,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-09T04:37:35Z",
+ "updated_at": "2026-12-10T08:01:25Z",
  "periodic_accs": [
   "0001730168-18-000019",
   "0001730168-18-000039",
@@ -44,6 +44,14 @@
   "0001730168-26-000080"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-09",
+   "report_date": "2026-12-09",
+   "items": "2.02,8.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-10-27",
@@ -355,14 +363,6 @@
    "items": "2.02,8.01,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000077/avgo-20240612.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000077/0001730168-24-000077-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-04-24",
-   "report_date": "2024-04-22",
-   "items": "5.07",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000055/avgo-20240422.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000055/0001730168-24-000055-index.htm"
   }
  ],
  "quarters": [
@@ -792,8 +792,8 @@
   "filed": "2026-09-10"
  },
  "quote": {
-  "price": 312.04,
-  "date": "2026-12-08",
+  "price": 316.37,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [

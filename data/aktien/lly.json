@@ -6,7 +6,7 @@
  "rank": 11,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-09T04:37:41Z",
+ "updated_at": "2026-12-10T08:01:30Z",
  "periodic_accs": [
   "0000059478-22-000068",
   "0000059478-22-000133",
@@ -730,8 +730,8 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 1424.1,
-  "date": "2026-12-08",
+  "price": 1407.69,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4970,18 +4970,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000054/"
-  },
-  {
-   "acc": "0000316011-25-000051",
-   "date": "2025-11-04",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 526.0,
-   "price": 910.719,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000051/"
   }
  ]
 }

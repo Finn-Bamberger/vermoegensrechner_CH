@@ -6,7 +6,7 @@
  "rank": 87,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-09T05:18:12Z",
+ "updated_at": "2026-12-10T08:48:53Z",
  "periodic_accs": [
   "0001174947-18-000697",
   "0001262039-18-000009",
@@ -801,8 +801,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 184.555,
-  "date": "2026-12-08",
+  "price": 175.81,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3085,18 +3085,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1262039/000147558625000006/"
-  },
-  {
-   "acc": "0002016813-25-000003",
-   "date": "2025-11-04",
-   "name": "Ohlgart Christiane",
-   "role": "Chief Financial Officer",
-   "code": "S",
-   "shares": 110.0,
-   "price": 86.5,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000201681325000003/"
   }
  ]
 }

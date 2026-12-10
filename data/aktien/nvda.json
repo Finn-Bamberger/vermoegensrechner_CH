@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-09T04:36:48Z",
+ "updated_at": "2026-12-10T08:00:41Z",
  "periodic_accs": [
   "0001045810-20-000189",
   "0001045810-21-000010",
@@ -31,9 +31,26 @@
   "0001045810-25-000230",
   "0001045810-26-000021",
   "0001045810-26-000052",
-  "0001045810-26-000075"
+  "0001045810-26-000075",
+  "0001045810-26-000101"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-09",
+   "report_date": "2026-10-25",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+  },
+  {
+   "form": "8-K",
+   "date": "2026-12-09",
+   "report_date": "2026-12-07",
+   "items": "5.02",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-11-23",
@@ -337,39 +354,9 @@
    "items": "5.03",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/0001045810-24-000144-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2024-05-29",
-   "report_date": "2024-04-28",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/0001045810-24-000124-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-05-22",
-   "report_date": "2024-05-22",
-   "items": "2.02,8.01,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/0001045810-24-000113-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-10-25",
-   "revenue": 4726000000,
-   "operating_income": 1398000000,
-   "net_income": 1336000000,
-   "op_cash_flow": 1279000000,
-   "gross_profit": 2960000000,
-   "capex": 473000000,
-   "sbc": 383000000,
-   "diluted_shares": 2520000000,
-   "cash": 2251000000,
-   "securities": 7888000000,
-   "debt": 6961000000
-  },
   {
    "end": "2021-01-31",
    "revenue": 5003000000,
@@ -678,6 +665,19 @@
    "diluted_shares": 24285000000,
    "cash": 22443000000,
    "debt": 33366000000
+  },
+  {
+   "end": "2026-10-25",
+   "revenue": 115844000000,
+   "operating_income": 77520000000,
+   "net_income": 65287000000,
+   "op_cash_flow": 48254000000,
+   "gross_profit": 86676000000,
+   "capex": 4422000000,
+   "sbc": 2088000000,
+   "diluted_shares": 24186000000,
+   "cash": 29089000000,
+   "debt": 32371000000
   }
  ],
  "annual": [
@@ -816,16 +816,28 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 24100000000,
-  "as_of": "2026-08-21",
-  "filed": "2026-08-26"
+  "shares": 24000000000,
+  "as_of": "2026-12-07",
+  "filed": "2026-12-09"
  },
  "quote": {
-  "price": 129.86,
-  "date": "2026-12-08",
+  "price": 132.82,
+  "date": "2026-12-09",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001818224-26-000008",
+   "date": "2026-12-07",
+   "name": "Dabiri John",
+   "role": "Director",
+   "code": "S",
+   "shares": 439.0,
+   "price": 129.72,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/"
+  },
   {
    "acc": "0001197647-26-000015",
    "date": "2026-12-02",
