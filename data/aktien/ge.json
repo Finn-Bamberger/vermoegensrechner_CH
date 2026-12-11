@@ -6,7 +6,7 @@
  "rank": 37,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T01:49:30Z",
+ "updated_at": "2026-12-11T17:33:55Z",
  "periodic_accs": [
   "0000040545-19-000014",
   "0000040545-19-000024",
@@ -640,6 +640,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001205247-26-000012",
+   "date": "2026-12-09",
+   "name": "CULP H LAWRENCE JR",
+   "role": "Chairman and CEO",
+   "code": "S",
+   "shares": 10200.0,
+   "price": 345.03,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/"
+  },
   {
    "acc": "0002015720-26-000005",
    "date": "2026-12-01",
