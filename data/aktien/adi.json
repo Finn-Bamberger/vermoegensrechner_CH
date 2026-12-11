@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-10T08:16:08Z",
+ "updated_at": "2026-12-11T02:02:37Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -808,8 +808,8 @@
   "filed": "2026-11-24"
  },
  "quote": {
-  "price": 345.51,
-  "date": "2026-12-09",
+  "price": 327.89,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4484,90 +4484,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/6281/000146573325000005/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 244.0,
-   "price": 231.748,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 382.0,
-   "price": 232.679,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 340.0,
-   "price": 233.672,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 252.0,
-   "price": 234.891,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 559.0,
-   "price": 236.176,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 927.0,
-   "price": 236.969,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
-  },
-  {
-   "acc": "0000900729-25-000010",
-   "date": "2025-11-05",
-   "name": "STATA RAY",
-   "role": "Director",
-   "code": "S",
-   "shares": 421.0,
-   "price": 237.996,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000090072925000010/"
   }
  ]
 }

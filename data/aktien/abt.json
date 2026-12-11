@@ -6,7 +6,7 @@
  "rank": 64,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:22:42Z",
+ "updated_at": "2026-12-11T02:09:04Z",
  "periodic_accs": [
   "0001047469-19-000624",
   "0001104659-18-048736",
@@ -811,11 +811,35 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 105.08,
-  "date": "2026-12-09",
+  "price": 103.18,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001620564-26-000012",
+   "date": "2026-12-08",
+   "name": "Salvadori Daniel Gesua Sive",
+   "role": "EVP AND GROUP PRESIDENT",
+   "code": "M",
+   "shares": 37796.0,
+   "price": 44.4,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/"
+  },
+  {
+   "acc": "0001620564-26-000012",
+   "date": "2026-12-08",
+   "name": "Salvadori Daniel Gesua Sive",
+   "role": "EVP AND GROUP PRESIDENT",
+   "code": "S",
+   "shares": 37796.0,
+   "price": 108.43,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/"
+  },
   {
    "acc": "0001783147-26-000013",
    "date": "2026-11-05",

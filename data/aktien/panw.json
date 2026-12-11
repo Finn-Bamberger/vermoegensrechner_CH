@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-10T08:03:52Z",
+ "updated_at": "2026-12-11T01:49:36Z",
  "periodic_accs": [
   "0001327567-19-000038",
   "0001327567-20-000007",
@@ -39,6 +39,14 @@
   "0001327567-26-000033"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-10",
+   "report_date": "2026-12-08",
+   "items": "5.02,5.07,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm"
+  },
   {
    "form": "10-Q",
    "date": "2026-11-19",
@@ -350,14 +358,6 @@
    "items": "2.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000015/panw-20240520.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000015/0001327567-24-000015-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-05-16",
-   "report_date": "2024-05-15",
-   "items": "8.01,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000010/panw-20240515.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000010/0001327567-24-000010-index.htm"
   }
  ],
  "quarters": [
@@ -820,11 +820,95 @@
   "filed": "2026-11-19"
  },
  "quote": {
-  "price": 455.87,
-  "date": "2026-12-09",
+  "price": 439.12,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001493152-26-056213",
+   "date": "2026-12-08",
+   "name": "Thorning-Schmidt Helle",
+   "role": "Director",
+   "code": "A",
+   "shares": 1064.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056213/"
+  },
+  {
+   "acc": "0001493152-26-056212",
+   "date": "2026-12-08",
+   "name": "Goodburn Mark A.",
+   "role": "Director",
+   "code": "A",
+   "shares": 1214.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056212/"
+  },
+  {
+   "acc": "0001493152-26-056210",
+   "date": "2026-12-08",
+   "name": "Key John P.",
+   "role": "Director",
+   "code": "A",
+   "shares": 1228.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056210/"
+  },
+  {
+   "acc": "0001493152-26-056211",
+   "date": "2026-12-08",
+   "name": "Bawa Aparna",
+   "role": "Director",
+   "code": "A",
+   "shares": 1160.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056211/"
+  },
+  {
+   "acc": "0001493152-26-056209",
+   "date": "2026-12-08",
+   "name": "Donovan John",
+   "role": "Director",
+   "code": "A",
+   "shares": 1351.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056209/"
+  },
+  {
+   "acc": "0001493152-26-056208",
+   "date": "2026-12-08",
+   "name": "Eschenbach Carl M.",
+   "role": "Director",
+   "code": "A",
+   "shares": 1064.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056208/"
+  },
+  {
+   "acc": "0001493152-26-056207",
+   "date": "2026-12-08",
+   "name": "Twohill Lorraine",
+   "role": "Director",
+   "code": "A",
+   "shares": 1146.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056207/"
+  },
   {
    "acc": "0001493152-26-055266",
    "date": "2026-12-01",

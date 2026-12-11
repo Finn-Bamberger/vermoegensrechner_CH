@@ -6,7 +6,7 @@
  "rank": 28,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-10T08:02:51Z",
+ "updated_at": "2026-12-11T01:48:39Z",
  "periodic_accs": [
   "0000080424-22-000102",
   "0000080424-23-000014",
@@ -729,11 +729,83 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 176.53,
-  "date": "2026-12-09",
+  "price": 173.73,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000080424-26-000290",
+   "date": "2026-12-08",
+   "name": "Portman Robert Jones",
+   "role": "Director",
+   "code": "A",
+   "shares": 43.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000290/"
+  },
+  {
+   "acc": "0000080424-26-000289",
+   "date": "2026-12-08",
+   "name": "McEvoy Ashley",
+   "role": "Director",
+   "code": "A",
+   "shares": 170.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000289/"
+  },
+  {
+   "acc": "0000080424-26-000288",
+   "date": "2026-12-08",
+   "name": "McCarthy Christine M",
+   "role": "Director",
+   "code": "A",
+   "shares": 212.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000288/"
+  },
+  {
+   "acc": "0000080424-26-000287",
+   "date": "2026-12-08",
+   "name": "Kempczinski Christopher J",
+   "role": "Director",
+   "code": "A",
+   "shares": 205.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000287/"
+  },
+  {
+   "acc": "0000080424-26-000286",
+   "date": "2026-12-08",
+   "name": "JIMENEZ JOSEPH",
+   "role": "Director",
+   "code": "A",
+   "shares": 269.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000286/"
+  },
+  {
+   "acc": "0000080424-26-000285",
+   "date": "2026-12-08",
+   "name": "ARNOLD CRAIG",
+   "role": "Director",
+   "code": "A",
+   "shares": 170.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000285/"
+  },
   {
    "acc": "0000080424-26-000275",
    "date": "2026-11-12",
@@ -2389,30 +2461,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000259/"
-  },
-  {
-   "acc": "0000080424-25-000258",
-   "date": "2025-11-05",
-   "name": "Francisco Ma. Fatima",
-   "role": "CEO - Baby, Fem & Family Care",
-   "code": "G",
-   "shares": 12731.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000258/"
-  },
-  {
-   "acc": "0000080424-25-000258",
-   "date": "2025-11-05",
-   "name": "Francisco Ma. Fatima",
-   "role": "CEO - Baby, Fem & Family Care",
-   "code": "G",
-   "shares": 12731.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000258/"
   }
  ]
 }

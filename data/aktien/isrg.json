@@ -6,7 +6,7 @@
  "rank": 80,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:40:43Z",
+ "updated_at": "2026-12-11T02:27:13Z",
  "periodic_accs": [
   "0001035267-19-000038",
   "0001035267-19-000088",
@@ -808,8 +808,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 412.63,
-  "date": "2026-12-09",
+  "price": 395.64,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3788,54 +3788,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1035267/000201030125000004/"
-  },
-  {
-   "acc": "0001897970-25-000003",
-   "date": "2025-11-05",
-   "name": "Widman Fredrik",
-   "role": "VP Corporate Controller",
-   "code": "M",
-   "shares": 1908.0,
-   "price": 76.9989,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000189797025000003/"
-  },
-  {
-   "acc": "0001897970-25-000003",
-   "date": "2025-11-05",
-   "name": "Widman Fredrik",
-   "role": "VP Corporate Controller",
-   "code": "S",
-   "shares": 1908.0,
-   "price": 550.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000189797025000003/"
-  },
-  {
-   "acc": "0001897970-25-000003",
-   "date": "2025-11-05",
-   "name": "Widman Fredrik",
-   "role": "VP Corporate Controller",
-   "code": "M",
-   "shares": 159.0,
-   "price": 59.4622,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000189797025000003/"
-  },
-  {
-   "acc": "0001897970-25-000003",
-   "date": "2025-11-05",
-   "name": "Widman Fredrik",
-   "role": "VP Corporate Controller",
-   "code": "S",
-   "shares": 159.0,
-   "price": 550.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000189797025000003/"
   }
  ]
 }

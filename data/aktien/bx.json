@@ -6,7 +6,7 @@
  "rank": 89,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:51:13Z",
+ "updated_at": "2026-12-11T02:37:09Z",
  "periodic_accs": [
   "0001193125-17-251308",
   "0001193125-17-335723",
@@ -747,8 +747,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 118.93,
-  "date": "2026-12-09",
+  "price": 112.44,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2959,78 +2959,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525277805/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "C",
-   "shares": 16385953.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "C",
-   "shares": 147871.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "C",
-   "shares": 32291.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "J",
-   "shares": 1.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "J",
-   "shares": 1.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
-  },
-  {
-   "acc": "0001193125-25-267257",
-   "date": "2025-11-05",
-   "name": "Blackstone Inc.",
-   "role": "10%-Aktionär",
-   "code": "J",
-   "shares": 1.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525267257/"
   }
  ]
 }

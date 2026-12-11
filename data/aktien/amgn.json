@@ -6,7 +6,7 @@
  "rank": 51,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:08:17Z",
+ "updated_at": "2026-12-11T01:54:55Z",
  "periodic_accs": [
   "0000318154-18-000015",
   "0000318154-18-000022",
@@ -787,8 +787,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 481.92,
-  "date": "2026-12-09",
+  "price": 471.67,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2327,30 +2327,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000077/"
-  },
-  {
-   "acc": "0000318154-25-000076",
-   "date": "2025-11-05",
-   "name": "Khosla Rachna",
-   "role": "SVP, Business Development",
-   "code": "F",
-   "shares": 226.0,
-   "price": 296.7,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000076/"
-  },
-  {
-   "acc": "0000318154-25-000075",
-   "date": "2025-11-05",
-   "name": "Busch Matthew C.",
-   "role": "VP, Finance & CAO",
-   "code": "F",
-   "shares": 202.0,
-   "price": 296.7,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000075/"
   }
  ]
 }

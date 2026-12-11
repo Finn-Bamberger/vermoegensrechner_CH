@@ -6,7 +6,7 @@
  "rank": 72,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:31:23Z",
+ "updated_at": "2026-12-11T02:17:41Z",
  "periodic_accs": [
   "0000063908-17-000017",
   "0000063908-17-000025",
@@ -783,8 +783,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 282.3,
-  "date": "2026-12-09",
+  "price": 283.32,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1819,42 +1819,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000063/"
-  },
-  {
-   "acc": "0000063908-25-000061",
-   "date": "2025-11-05",
-   "name": "Steijaert Manuel JM",
-   "role": "EVP - President, IOM",
-   "code": "M",
-   "shares": 9581.0,
-   "price": 253.39,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000061/"
-  },
-  {
-   "acc": "0000063908-25-000061",
-   "date": "2025-11-05",
-   "name": "Steijaert Manuel JM",
-   "role": "EVP - President, IOM",
-   "code": "M",
-   "shares": 3553.0,
-   "price": 266.2,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000061/"
-  },
-  {
-   "acc": "0000063908-25-000061",
-   "date": "2025-11-05",
-   "name": "Steijaert Manuel JM",
-   "role": "EVP - President, IOM",
-   "code": "S",
-   "shares": 13134.0,
-   "price": 300.42,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000061/"
   }
  ]
 }

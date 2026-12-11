@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:02:42Z",
+ "updated_at": "2026-12-11T01:48:30Z",
  "periodic_accs": [
   "0000021344-18-000042",
   "0000021344-19-000014",
@@ -805,11 +805,23 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 96.08,
-  "date": "2026-12-09",
+  "price": 95.18,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000021344-26-000185",
+   "date": "2026-12-08",
+   "name": "Gehring Rob L.",
+   "role": "",
+   "code": "A",
+   "shares": 26342.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000185/"
+  },
   {
    "acc": "0000021344-26-000179",
    "date": "2026-11-27",

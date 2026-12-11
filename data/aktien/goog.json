@@ -6,7 +6,7 @@
  "rank": 3,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:00:49Z",
+ "updated_at": "2026-12-11T01:46:52Z",
  "periodic_accs": [
   "0001652044-23-000094",
   "0001652044-24-000022",
@@ -741,8 +741,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 278.59,
-  "date": "2026-12-09",
+  "price": 268.34,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -10957,102 +10957,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526193335/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 1400.0,
-   "price": 278.52,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 1600.0,
-   "price": 279.49,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 970.0,
-   "price": 280.39,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 500.0,
-   "price": 281.47,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 3791.0,
-   "price": 283.19,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 14192.0,
-   "price": 283.82,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 9947.0,
-   "price": 284.81,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
-  },
-  {
-   "acc": "0001193125-25-272562",
-   "date": "2025-11-05",
-   "name": "Pichai Sundar",
-   "role": "Chief Executive Officer",
-   "code": "S",
-   "shares": 100.0,
-   "price": 286.03,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525272562/"
   }
  ]
 }

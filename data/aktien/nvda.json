@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-10T08:00:41Z",
+ "updated_at": "2026-12-11T01:46:43Z",
  "periodic_accs": [
   "0001045810-20-000189",
   "0001045810-21-000010",
@@ -821,11 +821,83 @@
   "filed": "2026-12-09"
  },
  "quote": {
-  "price": 132.82,
-  "date": "2026-12-09",
+  "price": 125.57,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001243821-26-000009",
+   "date": "2026-12-08",
+   "name": "GAWEL SCOTT",
+   "role": "Principal Accounting Officer",
+   "code": "A",
+   "shares": 2214.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/"
+  },
+  {
+   "acc": "0001243821-26-000009",
+   "date": "2026-12-08",
+   "name": "GAWEL SCOTT",
+   "role": "Principal Accounting Officer",
+   "code": "A",
+   "shares": 72160.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/"
+  },
+  {
+   "acc": "0001696841-26-000018",
+   "date": "2026-12-08",
+   "name": "Teter Timothy S.",
+   "role": "EVP, General Counsel and Sec",
+   "code": "A",
+   "shares": 89977.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/"
+  },
+  {
+   "acc": "0001283854-26-000012",
+   "date": "2026-12-08",
+   "name": "Shoquist Debora",
+   "role": "EVP, Operations",
+   "code": "A",
+   "shares": 89977.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/"
+  },
+  {
+   "acc": "0002152188-26-000009",
+   "date": "2026-12-08",
+   "name": "Parker Nicholas P.",
+   "role": "Chief Commercial Officer",
+   "code": "A",
+   "shares": 89977.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/"
+  },
+  {
+   "acc": "0001588670-26-000016",
+   "date": "2026-12-08",
+   "name": "Kress Colette",
+   "role": "EVP & Chief Financial Officer",
+   "code": "A",
+   "shares": 209946.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/"
+  },
   {
    "acc": "0001818224-26-000008",
    "date": "2026-12-07",

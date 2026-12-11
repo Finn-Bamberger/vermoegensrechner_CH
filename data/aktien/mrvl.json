@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-10T08:09:18Z",
+ "updated_at": "2026-12-11T01:55:58Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -33,6 +33,14 @@
   "0001835632-26-000034"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-10",
+   "report_date": "2026-12-10",
+   "items": "8.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/0001628280-26-078397-index.htm"
+  },
   {
    "form": "10-Q",
    "date": "2026-12-01",
@@ -344,14 +352,6 @@
    "items": "5.07,8.01,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525140767/d635388d8k.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525140767/0001193125-25-140767-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2025-05-30",
-   "report_date": "2025-05-03",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000117/mrvl-20250503.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000117/0001835632-25-000117-index.htm"
   }
  ],
  "quarters": [
@@ -759,8 +759,8 @@
   "filed": "2026-12-01"
  },
  "quote": {
-  "price": 153.88,
-  "date": "2026-12-09",
+  "price": 145.17,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [

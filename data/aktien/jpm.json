@@ -6,7 +6,7 @@
  "rank": 15,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-10T08:01:43Z",
+ "updated_at": "2026-12-11T01:47:33Z",
  "periodic_accs": [
   "0001628280-26-008131",
   "0001628280-26-029344",
@@ -510,8 +510,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 312.69,
-  "date": "2026-12-09",
+  "price": 303.18,
+  "date": "2026-12-10",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2326,18 +2326,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520825009048/"
-  },
-  {
-   "acc": "0001225208-25-008995",
-   "date": "2025-11-05",
-   "name": "Erdoes Mary E.",
-   "role": "CEO Asset & Wealth Management",
-   "code": "G",
-   "shares": 6468.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520825008995/"
   }
  ]
 }
