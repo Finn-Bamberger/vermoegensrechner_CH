@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T01:47:06Z",
+ "updated_at": "2026-12-12T09:05:16Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -778,8 +778,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 249.89,
-  "date": "2026-12-10",
+  "price": 252.39,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4222,18 +4222,6 @@
    "role": "Executive Chair",
    "code": "G",
    "shares": 103437.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000104329825000003/"
-  },
-  {
-   "acc": "0001043298-25-000003",
-   "date": "2025-11-06",
-   "name": "BEZOS JEFFREY P",
-   "role": "Executive Chair",
-   "code": "G",
-   "shares": 909691.0,
    "price": 0.0,
    "ad": "D",
    "plan_10b5_1": false,

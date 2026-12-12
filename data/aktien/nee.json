@@ -6,7 +6,7 @@
  "rank": 76,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T02:22:10Z",
+ "updated_at": "2026-12-12T09:28:59Z",
  "periodic_accs": [
   "0000753308-19-000165",
   "0000753308-19-000207",
@@ -703,8 +703,8 @@
   "filed": "2026-04-23"
  },
  "quote": {
-  "price": 82.43,
-  "date": "2026-12-10",
+  "price": 80.04,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [

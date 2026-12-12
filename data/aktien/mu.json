@@ -6,7 +6,7 @@
  "rank": 12,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0902",
- "updated_at": "2026-12-11T01:47:24Z",
+ "updated_at": "2026-12-12T09:05:36Z",
  "periodic_accs": [
   "0000723125-17-000131",
   "0000723125-17-000166",
@@ -839,8 +839,8 @@
   "filed": "2026-10-09"
  },
  "quote": {
-  "price": 709.77,
-  "date": "2026-12-10",
+  "price": 756.75,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -5532,66 +5532,6 @@
    "code": "S",
    "shares": 146.0,
    "price": 239.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"
-  },
-  {
-   "acc": "0001242654-25-000019",
-   "date": "2025-11-06",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 4562.0,
-   "price": 240.42,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"
-  },
-  {
-   "acc": "0001242654-25-000019",
-   "date": "2025-11-06",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 2437.0,
-   "price": 241.35,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"
-  },
-  {
-   "acc": "0001242654-25-000019",
-   "date": "2025-11-06",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 382.0,
-   "price": 242.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"
-  },
-  {
-   "acc": "0001242654-25-000019",
-   "date": "2025-11-06",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 1055.0,
-   "price": 243.75,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"
-  },
-  {
-   "acc": "0001242654-25-000019",
-   "date": "2025-11-06",
-   "name": "MEHROTRA SANJAY",
-   "role": "President and CEO",
-   "code": "S",
-   "shares": 321.0,
-   "price": 245.55,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/723125/000124265425000019/"

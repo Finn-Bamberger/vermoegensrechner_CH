@@ -6,7 +6,7 @@
  "rank": 53,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T01:57:02Z",
+ "updated_at": "2026-12-12T09:09:30Z",
  "periodic_accs": [
   "0000051143-23-000021",
   "0000051143-23-000032",
@@ -777,11 +777,23 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 278.38,
-  "date": "2026-12-10",
+  "price": 275.3,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001875415-26-000006",
+   "date": "2026-12-11",
+   "name": "Fehring Nicolas A.",
+   "role": "VP, Controller",
+   "code": "G",
+   "shares": 440.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000187541526000006/"
+  },
   {
    "acc": "0002005007-26-000005",
    "date": "2026-08-26",

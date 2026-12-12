@@ -6,7 +6,7 @@
  "rank": 18,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0103",
- "updated_at": "2026-12-11T01:47:46Z",
+ "updated_at": "2026-12-12T09:06:00Z",
  "periodic_accs": [
   "0000200406-18-000055",
   "0000200406-19-000009",
@@ -810,8 +810,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 257.19,
-  "date": "2026-12-10",
+  "price": 258.48,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2599,18 +2599,6 @@
    "code": "S",
    "shares": 200.0,
    "price": 10.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312525274067/"
-  },
-  {
-   "acc": "0001193125-25-274067",
-   "date": "2025-11-06",
-   "name": "JOHNSON & JOHNSON",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 52332.0,
-   "price": 10.21,
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312525274067/"

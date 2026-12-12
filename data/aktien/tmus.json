@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T02:16:40Z",
+ "updated_at": "2026-12-12T09:23:23Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -756,8 +756,8 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 161.43,
-  "date": "2026-12-10",
+  "price": 158.27,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1708,18 +1708,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
-  },
-  {
-   "acc": "0001283699-25-000162",
-   "date": "2025-11-06",
-   "name": "Gopalan Srini",
-   "role": "President and CEO",
-   "code": "P",
-   "shares": 9800.0,
-   "price": 201.82,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000162/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 9,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T01:47:19Z",
+ "updated_at": "2026-12-12T09:05:31Z",
  "periodic_accs": [
   "0000950170-21-000046",
   "0000950170-21-000524",
@@ -838,8 +838,8 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 347.87,
-  "date": "2026-12-10",
+  "price": 349.17,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1850,18 +1850,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925110597/"
-  },
-  {
-   "acc": "0001104659-25-109263",
-   "date": "2025-11-06",
-   "name": "Musk Elon",
-   "role": "CEO",
-   "code": "A",
-   "shares": 423743904.0,
-   "price": 334.09,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925109263/"
   }
  ]
 }

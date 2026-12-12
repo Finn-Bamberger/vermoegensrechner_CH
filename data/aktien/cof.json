@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T02:49:31Z",
+ "updated_at": "2026-12-12T09:56:22Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -664,8 +664,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 170.0,
-  "date": "2026-12-10",
+  "price": 169.67,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3032,18 +3032,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/927628/000149794825000007/"
-  },
-  {
-   "acc": "0001906015-25-000006",
-   "date": "2025-11-06",
-   "name": "Blinde Neal",
-   "role": "President, Commercial Banking",
-   "code": "S",
-   "shares": 43200.0,
-   "price": 221.83,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000190601525000006/"
   }
  ]
 }

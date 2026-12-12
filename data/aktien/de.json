@@ -5,8 +5,8 @@
  "tv": "NYSE:DE",
  "rank": 66,
  "source": "SEC EDGAR",
- "fiscal_year_end": "1031",
- "updated_at": "2026-12-11T02:11:11Z",
+ "fiscal_year_end": "1101",
+ "updated_at": "2026-12-12T09:17:54Z",
  "periodic_accs": [
   "0001047469-15-009300",
   "0001047469-16-009947",
@@ -758,11 +758,107 @@
   "filed": "2026-08-27"
  },
  "quote": {
-  "price": 634.52,
-  "date": "2026-12-10",
+  "price": 629.22,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001953147-26-000002",
+   "date": "2026-12-09",
+   "name": "Rose Justin Ryan",
+   "role": "Pres Ag & Turf, Sml Ag & Turf",
+   "code": "A",
+   "shares": 1559.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000195314726000002/"
+  },
+  {
+   "acc": "0001687890-26-000004",
+   "date": "2026-12-09",
+   "name": "Reed Cory J",
+   "role": "Pres, Life Sol Cust Sup & S.M.",
+   "code": "A",
+   "shares": 1423.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000004/"
+  },
+  {
+   "acc": "0001772874-26-000002",
+   "date": "2026-12-09",
+   "name": "Pryor Felecia J.",
+   "role": "Sr VP & Chief People Officer",
+   "code": "A",
+   "shares": 1491.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000177287426000002/"
+  },
+  {
+   "acc": "0002133005-26-000006",
+   "date": "2026-12-09",
+   "name": "Norwood Terry Brent",
+   "role": "Sr VP & CFO",
+   "code": "A",
+   "shares": 1559.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000213300526000006/"
+  },
+  {
+   "acc": "0001556144-26-000004",
+   "date": "2026-12-09",
+   "name": "May John C II",
+   "role": "Chairman & CEO",
+   "code": "A",
+   "shares": 7908.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155614426000004/"
+  },
+  {
+   "acc": "0001999703-26-000002",
+   "date": "2026-12-09",
+   "name": "KOVAR DEANNA M",
+   "role": "Pres Ag & Turf, Prod & Prec Ag",
+   "code": "A",
+   "shares": 1626.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000199970326000002/"
+  },
+  {
+   "acc": "0001979674-26-000003",
+   "date": "2026-12-09",
+   "name": "Hindman Jahmy J",
+   "role": "Sr VP & Chief Technology Offcr",
+   "code": "A",
+   "shares": 1491.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000197967426000003/"
+  },
+  {
+   "acc": "0001772144-26-000008",
+   "date": "2026-12-09",
+   "name": "CAMPBELL RYAN D",
+   "role": "Pres WWC&F and Pwr Systems",
+   "code": "A",
+   "shares": 1626.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000177214426000008/"
+  },
   {
    "acc": "0001203503-26-000006",
    "date": "2026-11-02",

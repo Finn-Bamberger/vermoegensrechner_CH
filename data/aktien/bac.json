@@ -6,7 +6,7 @@
  "rank": 30,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-11T01:49:06Z",
+ "updated_at": "2026-12-12T09:07:14Z",
  "periodic_accs": [
   "0000070858-26-000157",
   "0000070858-26-000249",
@@ -449,8 +449,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 45.32,
-  "date": "2026-12-10",
+  "price": 45.33,
+  "date": "2026-12-11",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -6465,18 +6465,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000412/"
-  },
-  {
-   "acc": "0000070858-25-000409",
-   "date": "2025-11-06",
-   "name": "BANK OF AMERICA CORP /DE/",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 1.0,
-   "price": 12.54,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000409/"
   }
  ]
 }
