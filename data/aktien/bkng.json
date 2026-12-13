@@ -6,7 +6,7 @@
  "rank": 92,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:47:08Z",
+ "updated_at": "2026-12-13T01:30:58Z",
  "periodic_accs": [
   "0001075531-15-000007",
   "0001075531-15-000055",
@@ -4620,30 +4620,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1075531/000122926525000009/"
-  },
-  {
-   "acc": "0001214607-25-000007",
-   "date": "2025-11-07",
-   "name": "MYLOD ROBERT J JR",
-   "role": "Director",
-   "code": "S",
-   "shares": 40.0,
-   "price": 5000.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000121460725000007/"
-  },
-  {
-   "acc": "0001875741-25-000007",
-   "date": "2025-11-07",
-   "name": "Pisano Paulo",
-   "role": "CHIEF HUMAN RESOURCES OFFICER",
-   "code": "S",
-   "shares": 200.0,
-   "price": 5000.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000187574125000007/"
   }
  ]
 }

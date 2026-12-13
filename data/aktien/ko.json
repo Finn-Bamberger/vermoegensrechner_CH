@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:06:40Z",
+ "updated_at": "2026-12-13T01:25:09Z",
  "periodic_accs": [
   "0000021344-19-000014",
   "0000021344-19-000028",
@@ -2188,18 +2188,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000084/"
-  },
-  {
-   "acc": "0001193125-25-274202",
-   "date": "2025-11-07",
-   "name": "COCA COLA CO",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 18835460.0,
-   "price": 127.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312525274202/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 2,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0925",
- "updated_at": "2026-12-12T09:04:51Z",
+ "updated_at": "2026-12-13T01:23:40Z",
  "periodic_accs": [
   "0000320193-17-000009",
   "0000320193-17-000070",
@@ -2040,18 +2040,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000146235625000012/"
-  },
-  {
-   "acc": "0001631982-25-000011",
-   "date": "2025-11-07",
-   "name": "KONDO CHRIS",
-   "role": "Principal Accounting Officer",
-   "code": "S",
-   "shares": 3752.0,
-   "price": 271.23,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/320193/000163198225000011/"
   }
  ]
 }

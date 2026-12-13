@@ -6,7 +6,7 @@
  "rank": 51,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:09:23Z",
+ "updated_at": "2026-12-13T01:27:10Z",
  "periodic_accs": [
   "0000318154-18-000015",
   "0000318154-18-000022",
@@ -2291,42 +2291,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000080/"
-  },
-  {
-   "acc": "0000318154-25-000079",
-   "date": "2025-11-07",
-   "name": "ISHRAK OMAR",
-   "role": "Director",
-   "code": "A",
-   "shares": 218.6134,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000079/"
-  },
-  {
-   "acc": "0000318154-25-000078",
-   "date": "2025-11-07",
-   "name": "HOLLEY CHARLES M",
-   "role": "Director",
-   "code": "A",
-   "shares": 265.4591,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000078/"
-  },
-  {
-   "acc": "0000318154-25-000077",
-   "date": "2025-11-07",
-   "name": "Drake Michael V",
-   "role": "Director",
-   "code": "A",
-   "shares": 218.6134,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000077/"
   }
  ]
 }

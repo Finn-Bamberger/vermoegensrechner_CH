@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-12-12T09:06:32Z",
+ "updated_at": "2026-12-13T01:25:02Z",
  "periodic_accs": [
   "0000909832-17-000004",
   "0000909832-17-000009",
@@ -2096,18 +2096,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000148/"
-  },
-  {
-   "acc": "0000909832-25-000146",
-   "date": "2025-11-07",
-   "name": "Wilcox William Richard",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 2400.0,
-   "price": 930.13,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000146/"
   }
  ]
 }

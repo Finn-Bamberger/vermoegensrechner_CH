@@ -6,7 +6,7 @@
  "rank": 73,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:25:33Z",
+ "updated_at": "2026-12-13T01:28:48Z",
  "periodic_accs": [
   "0000316709-21-000081",
   "0000316709-22-000009",
@@ -3015,30 +3015,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/316709/000203131325000036/"
-  },
-  {
-   "acc": "0001733065-25-000012",
-   "date": "2025-11-07",
-   "name": "Craig Jonathan M.",
-   "role": "MD, Head of Investor Services",
-   "code": "M",
-   "shares": 35188.0,
-   "price": 41.98,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000173306525000012/"
-  },
-  {
-   "acc": "0001733065-25-000012",
-   "date": "2025-11-07",
-   "name": "Craig Jonathan M.",
-   "role": "MD, Head of Investor Services",
-   "code": "S",
-   "shares": 35188.0,
-   "price": 95.3458,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000173306525000012/"
   }
  ]
 }

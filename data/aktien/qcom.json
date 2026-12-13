@@ -6,7 +6,7 @@
  "rank": 63,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0927",
- "updated_at": "2026-12-12T09:14:39Z",
+ "updated_at": "2026-12-13T01:28:08Z",
  "periodic_accs": [
   "0000804328-22-000021",
   "0000804328-23-000006",
@@ -3861,102 +3861,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000089/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 880.0,
-   "price": 169.0333,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 1245.0,
-   "price": 169.9613,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 514.0,
-   "price": 170.7824,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 436.0,
-   "price": 171.9239,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 174.0,
-   "price": 172.5523,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000088",
-   "date": "2025-11-07",
-   "name": "Palkhiwala Akash J.",
-   "role": "CFO & COO",
-   "code": "S",
-   "shares": 84.0,
-   "price": 173.6417,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000088/"
-  },
-  {
-   "acc": "0000804328-25-000087",
-   "date": "2025-11-07",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "S",
-   "shares": 203.0,
-   "price": 172.87,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000087/"
-  },
-  {
-   "acc": "0000804328-25-000086",
-   "date": "2025-11-07",
-   "name": "ACE HEATHER S",
-   "role": "Chief Human Resources Officer",
-   "code": "S",
-   "shares": 1600.0,
-   "price": 172.87,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000086/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 15,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:05:46Z",
+ "updated_at": "2026-12-13T01:24:21Z",
  "periodic_accs": [
   "0001628280-26-008131",
   "0001628280-26-029344",
@@ -2314,18 +2314,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520825009130/"
-  },
-  {
-   "acc": "0001225208-25-009048",
-   "date": "2025-11-07",
-   "name": "Leopold Robin",
-   "role": "Head of Human Resources",
-   "code": "S",
-   "shares": 966.0,
-   "price": 311.9162,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520825009048/"
   }
  ]
 }

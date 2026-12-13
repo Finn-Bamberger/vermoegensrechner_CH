@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:05:16Z",
+ "updated_at": "2026-12-13T01:24:00Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -4202,30 +4202,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000104329825000005/"
-  },
-  {
-   "acc": "0001018724-25-000125",
-   "date": "2025-11-07",
-   "name": "GORELICK JAMIE S",
-   "role": "Director",
-   "code": "G",
-   "shares": 7944.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000125/"
-  },
-  {
-   "acc": "0001043298-25-000003",
-   "date": "2025-11-07",
-   "name": "BEZOS JEFFREY P",
-   "role": "Executive Chair",
-   "code": "G",
-   "shares": 103437.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000104329825000003/"
   }
  ]
 }

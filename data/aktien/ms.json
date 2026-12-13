@@ -6,7 +6,7 @@
  "rank": 41,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-12T09:08:18Z",
+ "updated_at": "2026-12-13T01:26:25Z",
  "periodic_accs": [
   "0000895421-26-000086",
   "0000895421-26-000121",
@@ -1877,18 +1877,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828025054796/"
-  },
-  {
-   "acc": "0001628280-25-050743",
-   "date": "2025-11-07",
-   "name": "Leibowitz Shelley B",
-   "role": "Director",
-   "code": "G",
-   "shares": 1800.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828025050743/"
   }
  ]
 }
