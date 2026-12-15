@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:31:27Z",
+ "updated_at": "2026-12-15T17:02:16Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -761,6 +761,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001283699-26-000140",
+   "date": "2026-12-10",
+   "name": "Nelson Mark Wolfe",
+   "role": "Chief Legal Officer & GC",
+   "code": "A",
+   "shares": 129.852,
+   "price": 162.92,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000140/"
+  },
   {
    "acc": "0001283699-26-000136",
    "date": "2026-12-03",
@@ -1669,42 +1681,6 @@
    "code": "G",
    "shares": 43318.0,
    "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
-  },
-  {
-   "acc": "0001283699-25-000164",
-   "date": "2025-11-09",
-   "name": "SIEVERT G MICHAEL",
-   "role": "Director",
-   "code": "F",
-   "shares": 44140.077,
-   "price": 207.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
-  },
-  {
-   "acc": "0001283699-25-000164",
-   "date": "2025-11-09",
-   "name": "SIEVERT G MICHAEL",
-   "role": "Director",
-   "code": "A",
-   "shares": 135915.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
-  },
-  {
-   "acc": "0001283699-25-000164",
-   "date": "2025-11-09",
-   "name": "SIEVERT G MICHAEL",
-   "role": "Director",
-   "code": "F",
-   "shares": 53482.554,
-   "price": 207.0,
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
