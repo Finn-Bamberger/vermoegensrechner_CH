@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-12T09:10:09Z",
+ "updated_at": "2026-12-14T23:16:56Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -808,11 +808,35 @@
   "filed": "2026-11-24"
  },
  "quote": {
-  "price": 338.61,
-  "date": "2026-12-11",
+  "price": 326.83,
+  "date": "2026-12-14",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001201872-26-000022",
+   "date": "2026-12-11",
+   "name": "ROCHE VINCENT",
+   "role": "Chair & CEO",
+   "code": "M",
+   "shares": 10000.0,
+   "price": 108.08,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000120187226000022/"
+  },
+  {
+   "acc": "0001201872-26-000022",
+   "date": "2026-12-11",
+   "name": "ROCHE VINCENT",
+   "role": "Chair & CEO",
+   "code": "S",
+   "shares": 10000.0,
+   "price": 331.84,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000120187226000022/"
+  },
   {
    "acc": "0000900729-26-000023",
    "date": "2026-12-10",

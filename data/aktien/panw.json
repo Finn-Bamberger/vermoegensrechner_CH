@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-12T09:07:50Z",
+ "updated_at": "2026-12-14T23:09:21Z",
  "periodic_accs": [
   "0001327567-20-000007",
   "0001327567-20-000017",
@@ -819,11 +819,23 @@
   "filed": "2026-11-19"
  },
  "quote": {
-  "price": 439.82,
-  "date": "2026-12-11",
+  "price": 430.13,
+  "date": "2026-12-14",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001493152-26-056716",
+   "date": "2026-12-10",
+   "name": "Klarich Lee",
+   "role": "EVP Chief Product & Tech Ofcr",
+   "code": "G",
+   "shares": 50000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056716/"
+  },
   {
    "acc": "0001493152-26-056427",
    "date": "2026-12-09",

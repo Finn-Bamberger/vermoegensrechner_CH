@@ -6,7 +6,7 @@
  "rank": 35,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0129",
- "updated_at": "2026-12-12T09:07:42Z",
+ "updated_at": "2026-12-14T23:09:11Z",
  "periodic_accs": [
   "0001571996-24-000036",
   "0001571996-24-000062",
@@ -784,11 +784,23 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 300.8,
-  "date": "2026-12-11",
+  "price": 298.61,
+  "date": "2026-12-14",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0002081802-26-000014",
+   "date": "2026-12-11",
+   "name": "Sharp Richard Troy",
+   "role": "Chief Accounting Officer",
+   "code": "S",
+   "shares": 1177.0,
+   "price": 301.35,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000208180226000014/"
+  },
   {
    "acc": "0002086800-26-000012",
    "date": "2026-11-24",

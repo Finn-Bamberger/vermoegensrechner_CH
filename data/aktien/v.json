@@ -6,7 +6,7 @@
  "rank": 16,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0930",
- "updated_at": "2026-12-12T09:05:57Z",
+ "updated_at": "2026-12-14T23:07:02Z",
  "periodic_accs": [
   "0001403161-16-000015",
   "0001403161-16-000022",
@@ -760,11 +760,23 @@
   "filed": "2010-02-03"
  },
  "quote": {
-  "price": 429.4,
-  "date": "2026-12-11",
+  "price": 428.69,
+  "date": "2026-12-14",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001403161-26-000172",
+   "date": "2026-12-10",
+   "name": "MCINERNEY RYAN",
+   "role": "Chief Executive Officer",
+   "code": "G",
+   "shares": 16820.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000172/"
+  },
   {
    "acc": "0001403161-26-000171",
    "date": "2026-12-03",

@@ -6,7 +6,7 @@
  "rank": 18,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0103",
- "updated_at": "2026-12-13T01:24:33Z",
+ "updated_at": "2026-12-14T23:07:06Z",
  "periodic_accs": [
   "0000200406-18-000055",
   "0000200406-19-000009",
@@ -43,6 +43,14 @@
   "0000200406-26-000197"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "items": "5.02,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-08",
@@ -354,14 +362,6 @@
    "items": "2.02,7.01,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000048/jnj-20240501.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000048/0000200406-24-000048-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-04-29",
-   "report_date": "2024-04-25",
-   "items": "5.03,5.07,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000043/jnj-20240425.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000043/0000200406-24-000043-index.htm"
   }
  ],
  "quarters": [
@@ -810,8 +810,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 258.48,
-  "date": "2026-12-11",
+  "price": 259.54,
+  "date": "2026-12-14",
   "source": "Yahoo Finance"
  },
  "insiders": [
