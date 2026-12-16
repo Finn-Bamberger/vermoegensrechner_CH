@@ -6,7 +6,7 @@
  "rank": 82,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:44:18Z",
+ "updated_at": "2026-12-16T08:21:35Z",
  "periodic_accs": [
   "0001373715-23-000035",
   "0001373715-23-000166",
@@ -795,8 +795,8 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 77.99,
-  "date": "2026-12-14",
+  "price": 77.27,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -5011,30 +5011,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000146539125000015/"
-  },
-  {
-   "acc": "0001649609-25-000014",
-   "date": "2025-11-10",
-   "name": "Canney Jacqueline P",
-   "role": "Chief People & AI Enblmt. Off.",
-   "code": "S",
-   "shares": 257.0,
-   "price": 863.86,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960925000014/"
-  },
-  {
-   "acc": "0001197952-25-000012",
-   "date": "2025-11-10",
-   "name": "ELMER RUSSELL S",
-   "role": "General Counsel",
-   "code": "S",
-   "shares": 191.0,
-   "price": 863.86,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000119795225000012/"
   }
  ]
 }

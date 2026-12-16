@@ -6,7 +6,7 @@
  "rank": 66,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-15T17:01:36Z",
+ "updated_at": "2026-12-16T08:03:40Z",
  "periodic_accs": [
   "0001047469-15-009300",
   "0001047469-16-009947",
@@ -757,11 +757,35 @@
   "filed": "2026-08-27"
  },
  "quote": {
-  "price": 626.12,
-  "date": "2026-12-14",
+  "price": 612.11,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001772874-26-000006",
+   "date": "2026-12-14",
+   "name": "Pryor Felecia J.",
+   "role": "Sr VP & Chief People Officer",
+   "code": "S",
+   "shares": 99.0,
+   "price": 636.5,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000177287426000006/"
+  },
+  {
+   "acc": "0001772874-26-000006",
+   "date": "2026-12-11",
+   "name": "Pryor Felecia J.",
+   "role": "Sr VP & Chief People Officer",
+   "code": "S",
+   "shares": 137.0,
+   "price": 636.06,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000177287426000006/"
+  },
   {
    "acc": "0001556144-26-000006",
    "date": "2026-12-11",

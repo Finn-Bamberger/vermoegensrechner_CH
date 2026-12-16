@@ -6,7 +6,7 @@
  "rank": 31,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0627",
- "updated_at": "2026-12-14T23:08:46Z",
+ "updated_at": "2026-12-16T07:53:24Z",
  "periodic_accs": [
   "0000707549-16-000014",
   "0000707549-16-000050",
@@ -809,8 +809,8 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 174.49,
-  "date": "2026-12-14",
+  "price": 171.27,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2553,30 +2553,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000146946925000004/"
-  },
-  {
-   "acc": "0001405693-25-000009",
-   "date": "2025-11-10",
-   "name": "Mayer Bethany",
-   "role": "Director",
-   "code": "G",
-   "shares": 1622.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000140569325000009/"
-  },
-  {
-   "acc": "0001405693-25-000009",
-   "date": "2025-11-10",
-   "name": "Mayer Bethany",
-   "role": "Director",
-   "code": "G",
-   "shares": 1622.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000140569325000009/"
   }
  ]
 }

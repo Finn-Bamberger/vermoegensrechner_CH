@@ -6,7 +6,7 @@
  "rank": 73,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:33:37Z",
+ "updated_at": "2026-12-16T08:11:14Z",
  "periodic_accs": [
   "0000316709-21-000081",
   "0000316709-22-000009",
@@ -731,8 +731,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 91.04,
-  "date": "2026-12-14",
+  "price": 89.12,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2955,66 +2955,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/316709/000092373825000039/"
-  },
-  {
-   "acc": "0001950787-25-000034",
-   "date": "2025-11-10",
-   "name": "Schwab-Pomerantz Carolyn",
-   "role": "Director",
-   "code": "G",
-   "shares": 298.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000195078725000034/"
-  },
-  {
-   "acc": "0001296479-25-000015",
-   "date": "2025-11-10",
-   "name": "Bettinger Walter W",
-   "role": "Co-Chairman",
-   "code": "G",
-   "shares": 61388.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000129647925000015/"
-  },
-  {
-   "acc": "0002031313-25-000036",
-   "date": "2025-11-10",
-   "name": "Woolway Paul V",
-   "role": "MD, Chief Banking Officer",
-   "code": "G",
-   "shares": 1089.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000203131325000036/"
-  },
-  {
-   "acc": "0002031313-25-000036",
-   "date": "2025-11-10",
-   "name": "Woolway Paul V",
-   "role": "MD, Chief Banking Officer",
-   "code": "G",
-   "shares": 398.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000203131325000036/"
-  },
-  {
-   "acc": "0002031313-25-000036",
-   "date": "2025-11-10",
-   "name": "Woolway Paul V",
-   "role": "MD, Chief Banking Officer",
-   "code": "G",
-   "shares": 398.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000203131325000036/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 34,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:08:53Z",
+ "updated_at": "2026-12-16T07:53:27Z",
  "periodic_accs": [
   "0000018230-19-000153",
   "0000018230-19-000224",
@@ -716,8 +716,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 532.2,
-  "date": "2026-12-14",
+  "price": 528.5,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3120,42 +3120,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-110257",
-   "date": "2025-11-10",
-   "name": "Fassino Anthony D.",
-   "role": "Group President",
-   "code": "M",
-   "shares": 12500.0,
-   "price": 196.7,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925110257/"
-  },
-  {
-   "acc": "0001104659-25-110257",
-   "date": "2025-11-10",
-   "name": "Fassino Anthony D.",
-   "role": "Group President",
-   "code": "F",
-   "shares": 4316.0,
-   "price": 569.56,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925110257/"
-  },
-  {
-   "acc": "0001104659-25-110257",
-   "date": "2025-11-10",
-   "name": "Fassino Anthony D.",
-   "role": "Group President",
-   "code": "S",
-   "shares": 8184.0,
-   "price": 570.18,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925110257/"
   }
  ]
 }

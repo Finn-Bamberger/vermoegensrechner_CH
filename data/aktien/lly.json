@@ -6,7 +6,7 @@
  "rank": 11,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:06:39Z",
+ "updated_at": "2026-12-16T07:51:43Z",
  "periodic_accs": [
   "0000059478-22-000068",
   "0000059478-22-000133",
@@ -730,8 +730,8 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 1363.35,
-  "date": "2026-12-14",
+  "price": 1347.48,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4454,66 +4454,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000065/"
-  },
-  {
-   "acc": "0000316011-25-000064",
-   "date": "2025-11-10",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 12864.0,
-   "price": 972.168,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000064/"
-  },
-  {
-   "acc": "0000316011-25-000064",
-   "date": "2025-11-10",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 3887.0,
-   "price": 973.626,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000064/"
-  },
-  {
-   "acc": "0000316011-25-000064",
-   "date": "2025-11-10",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 118.0,
-   "price": 974.089,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000064/"
-  },
-  {
-   "acc": "0001538604-25-000006",
-   "date": "2025-11-10",
-   "name": "Ricks David A",
-   "role": "President, Chair, and CEO",
-   "code": "G",
-   "shares": 24750.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000153860425000006/"
-  },
-  {
-   "acc": "0001741474-25-000006",
-   "date": "2025-11-10",
-   "name": "Skovronsky Daniel",
-   "role": "EVP, CS&PO & Pres. LRL",
-   "code": "G",
-   "shares": 179.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000174147425000006/"
   }
  ]
 }

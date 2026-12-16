@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-15T16:56:16Z",
+ "updated_at": "2026-12-16T07:52:33Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -835,8 +835,8 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 119.01,
-  "date": "2026-12-14",
+  "price": 118.44,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3551,174 +3551,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"
-  },
-  {
-   "acc": "0000858877-25-000166",
-   "date": "2025-11-10",
-   "name": "Patel Jeetendra I",
-   "role": "President and CPO",
-   "code": "A",
-   "shares": 256057.745,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000166/"
-  },
-  {
-   "acc": "0000858877-25-000166",
-   "date": "2025-11-10",
-   "name": "Patel Jeetendra I",
-   "role": "President and CPO",
-   "code": "F",
-   "shares": 161166.608,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000166/"
-  },
-  {
-   "acc": "0000858877-25-000164",
-   "date": "2025-11-10",
-   "name": "Patterson Mark",
-   "role": "EVP and CFO",
-   "code": "A",
-   "shares": 74492.385,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000164/"
-  },
-  {
-   "acc": "0000858877-25-000164",
-   "date": "2025-11-10",
-   "name": "Patterson Mark",
-   "role": "EVP and CFO",
-   "code": "F",
-   "shares": 44713.952,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000164/"
-  },
-  {
-   "acc": "0000858877-25-000162",
-   "date": "2025-11-10",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "A",
-   "shares": 959689.987,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000162/"
-  },
-  {
-   "acc": "0000858877-25-000162",
-   "date": "2025-11-10",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "F",
-   "shares": 486966.592,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000162/"
-  },
-  {
-   "acc": "0000858877-25-000160",
-   "date": "2025-11-10",
-   "name": "Stahlkopf Deborah L",
-   "role": "EVP and Chief Legal Officer",
-   "code": "A",
-   "shares": 259130.294,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000160/"
-  },
-  {
-   "acc": "0000858877-25-000160",
-   "date": "2025-11-10",
-   "name": "Stahlkopf Deborah L",
-   "role": "EVP and Chief Legal Officer",
-   "code": "F",
-   "shares": 119772.655,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000160/"
-  },
-  {
-   "acc": "0000858877-25-000158",
-   "date": "2025-11-10",
-   "name": "Subaiya Thimaya K.",
-   "role": "EVP, Operations",
-   "code": "A",
-   "shares": 60895.21,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000158/"
-  },
-  {
-   "acc": "0000858877-25-000158",
-   "date": "2025-11-10",
-   "name": "Subaiya Thimaya K.",
-   "role": "EVP, Operations",
-   "code": "F",
-   "shares": 55105.324,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000158/"
-  },
-  {
-   "acc": "0000858877-25-000156",
-   "date": "2025-11-10",
-   "name": "Tuszik Oliver",
-   "role": "EVP, Global Sales",
-   "code": "A",
-   "shares": 59083.782,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000156/"
-  },
-  {
-   "acc": "0000858877-25-000156",
-   "date": "2025-11-10",
-   "name": "Tuszik Oliver",
-   "role": "EVP, Global Sales",
-   "code": "F",
-   "shares": 40524.49,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000156/"
-  },
-  {
-   "acc": "0000858877-25-000154",
-   "date": "2025-11-10",
-   "name": "Wong Maria Victoria",
-   "role": "SVP & Chief Acctg Officer",
-   "code": "A",
-   "shares": 9492.756,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000154/"
-  },
-  {
-   "acc": "0000858877-25-000154",
-   "date": "2025-11-10",
-   "name": "Wong Maria Victoria",
-   "role": "SVP & Chief Acctg Officer",
-   "code": "F",
-   "shares": 9588.678,
-   "price": 71.07,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000154/"
   }
  ]
 }

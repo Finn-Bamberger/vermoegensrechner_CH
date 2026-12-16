@@ -6,7 +6,7 @@
  "rank": 29,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:08:17Z",
+ "updated_at": "2026-12-16T07:53:02Z",
  "periodic_accs": [
   "0000310158-18-000034",
   "0000310158-18-000039",
@@ -751,8 +751,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 138.99,
-  "date": "2026-12-14",
+  "price": 135.94,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1847,18 +1847,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000026/"
-  },
-  {
-   "acc": "0000310158-25-000061",
-   "date": "2025-11-10",
-   "name": "Downing Cristal N",
-   "role": "Chief Comm. & Public Afrs Ofcr",
-   "code": "S",
-   "shares": 7085.0,
-   "price": 87.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000061/"
   }
  ]
 }

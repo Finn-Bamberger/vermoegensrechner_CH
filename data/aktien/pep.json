@@ -6,7 +6,7 @@
  "rank": 65,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-14T23:24:48Z",
+ "updated_at": "2026-12-16T08:02:39Z",
  "periodic_accs": [
   "0000077476-15-000021",
   "0000077476-15-000036",
@@ -796,8 +796,8 @@
   "filed": "2026-10-08"
  },
  "quote": {
-  "price": 138.81,
-  "date": "2026-12-14",
+  "price": 137.36,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1976,18 +1976,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/77476/000183195825000005/"
-  },
-  {
-   "acc": "0002091921-25-000004",
-   "date": "2025-11-10",
-   "name": "Schmitt Stephen T.",
-   "role": "EVP & Chief Financial Officer",
-   "code": "A",
-   "shares": 49209.0,
-   "price": 142.25,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/77476/000209192125000004/"
   }
  ]
 }

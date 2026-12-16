@@ -6,7 +6,7 @@
  "rank": 89,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-15T17:06:18Z",
+ "updated_at": "2026-12-16T08:29:21Z",
  "periodic_accs": [
   "0001193125-17-251308",
   "0001193125-17-335723",
@@ -747,8 +747,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 110.78,
-  "date": "2026-12-14",
+  "price": 108.73,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2911,42 +2911,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525277805/"
-  },
-  {
-   "acc": "0001193125-25-280537",
-   "date": "2025-11-10",
-   "name": "Porat Ruth",
-   "role": "Director",
-   "code": "P",
-   "shares": 117.193,
-   "price": 143.4,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525280537/"
-  },
-  {
-   "acc": "0001193125-25-280537",
-   "date": "2025-11-10",
-   "name": "Porat Ruth",
-   "role": "Director",
-   "code": "P",
-   "shares": 206.9987,
-   "price": 148.92,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525280537/"
-  },
-  {
-   "acc": "0001193125-25-280537",
-   "date": "2025-11-10",
-   "name": "Porat Ruth",
-   "role": "Director",
-   "code": "P",
-   "shares": 78.129,
-   "price": 143.4,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525280537/"
   }
  ]
 }

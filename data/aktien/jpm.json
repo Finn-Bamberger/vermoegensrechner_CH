@@ -6,7 +6,7 @@
  "rank": 15,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:06:51Z",
+ "updated_at": "2026-12-16T07:51:54Z",
  "periodic_accs": [
   "0001628280-26-008131",
   "0001628280-26-029344",
@@ -14,6 +14,14 @@
   "0001628280-26-069523"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-15",
+   "report_date": "2026-12-15",
+   "items": "8.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/0001193125-26-497514-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-07",
@@ -510,8 +518,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 294.09,
-  "date": "2026-12-14",
+  "price": 290.41,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [

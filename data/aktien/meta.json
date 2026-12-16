@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:06:22Z",
+ "updated_at": "2026-12-16T07:51:30Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -748,8 +748,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 659.14,
-  "date": "2026-12-14",
+  "price": 657.72,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -7748,30 +7748,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014966/"
-  },
-  {
-   "acc": "0000950103-25-014638",
-   "date": "2025-11-10",
-   "name": "Olivan Javier",
-   "role": "Chief Operating Officer",
-   "code": "S",
-   "shares": 517.0,
-   "price": 631.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014638/"
-  },
-  {
-   "acc": "0000950103-25-014637",
-   "date": "2025-11-10",
-   "name": "Newstead Jennifer",
-   "role": "Chief Legal Officer",
-   "code": "S",
-   "shares": 516.0,
-   "price": 631.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325014637/"
   }
  ]
 }

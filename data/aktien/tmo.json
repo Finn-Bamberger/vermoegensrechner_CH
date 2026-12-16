@@ -6,7 +6,7 @@
  "rank": 47,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:10:27Z",
+ "updated_at": "2026-12-16T07:54:43Z",
  "periodic_accs": [
   "0000097745-19-000049",
   "0000097745-20-000009",
@@ -764,8 +764,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 672.39,
-  "date": "2026-12-14",
+  "price": 662.67,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4236,54 +4236,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000167/"
-  },
-  {
-   "acc": "0000097745-25-000163",
-   "date": "2025-11-10",
-   "name": "Pettiti Gianluca",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 725.0,
-   "price": 253.99,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000163/"
-  },
-  {
-   "acc": "0000097745-25-000163",
-   "date": "2025-11-10",
-   "name": "Pettiti Gianluca",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 725.0,
-   "price": 580.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000163/"
-  },
-  {
-   "acc": "0000097745-25-000163",
-   "date": "2025-11-10",
-   "name": "Pettiti Gianluca",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 2250.0,
-   "price": 294.02,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000163/"
-  },
-  {
-   "acc": "0000097745-25-000163",
-   "date": "2025-11-10",
-   "name": "Pettiti Gianluca",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 2250.0,
-   "price": 580.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000163/"
   }
  ]
 }

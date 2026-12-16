@@ -6,7 +6,7 @@
  "rank": 77,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:38:18Z",
+ "updated_at": "2026-12-16T08:15:44Z",
  "periodic_accs": [
   "0000313616-20-000093",
   "0000313616-20-000120",
@@ -773,8 +773,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 223.59,
-  "date": "2026-12-14",
+  "price": 221.93,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2097,42 +2097,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000204/"
-  },
-  {
-   "acc": "0000313616-25-000200",
-   "date": "2025-11-10",
-   "name": "Couchara Georgeann",
-   "role": "SVP, Human Resources",
-   "code": "M",
-   "shares": 4176.0,
-   "price": 88.24,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000200/"
-  },
-  {
-   "acc": "0000313616-25-000200",
-   "date": "2025-11-10",
-   "name": "Couchara Georgeann",
-   "role": "SVP, Human Resources",
-   "code": "S",
-   "shares": 4176.0,
-   "price": 210.4436,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000200/"
-  },
-  {
-   "acc": "0000313616-25-000200",
-   "date": "2025-11-10",
-   "name": "Couchara Georgeann",
-   "role": "SVP, Human Resources",
-   "code": "S",
-   "shares": 998.0,
-   "price": 210.3118,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000200/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 46,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:10:22Z",
+ "updated_at": "2026-12-16T07:54:39Z",
  "periodic_accs": [
   "0001996810-24-000008",
   "0001996810-24-000067",
@@ -466,11 +466,47 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 703.58,
-  "date": "2026-12-14",
+  "price": 706.16,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-079346",
+   "date": "2026-12-11",
+   "name": "ANGEL STEPHEN F",
+   "role": "Director",
+   "code": "P",
+   "shares": 80.0,
+   "price": 690.56,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/"
+  },
+  {
+   "acc": "0001628280-26-079346",
+   "date": "2026-12-11",
+   "name": "ANGEL STEPHEN F",
+   "role": "Director",
+   "code": "P",
+   "shares": 412.0,
+   "price": 694.25,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/"
+  },
+  {
+   "acc": "0001628280-26-079346",
+   "date": "2026-12-11",
+   "name": "ANGEL STEPHEN F",
+   "role": "Director",
+   "code": "P",
+   "shares": 1008.0,
+   "price": 696.25,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/"
+  },
   {
    "acc": "0001831149-26-000004",
    "date": "2026-12-01",

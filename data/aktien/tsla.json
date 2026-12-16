@@ -6,7 +6,7 @@
  "rank": 9,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:06:34Z",
+ "updated_at": "2026-12-16T07:51:40Z",
  "periodic_accs": [
   "0000950170-21-000046",
   "0000950170-21-000524",
@@ -20,7 +20,6 @@
   "0000950170-23-033872",
   "0001104659-25-042659",
   "0001104659-26-053166",
-  "0001564590-18-019254",
   "0001564590-18-026353",
   "0001564590-19-003165",
   "0001564590-19-013462",
@@ -838,11 +837,23 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 362.57,
-  "date": "2026-12-14",
+  "price": 366.18,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-137459",
+   "date": "2026-12-11",
+   "name": "DENHOLM ROBYN M",
+   "role": "Director",
+   "code": "M",
+   "shares": 49387.0,
+   "price": 125.81,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/"
+  },
   {
    "acc": "0001104659-26-135696",
    "date": "2026-12-07",
@@ -1838,18 +1849,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925119764/"
-  },
-  {
-   "acc": "0001104659-25-110597",
-   "date": "2025-11-10",
-   "name": "Musk Kimbal",
-   "role": "Director",
-   "code": "G",
-   "shares": 14785.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925110597/"
   }
  ]
 }

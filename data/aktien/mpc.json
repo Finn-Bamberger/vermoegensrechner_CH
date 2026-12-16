@@ -6,7 +6,7 @@
  "rank": 84,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:46:32Z",
+ "updated_at": "2026-12-16T08:23:46Z",
  "periodic_accs": [
   "0001510295-18-000024",
   "0001510295-18-000056",
@@ -736,11 +736,83 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 344.2,
-  "date": "2026-12-14",
+  "price": 335.3,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-497627",
+   "date": "2026-12-11",
+   "name": "Mannen Maryann T.",
+   "role": "Chairman, President & CEO",
+   "code": "F",
+   "shares": 1155.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497627/"
+  },
+  {
+   "acc": "0001193125-26-497622",
+   "date": "2026-12-11",
+   "name": "Lyon Shawn M",
+   "role": "SVP Log & Storage, MPLX GP LLC",
+   "code": "F",
+   "shares": 70.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497622/"
+  },
+  {
+   "acc": "0001193125-26-497617",
+   "date": "2026-12-11",
+   "name": "Hessling Ricky D.",
+   "role": "Chief Commercial Officer",
+   "code": "F",
+   "shares": 103.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497617/"
+  },
+  {
+   "acc": "0001193125-26-497610",
+   "date": "2026-12-11",
+   "name": "Henschen Michael A II",
+   "role": "Ex VP, Refining",
+   "code": "F",
+   "shares": 91.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497610/"
+  },
+  {
+   "acc": "0001193125-26-497605",
+   "date": "2026-12-11",
+   "name": "Floerke Gregory Scott",
+   "role": "Ex VP & COO, MPLX GP LLC",
+   "code": "F",
+   "shares": 70.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497605/"
+  },
+  {
+   "acc": "0001193125-26-497595",
+   "date": "2026-12-11",
+   "name": "Benson Molly R",
+   "role": "Chief Legal Ofc & Corp Sec",
+   "code": "F",
+   "shares": 103.0,
+   "price": 347.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312526497595/"
+  },
   {
    "acc": "0001193125-26-465560",
    "date": "2026-11-13",

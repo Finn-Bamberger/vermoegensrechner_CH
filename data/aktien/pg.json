@@ -6,7 +6,7 @@
  "rank": 28,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-14T23:08:05Z",
+ "updated_at": "2026-12-16T07:52:54Z",
  "periodic_accs": [
   "0000080424-22-000102",
   "0000080424-23-000014",
@@ -729,8 +729,8 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 172.72,
-  "date": "2026-12-14",
+  "price": 171.84,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2449,18 +2449,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000272/"
-  },
-  {
-   "acc": "0000080424-25-000259",
-   "date": "2025-11-10",
-   "name": "Schulten Andre",
-   "role": "Chief Financial Officer",
-   "code": "S",
-   "shares": 1.2969,
-   "price": 146.3745,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000259/"
   }
  ]
 }

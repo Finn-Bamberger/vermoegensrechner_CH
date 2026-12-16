@@ -6,7 +6,7 @@
  "rank": 68,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-14T23:27:55Z",
+ "updated_at": "2026-12-16T08:05:42Z",
  "periodic_accs": [
   "0001163165-22-000006",
   "0001163165-22-000013",
@@ -683,8 +683,8 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 125.27,
-  "date": "2026-12-14",
+  "price": 123.04,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1503,18 +1503,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286560/"
-  },
-  {
-   "acc": "0001193125-25-274729",
-   "date": "2025-11-10",
-   "name": "McRaven William H.",
-   "role": "Director",
-   "code": "P",
-   "shares": 5768.351,
-   "price": 86.6799,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525274729/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 59,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-14T23:17:57Z",
+ "updated_at": "2026-12-16T07:56:03Z",
  "periodic_accs": [
   "0001108524-23-000040",
   "0001108524-23-000048",
@@ -824,11 +824,23 @@
   "filed": "2026-12-03"
  },
  "quote": {
-  "price": 164.5,
-  "date": "2026-12-14",
+  "price": 161.1,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001108524-26-000266",
+   "date": "2026-12-14",
+   "name": "Niles Sabastian",
+   "role": "President and CLO",
+   "code": "S",
+   "shares": 372.0,
+   "price": 166.27,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000266/"
+  },
   {
    "acc": "0001108524-26-000264",
    "date": "2026-12-08",

@@ -6,7 +6,7 @@
  "rank": 71,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-15T17:02:16Z",
+ "updated_at": "2026-12-16T08:09:06Z",
  "periodic_accs": [
   "0001193125-20-214220",
   "0001283699-20-000106",
@@ -756,8 +756,8 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 157.69,
-  "date": "2026-12-14",
+  "price": 155.86,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1672,18 +1672,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000166/"
-  },
-  {
-   "acc": "0001283699-25-000164",
-   "date": "2025-11-10",
-   "name": "SIEVERT G MICHAEL",
-   "role": "Director",
-   "code": "G",
-   "shares": 43318.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000164/"
   }
  ]
 }

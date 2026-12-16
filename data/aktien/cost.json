@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-12-14T23:07:45Z",
+ "updated_at": "2026-12-16T07:52:38Z",
  "periodic_accs": [
   "0000909832-17-000004",
   "0000909832-17-000009",
@@ -796,8 +796,8 @@
   "filed": "2026-10-07"
  },
  "quote": {
-  "price": 1036.56,
-  "date": "2026-12-14",
+  "price": 1011.81,
+  "date": "2026-12-15",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2084,18 +2084,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000167/"
-  },
-  {
-   "acc": "0000909832-25-000148",
-   "date": "2025-11-10",
-   "name": "RAIKES JEFFREY S",
-   "role": "Director",
-   "code": "G",
-   "shares": 4120.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000148/"
   }
  ]
 }
