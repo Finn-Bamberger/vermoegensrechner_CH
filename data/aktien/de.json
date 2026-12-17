@@ -6,7 +6,7 @@
  "rank": 66,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-17T01:02:23Z",
+ "updated_at": "2026-12-17T18:55:18Z",
  "periodic_accs": [
   "0001047469-15-009300",
   "0001047469-16-009947",
@@ -18,6 +18,7 @@
   "0001104659-26-020158",
   "0001104659-26-067311",
   "0001104659-26-102213",
+  "0001104659-26-138268",
   "0001558370-15-001712",
   "0001558370-16-003529",
   "0001558370-16-006167",
@@ -58,6 +59,14 @@
   "0001558370-25-011789"
  ],
  "filings": [
+  {
+   "form": "10-K",
+   "date": "2026-12-17",
+   "report_date": "2026-11-01",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/0001104659-26-138268-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-02",
@@ -369,29 +378,9 @@
    "items": "5.07",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/315189/000155837024002246/de-20240228x8k.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/315189/000155837024002246/0001558370-24-002246-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2024-02-29",
-   "report_date": "2024-01-28",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/315189/000155837024002149/de-20240128x10q.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/315189/000155837024002149/0001558370-24-002149-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-11-01",
-   "revenue": 9731000000,
-   "operating_income": 1304000000,
-   "net_income": 757000000,
-   "op_cash_flow": 3426000000,
-   "gross_profit": 2189000000,
-   "capex": 226000000,
-   "sbc": 18000000,
-   "cash": 7066000000,
-   "debt": 32734000000
-  },
   {
    "end": "2021-01-31",
    "revenue": 9112000000,
@@ -634,19 +623,18 @@
    "sbc": 47000000,
    "diluted_shares": 270700000,
    "cash": 8928000000
+  },
+  {
+   "end": "2026-11-01",
+   "revenue": 12115000000,
+   "net_income": 1052000000,
+   "op_cash_flow": 2728000000,
+   "capex": 428000000,
+   "sbc": 47000000,
+   "cash": 7211000000
   }
  ],
  "annual": [
-  {
-   "end": "2016-10-31",
-   "revenue": 26644000000,
-   "operating_income": 2589000000,
-   "net_income": 1523900000,
-   "capex": 644400000,
-   "sbc": 70600000,
-   "diluted_shares": 316600000,
-   "cash": 4335800000
-  },
   {
    "end": "2017-10-29",
    "revenue": 29738000000,
@@ -749,12 +737,22 @@
    "sbc": 151000000,
    "diluted_shares": 271700000,
    "cash": 8276000000
+  },
+  {
+   "end": "2026-11-01",
+   "revenue": 47704000000,
+   "net_income": 4860000000,
+   "op_cash_flow": 5978000000,
+   "capex": 1144000000,
+   "sbc": 163000000,
+   "diluted_shares": 270800000,
+   "cash": 7211000000
   }
  ],
  "shares_outstanding": {
-  "shares": 269625412,
-  "as_of": "2026-08-02",
-  "filed": "2026-08-27"
+  "shares": 269615382,
+  "as_of": "2026-11-27",
+  "filed": "2026-12-17"
  },
  "quote": {
   "price": 604.01,
