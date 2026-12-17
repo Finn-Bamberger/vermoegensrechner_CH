@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-17T00:47:43Z",
+ "updated_at": "2026-12-17T22:47:18Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -759,11 +759,23 @@
   "filed": "2026-12-01"
  },
  "quote": {
-  "price": 159.15,
-  "date": "2026-12-16",
+  "price": 176.685,
+  "date": "2026-12-17",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-080036",
+   "date": "2026-12-15",
+   "name": "MURPHY MATTHEW J",
+   "role": "Chairman of the Board and CEO",
+   "code": "S",
+   "shares": 7500.0,
+   "price": 152.1,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080036/"
+  },
   {
    "acc": "0001628280-26-079636",
    "date": "2026-12-15",

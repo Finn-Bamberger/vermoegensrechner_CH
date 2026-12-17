@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T01:31:02Z",
+ "updated_at": "2026-12-17T23:32:14Z",
  "periodic_accs": [
   "0000875320-20-000043",
   "0000875320-21-000006",
@@ -35,6 +35,14 @@
   "0000875320-26-000291"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-17",
+   "report_date": "2026-12-15",
+   "items": "5.02,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm"
+  },
   {
    "form": "10-Q",
    "date": "2026-11-03",
@@ -346,14 +354,6 @@
    "items": "2.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532024000012/vrtx-20240205.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532024000012/0000875320-24-000012-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2023-12-08",
-   "report_date": "2023-12-08",
-   "items": "8.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532023000054/vrtx-20231208.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532023000054/0000875320-23-000054-index.htm"
   }
  ],
  "quarters": [
@@ -771,11 +771,35 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 516.94,
-  "date": "2026-12-16",
+  "price": 528.35,
+  "date": "2026-12-17",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000875320-26-000321",
+   "date": "2026-12-16",
+   "name": "LEIDEN JEFFREY M",
+   "role": "Executive Chairman",
+   "code": "F",
+   "shares": 4420.0,
+   "price": 525.91,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/"
+  },
+  {
+   "acc": "0000875320-26-000321",
+   "date": "2026-12-15",
+   "name": "LEIDEN JEFFREY M",
+   "role": "Executive Chairman",
+   "code": "A",
+   "shares": 11232.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/"
+  },
   {
    "acc": "0000875320-26-000317",
    "date": "2026-12-01",
