@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T00:55:41Z",
+ "updated_at": "2026-12-17T06:54:54Z",
  "periodic_accs": [
   "0000882095-18-000022",
   "0000882095-18-000029",
@@ -883,6 +883,18 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001123292-26-001696",
+   "date": "2026-12-14",
+   "name": "GILEAD SCIENCES, INC.",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 5896226.0,
+   "price": 14.59,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000112329226001696/"
   },
   {
    "acc": "0001310204-26-000039",
