@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:54:51Z",
+ "updated_at": "2026-12-17T00:47:18Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -783,11 +783,23 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 190.48,
-  "date": "2026-12-15",
+  "price": 204.11,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001596532-26-000332",
+   "date": "2026-12-14",
+   "name": "Nightingale Todd",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 1250.0,
+   "price": 195.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000332/"
+  },
   {
    "acc": "0001596532-26-000330",
    "date": "2026-12-11",

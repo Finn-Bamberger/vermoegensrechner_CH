@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-16T07:55:15Z",
+ "updated_at": "2026-12-17T00:47:43Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -759,11 +759,59 @@
   "filed": "2026-12-01"
  },
  "quote": {
-  "price": 149.16,
-  "date": "2026-12-15",
+  "price": 159.15,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-079636",
+   "date": "2026-12-15",
+   "name": "Durn Daniel",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 6469.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079636/"
+  },
+  {
+   "acc": "0001628280-26-079636",
+   "date": "2026-12-15",
+   "name": "Durn Daniel",
+   "role": "Chief Financial Officer",
+   "code": "F",
+   "shares": 3406.0,
+   "price": 149.16,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079636/"
+  },
+  {
+   "acc": "0001628280-26-079582",
+   "date": "2026-12-15",
+   "name": "Bharathi Sandeep",
+   "role": "President, Data Center Group",
+   "code": "M",
+   "shares": 4713.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079582/"
+  },
+  {
+   "acc": "0001628280-26-079582",
+   "date": "2026-12-15",
+   "name": "Bharathi Sandeep",
+   "role": "President, Data Center Group",
+   "code": "F",
+   "shares": 2482.0,
+   "price": 149.16,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026079582/"
+  },
   {
    "acc": "0001628280-26-076881",
    "date": "2026-12-01",

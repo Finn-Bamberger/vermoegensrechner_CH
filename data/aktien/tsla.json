@@ -6,7 +6,7 @@
  "rank": 9,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:51:40Z",
+ "updated_at": "2026-12-17T00:43:24Z",
  "periodic_accs": [
   "0000950170-21-000046",
   "0000950170-21-000524",
@@ -837,11 +837,47 @@
   "filed": "2026-10-22"
  },
  "quote": {
-  "price": 366.18,
-  "date": "2026-12-15",
+  "price": 363.56,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-137966",
+   "date": "2026-12-14",
+   "name": "Zhu Xiaotong",
+   "role": "SVP",
+   "code": "M",
+   "shares": 50000.0,
+   "price": 143.61,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/"
+  },
+  {
+   "acc": "0001104659-26-137966",
+   "date": "2026-12-14",
+   "name": "Zhu Xiaotong",
+   "role": "SVP",
+   "code": "S",
+   "shares": 19970.0,
+   "price": 363.701,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/"
+  },
+  {
+   "acc": "0001104659-26-137966",
+   "date": "2026-12-14",
+   "name": "Zhu Xiaotong",
+   "role": "SVP",
+   "code": "S",
+   "shares": 13000.0,
+   "price": 366.149,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/"
+  },
   {
    "acc": "0001104659-26-137459",
    "date": "2026-12-11",

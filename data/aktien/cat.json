@@ -6,7 +6,7 @@
  "rank": 34,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:53:27Z",
+ "updated_at": "2026-12-17T00:45:38Z",
  "periodic_accs": [
   "0000018230-19-000153",
   "0000018230-19-000224",
@@ -716,8 +716,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 528.5,
-  "date": "2026-12-15",
+  "price": 544.63,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2916,210 +2916,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925114576/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "M",
-   "shares": 8881.0,
-   "price": 219.76,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "F",
-   "shares": 3418.0,
-   "price": 570.85,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1040.0,
-   "price": 561.29,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1413.0,
-   "price": 562.27,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1640.0,
-   "price": 563.22,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 280.0,
-   "price": 563.88,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 37.0,
-   "price": 565.06,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 400.0,
-   "price": 567.26,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 653.0,
-   "price": 568.6,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "M",
-   "shares": 8000.0,
-   "price": 196.7,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "F",
-   "shares": 2756.0,
-   "price": 570.85,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1032.0,
-   "price": 561.29,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1260.0,
-   "price": 562.15,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 1480.0,
-   "price": 563.22,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 460.0,
-   "price": 564.09,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 380.0,
-   "price": 567.35,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
-  },
-  {
-   "acc": "0001104659-25-111091",
-   "date": "2025-11-11",
-   "name": "Kaiser Jason",
-   "role": "Group President",
-   "code": "S",
-   "shares": 632.0,
-   "price": 568.65,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925111091/"
   }
  ]
 }

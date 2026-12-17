@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-12-16T07:52:38Z",
+ "updated_at": "2026-12-17T00:44:38Z",
  "periodic_accs": [
   "0000909832-17-000004",
   "0000909832-17-000009",
@@ -46,9 +46,18 @@
   "0000909832-25-000169",
   "0000909832-26-000029",
   "0000909832-26-000051",
-  "0000909832-26-000093"
+  "0000909832-26-000093",
+  "0000909832-26-000185"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-16",
+   "report_date": "2026-11-22",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/0000909832-26-000185-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-10",
@@ -360,31 +369,9 @@
    "items": "2.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000026/cost-20240530.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000026/0000909832-24-000026-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-04-10",
-   "report_date": "2024-04-10",
-   "items": "8.01,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000020/cost-20240410.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000020/0000909832-24-000020-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2018-11-25",
-   "revenue": 35069000000,
-   "operating_income": 949000000,
-   "net_income": 767000000,
-   "op_cash_flow": 2177000000,
-   "gross_profit": 3688000000,
-   "capex": 730000000,
-   "sbc": 270000000,
-   "diluted_shares": 442749000,
-   "cash": 6778000000,
-   "securities": 1175000000,
-   "debt": 6480000000
-  },
   {
    "end": "2019-02-17",
    "revenue": 35396000000,
@@ -655,6 +642,19 @@
    "cash": 18946000000,
    "securities": 1050000000,
    "debt": 5670000000
+  },
+  {
+   "end": "2026-11-22",
+   "revenue": 75767000000,
+   "operating_income": 2920000000,
+   "net_income": 2514000000,
+   "op_cash_flow": 5426000000,
+   "capex": 2180000000,
+   "sbc": 490000000,
+   "diluted_shares": 444176000,
+   "cash": 22333000000,
+   "securities": 865000000,
+   "debt": 3912000000
   }
  ],
  "annual": [
@@ -791,16 +791,64 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 443129349,
-  "as_of": "2026-09-29",
-  "filed": "2026-10-07"
+  "shares": 443773236,
+  "as_of": "2026-12-09",
+  "filed": "2026-12-16"
  },
  "quote": {
-  "price": 1011.81,
-  "date": "2026-12-15",
+  "price": 1013.51,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000909832-26-000193",
+   "date": "2026-12-14",
+   "name": "Barbre Tiffany Marie",
+   "role": "",
+   "code": "S",
+   "shares": 1201.69,
+   "price": 1034.5805,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/"
+  },
+  {
+   "acc": "0000909832-26-000193",
+   "date": "2026-12-14",
+   "name": "Barbre Tiffany Marie",
+   "role": "",
+   "code": "I",
+   "shares": 2.1788,
+   "price": 1025.9572,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/"
+  },
+  {
+   "acc": "0000909832-26-000191",
+   "date": "2026-12-14",
+   "name": "MILLERCHIP GARY",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 1981.709,
+   "price": 1037.535,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/"
+  },
+  {
+   "acc": "0000909832-26-000189",
+   "date": "2026-12-14",
+   "name": "Riel Pierre",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 3833.0,
+   "price": 1036.95,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/"
+  },
   {
    "acc": "0000909832-26-000173",
    "date": "2026-12-04",

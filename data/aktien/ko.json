@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:52:46Z",
+ "updated_at": "2026-12-17T00:44:48Z",
  "periodic_accs": [
   "0000021344-19-000014",
   "0000021344-19-000028",
@@ -804,8 +804,8 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 93.33,
-  "date": "2026-12-15",
+  "price": 93.14,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2164,30 +2164,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000086/"
-  },
-  {
-   "acc": "0000021344-25-000084",
-   "date": "2025-11-11",
-   "name": "Braun Henrique",
-   "role": "EVP & Chief Operating Officer",
-   "code": "M",
-   "shares": 50545.0,
-   "price": 43.515,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000084/"
-  },
-  {
-   "acc": "0000021344-25-000084",
-   "date": "2025-11-11",
-   "name": "Braun Henrique",
-   "role": "EVP & Chief Operating Officer",
-   "code": "S",
-   "shares": 40390.0,
-   "price": 70.9313,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000084/"
   }
  ]
 }

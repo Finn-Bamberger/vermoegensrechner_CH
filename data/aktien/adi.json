@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-16T07:56:02Z",
+ "updated_at": "2026-12-17T00:53:34Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -808,11 +808,23 @@
   "filed": "2026-11-24"
  },
  "quote": {
-  "price": 323.19,
-  "date": "2026-12-15",
+  "price": 339.24,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0002009110-26-000015",
+   "date": "2026-12-15",
+   "name": "Puccio Richard C Jr",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 329.5,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000200911026000015/"
+  },
   {
    "acc": "0001201872-26-000022",
    "date": "2026-12-11",

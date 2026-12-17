@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-16T07:51:03Z",
+ "updated_at": "2026-12-17T00:42:36Z",
  "periodic_accs": [
   "0001045810-21-000010",
   "0001045810-21-000064",
@@ -820,11 +820,47 @@
   "filed": "2026-12-09"
  },
  "quote": {
-  "price": 119.22,
-  "date": "2026-12-15",
+  "price": 123.28,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001696841-26-000022",
+   "date": "2026-12-14",
+   "name": "Teter Timothy S.",
+   "role": "EVP, General Counsel and Sec",
+   "code": "S",
+   "shares": 4629.0,
+   "price": 127.2796,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/"
+  },
+  {
+   "acc": "0001696841-26-000022",
+   "date": "2026-12-14",
+   "name": "Teter Timothy S.",
+   "role": "EVP, General Counsel and Sec",
+   "code": "S",
+   "shares": 16700.0,
+   "price": 128.5293,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/"
+  },
+  {
+   "acc": "0001696841-26-000022",
+   "date": "2026-12-14",
+   "name": "Teter Timothy S.",
+   "role": "EVP, General Counsel and Sec",
+   "code": "S",
+   "shares": 9134.0,
+   "price": 129.1612,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/"
+  },
   {
    "acc": "0001588670-26-000018",
    "date": "2026-12-10",

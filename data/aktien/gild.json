@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:57:07Z",
+ "updated_at": "2026-12-17T00:55:41Z",
  "periodic_accs": [
   "0000882095-18-000022",
   "0000882095-18-000029",
@@ -783,11 +783,131 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 154.43,
-  "date": "2026-12-15",
+  "price": 155.24,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001782135-26-000041",
+   "date": "2026-12-15",
+   "name": "Mercier Johanna",
+   "role": "Chief Comm & Corp Aff Officer",
+   "code": "S",
+   "shares": 963.0,
+   "price": 156.4031,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000178213526000041/"
+  },
+  {
+   "acc": "0001782135-26-000041",
+   "date": "2026-12-15",
+   "name": "Mercier Johanna",
+   "role": "Chief Comm & Corp Aff Officer",
+   "code": "S",
+   "shares": 1037.0,
+   "price": 157.109,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000178213526000041/"
+  },
+  {
+   "acc": "0001782135-26-000041",
+   "date": "2026-12-15",
+   "name": "Mercier Johanna",
+   "role": "Chief Comm & Corp Aff Officer",
+   "code": "S",
+   "shares": 400.0,
+   "price": 158.3,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000178213526000041/"
+  },
+  {
+   "acc": "0001782135-26-000041",
+   "date": "2026-12-15",
+   "name": "Mercier Johanna",
+   "role": "Chief Comm & Corp Aff Officer",
+   "code": "S",
+   "shares": 600.0,
+   "price": 159.95,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000178213526000041/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-15",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 1100.0,
+   "price": 154.81,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-15",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 2000.0,
+   "price": 155.9741,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-15",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 800.0,
+   "price": 156.8425,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-15",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 100.0,
+   "price": 158.63,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-14",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "M",
+   "shares": 579.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
+  {
+   "acc": "0001310204-26-000039",
+   "date": "2026-12-14",
+   "name": "Dickinson Andrew D",
+   "role": "Chief Financial Officer",
+   "code": "F",
+   "shares": 579.0,
+   "price": 159.62,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/"
+  },
   {
    "acc": "0002110603-26-000017",
    "date": "2026-12-11",

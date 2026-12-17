@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:51:30Z",
+ "updated_at": "2026-12-17T00:43:10Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -748,11 +748,71 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 657.72,
-  "date": "2026-12-15",
+  "price": 677.91,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000950103-26-019375",
+   "date": "2026-12-14",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 837.0,
+   "price": 686.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/"
+  },
+  {
+   "acc": "0000950103-26-019375",
+   "date": "2026-12-14",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 686.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/"
+  },
+  {
+   "acc": "0000950103-26-019375",
+   "date": "2026-12-14",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 57.0,
+   "price": 686.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/"
+  },
+  {
+   "acc": "0000950103-26-019375",
+   "date": "2026-12-14",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 686.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/"
+  },
+  {
+   "acc": "0000950103-26-019375",
+   "date": "2026-12-14",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 408.0,
+   "price": 686.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/"
+  },
   {
    "acc": "0000950103-26-019066",
    "date": "2026-12-07",

@@ -6,7 +6,7 @@
  "rank": 92,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T08:32:41Z",
+ "updated_at": "2026-12-17T01:32:09Z",
  "periodic_accs": [
   "0001075531-15-000007",
   "0001075531-15-000055",
@@ -752,11 +752,23 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 146.51,
-  "date": "2026-12-15",
+  "price": 146.09,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001875741-26-000014",
+   "date": "2026-12-15",
+   "name": "Pisano Paulo",
+   "role": "CHIEF HUMAN RESOURCES OFFICER",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 155.14,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000187574126000014/"
+  },
   {
    "acc": "0001214612-26-000009",
    "date": "2026-11-16",

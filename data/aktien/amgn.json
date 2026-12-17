@@ -6,7 +6,7 @@
  "rank": 51,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T07:55:13Z",
+ "updated_at": "2026-12-17T00:47:41Z",
  "periodic_accs": [
   "0000318154-18-000015",
   "0000318154-18-000022",
@@ -787,8 +787,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 464.08,
-  "date": "2026-12-15",
+  "price": 466.91,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2279,18 +2279,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000081/"
-  },
-  {
-   "acc": "0000318154-25-000080",
-   "date": "2025-11-11",
-   "name": "REESE DAVID M",
-   "role": "EVP & Chief Technology Officer",
-   "code": "G",
-   "shares": 6490.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000080/"
   }
  ]
 }

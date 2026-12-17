@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T08:42:38Z",
+ "updated_at": "2026-12-17T01:41:31Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -664,11 +664,35 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 163.96,
-  "date": "2026-12-15",
+  "price": 163.51,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001741344-26-000030",
+   "date": "2026-12-15",
+   "name": "Karam Celia",
+   "role": "Pres, Retail Bank",
+   "code": "S",
+   "shares": 1888.0,
+   "price": 167.19,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/927628/000174134426000030/"
+  },
+  {
+   "acc": "0001741273-26-000027",
+   "date": "2026-12-15",
+   "name": "Dean Lia",
+   "role": "Pres, Banking & Prem. Products",
+   "code": "S",
+   "shares": 2628.0,
+   "price": 167.19,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/927628/000174127326000027/"
+  },
   {
    "acc": "0001741344-26-000028",
    "date": "2026-11-16",

@@ -6,7 +6,7 @@
  "rank": 68,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-16T08:05:42Z",
+ "updated_at": "2026-12-17T01:04:28Z",
  "periodic_accs": [
   "0001163165-22-000006",
   "0001163165-22-000013",
@@ -683,11 +683,23 @@
   "filed": "2026-11-05"
  },
  "quote": {
-  "price": 123.04,
-  "date": "2026-12-15",
+  "price": 123.54,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-499515",
+   "date": "2026-12-15",
+   "name": "LEACH TIMOTHY A",
+   "role": "Director",
+   "code": "G",
+   "shares": 13549.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526499515/"
+  },
   {
    "acc": "0001193125-26-488401",
    "date": "2026-12-03",

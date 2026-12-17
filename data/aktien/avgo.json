@@ -6,7 +6,7 @@
  "rank": 8,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-16T07:51:38Z",
+ "updated_at": "2026-12-17T00:43:22Z",
  "periodic_accs": [
   "0001730168-18-000019",
   "0001730168-18-000039",
@@ -41,9 +41,18 @@
   "0001730168-25-000121",
   "0001730168-26-000016",
   "0001730168-26-000054",
-  "0001730168-26-000080"
+  "0001730168-26-000080",
+  "0001730168-26-000094"
  ],
  "filings": [
+  {
+   "form": "10-K",
+   "date": "2026-12-16",
+   "report_date": "2026-11-01",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-09",
@@ -355,29 +364,9 @@
    "items": "",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000080/avgo-20240505.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000080/0001730168-24-000080-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-06-12",
-   "report_date": "2024-06-12",
-   "items": "2.02,8.01,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000077/avgo-20240612.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000077/0001730168-24-000077-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-11-01",
-   "revenue": 6467000000,
-   "operating_income": 1526000000,
-   "net_income": 1324000000,
-   "op_cash_flow": 3348000000,
-   "gross_profit": 3747000000,
-   "capex": 102000000,
-   "sbc": 449000000,
-   "cash": 7618000000,
-   "debt": 40994000000
-  },
   {
    "end": "2021-01-31",
    "revenue": 6655000000,
@@ -657,20 +646,21 @@
    "diluted_shares": 4887000000,
    "cash": 23975000000,
    "debt": 59419000000
+  },
+  {
+   "end": "2026-11-01",
+   "revenue": 35442000000,
+   "operating_income": 19436000000,
+   "net_income": 15719000000,
+   "op_cash_flow": 14289000000,
+   "gross_profit": 23985000000,
+   "capex": 945000000,
+   "sbc": 2041000000,
+   "cash": 28624000000,
+   "debt": 57223000000
   }
  ],
  "annual": [
-  {
-   "end": "2016-10-30",
-   "operating_income": -409000000,
-   "net_income": -1861000000,
-   "op_cash_flow": 3411000000,
-   "gross_profit": 5940000000,
-   "capex": 723000000,
-   "sbc": 679000000,
-   "diluted_shares": 383000000,
-   "cash": 3097000000
-  },
   {
    "end": "2017-10-29",
    "revenue": 17636000000,
@@ -784,19 +774,440 @@
    "diluted_shares": 4853000000,
    "cash": 16178000000,
    "debt": 65136000000
+  },
+  {
+   "end": "2026-11-01",
+   "revenue": 106531000000,
+   "operating_income": 54742000000,
+   "net_income": 45466000000,
+   "op_cash_flow": 47239000000,
+   "gross_profit": 73013000000,
+   "capex": 1958000000,
+   "sbc": 8328000000,
+   "diluted_shares": 4883000000,
+   "cash": 28624000000,
+   "debt": 57223000000
   }
  ],
  "shares_outstanding": {
-  "shares": 4773629865,
-  "as_of": "2026-08-28",
-  "filed": "2026-09-10"
+  "shares": 4783976303,
+  "as_of": "2026-11-27",
+  "filed": "2026-12-16"
  },
  "quote": {
-  "price": 349.95,
-  "date": "2026-12-15",
+  "price": 360.68,
+  "date": "2026-12-16",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 25271.0,
+   "price": 349.35,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 50182.0,
+   "price": 350.57,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 54983.0,
+   "price": 351.47,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 65157.0,
+   "price": 352.64,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 111993.0,
+   "price": 353.51,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 49040.0,
+   "price": 354.33,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 18298.0,
+   "price": 355.33,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 5970.0,
+   "price": 356.7,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 12252.0,
+   "price": 357.46,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 5097.0,
+   "price": 359.16,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 22250.0,
+   "price": 360.01,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 68020.0,
+   "price": 361.16,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 90693.0,
+   "price": 362.02,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 31767.0,
+   "price": 362.95,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 4926.0,
+   "price": 363.93,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 15285.0,
+   "price": 365.18,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 440.0,
+   "price": 365.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137886",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "G",
+   "shares": 75313.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 2431.0,
+   "price": 349.46,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 6773.0,
+   "price": 350.65,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 5857.0,
+   "price": 351.58,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 8347.0,
+   "price": 352.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 12168.0,
+   "price": 353.6,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 4609.0,
+   "price": 354.46,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 1712.0,
+   "price": 355.48,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 985.0,
+   "price": 356.85,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 960.0,
+   "price": 357.6,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 563.0,
+   "price": 359.13,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 2781.0,
+   "price": 360.14,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 8661.0,
+   "price": 361.26,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 9318.0,
+   "price": 362.12,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 2662.0,
+   "price": 363.1,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 441.0,
+   "price": 364.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
+  {
+   "acc": "0001104659-26-137882",
+   "date": "2026-12-14",
+   "name": "SAMUELI HENRY",
+   "role": "Director",
+   "code": "S",
+   "shares": 1914.0,
+   "price": 365.17,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/"
+  },
   {
    "acc": "0001104659-26-110983",
    "date": "2026-09-23",
