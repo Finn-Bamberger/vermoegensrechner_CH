@@ -6,7 +6,7 @@
  "rank": 12,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0902",
- "updated_at": "2026-12-17T22:39:48Z",
+ "updated_at": "2026-12-18T14:38:25Z",
  "periodic_accs": [
   "0000723125-17-000131",
   "0000723125-17-000166",
@@ -44,9 +44,18 @@
   "0000723125-25-000046",
   "0000723125-26-000006",
   "0000723125-26-000015",
-  "0000723125-26-000023"
+  "0000723125-26-000023",
+  "0000723125-26-000044"
  ],
  "filings": [
+  {
+   "form": "10-Q",
+   "date": "2026-12-18",
+   "report_date": "2026-12-03",
+   "items": "",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-17",
@@ -358,30 +367,9 @@
    "items": "",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000019/mu-20240530.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000019/0000723125-24-000019-index.htm"
-  },
-  {
-   "form": "8-K",
-   "date": "2024-06-26",
-   "report_date": "2024-06-26",
-   "items": "2.02,9.01",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000016/mu-20240626.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000016/0000723125-24-000016-index.htm"
   }
  ],
  "quarters": [
-  {
-   "end": "2020-12-03",
-   "revenue": 5773000000,
-   "operating_income": 866000000,
-   "net_income": 803000000,
-   "op_cash_flow": 1967000000,
-   "gross_profit": 1736000000,
-   "capex": 2738000000,
-   "sbc": 92000000,
-   "diluted_shares": 1135000000,
-   "cash": 5985000000,
-   "securities": 1047000000
-  },
   {
    "end": "2021-03-04",
    "revenue": 6236000000,
@@ -693,6 +681,19 @@
    "cash": 38364000000,
    "securities": 5070000000,
    "debt": 2792000000
+  },
+  {
+   "end": "2026-12-03",
+   "revenue": 63613000000,
+   "operating_income": 52763000000,
+   "net_income": 47211000000,
+   "op_cash_flow": 48248000000,
+   "gross_profit": 55165000000,
+   "capex": 13210000000,
+   "sbc": 461000000,
+   "diluted_shares": 1146000000,
+   "cash": 62493000000,
+   "securities": 8911000000
   }
  ],
  "annual": [
@@ -834,9 +835,9 @@
   }
  ],
  "shares_outstanding": {
-  "shares": 1131423212,
-  "as_of": "2026-10-02",
-  "filed": "2026-10-09"
+  "shares": 1130655076,
+  "as_of": "2026-12-10",
+  "filed": "2026-12-18"
  },
  "quote": {
   "price": 859.81,
