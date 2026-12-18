@@ -6,7 +6,7 @@
  "rank": 85,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T23:25:08Z",
+ "updated_at": "2026-12-18T02:03:19Z",
  "periodic_accs": [
   "0001543151-21-000014",
   "0001543151-21-000029",
@@ -9026,18 +9026,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1543151/000177538925000006/"
-  },
-  {
-   "acc": "0001609983-25-000010",
-   "date": "2025-11-12",
-   "name": "Mahendra-Rajah Prashanth",
-   "role": "CFO",
-   "code": "S",
-   "shares": 5500.0,
-   "price": 94.4062,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000160998325000010/"
   }
  ]
 }

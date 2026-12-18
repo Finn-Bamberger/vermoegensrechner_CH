@@ -6,7 +6,7 @@
  "rank": 50,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-17T22:45:13Z",
+ "updated_at": "2026-12-18T01:59:04Z",
  "periodic_accs": [
   "0000319201-17-000045",
   "0000319201-18-000008",
@@ -1970,18 +1970,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312525324797/"
-  },
-  {
-   "acc": "0001193125-25-282899",
-   "date": "2025-11-12",
-   "name": "Khan Ahmad A.",
-   "role": "President, Semi. Prod. & Cust.",
-   "code": "G",
-   "shares": 85.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312525282899/"
   }
  ]
 }

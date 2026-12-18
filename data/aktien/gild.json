@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T22:56:20Z",
+ "updated_at": "2026-12-18T02:00:09Z",
  "periodic_accs": [
   "0000882095-18-000022",
   "0000882095-18-000029",
@@ -3271,78 +3271,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020425000017/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "M",
-   "shares": 17181.0,
-   "price": 75.12,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "S",
-   "shares": 17181.0,
-   "price": 124.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "M",
-   "shares": 35965.0,
-   "price": 60.75,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "S",
-   "shares": 35965.0,
-   "price": 122.302,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "M",
-   "shares": 500.0,
-   "price": 60.75,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
-  },
-  {
-   "acc": "0001860008-25-000009",
-   "date": "2025-11-12",
-   "name": "Telman Deborah H",
-   "role": "EVP, Corporate Affairs & GC",
-   "code": "S",
-   "shares": 500.0,
-   "price": 122.904,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000186000825000009/"
   }
  ]
 }

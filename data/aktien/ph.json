@@ -6,7 +6,7 @@
  "rank": 97,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-17T23:39:18Z",
+ "updated_at": "2026-12-18T02:05:24Z",
  "periodic_accs": [
   "0000076334-18-000011",
   "0000076334-18-000046",
@@ -2540,102 +2540,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000079/"
-  },
-  {
-   "acc": "0000076334-25-000077",
-   "date": "2025-11-12",
-   "name": "Reidy Jay",
-   "role": "VP & Pres.- Aerospace Grp.",
-   "code": "M",
-   "shares": 1080.0,
-   "price": 296.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000077/"
-  },
-  {
-   "acc": "0000076334-25-000077",
-   "date": "2025-11-12",
-   "name": "Reidy Jay",
-   "role": "VP & Pres.- Aerospace Grp.",
-   "code": "F",
-   "shares": 689.0,
-   "price": 863.62,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000077/"
-  },
-  {
-   "acc": "0000076334-25-000077",
-   "date": "2025-11-12",
-   "name": "Reidy Jay",
-   "role": "VP & Pres.- Aerospace Grp.",
-   "code": "S",
-   "shares": 391.0,
-   "price": 863.62,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000077/"
-  },
-  {
-   "acc": "0000076334-25-000075",
-   "date": "2025-11-12",
-   "name": "Bendali Rachid",
-   "role": "VP & Pres.- Eng. Mat. Grp.",
-   "code": "S",
-   "shares": 1437.0,
-   "price": 852.99,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000075/"
-  },
-  {
-   "acc": "0000076334-25-000073",
-   "date": "2025-11-12",
-   "name": "Bracht Berend",
-   "role": "VP & Pres.- Motion Sys. Grp.",
-   "code": "M",
-   "shares": 3370.0,
-   "price": 296.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000073/"
-  },
-  {
-   "acc": "0000076334-25-000073",
-   "date": "2025-11-12",
-   "name": "Bracht Berend",
-   "role": "VP & Pres.- Motion Sys. Grp.",
-   "code": "F",
-   "shares": 2141.0,
-   "price": 860.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000073/"
-  },
-  {
-   "acc": "0000076334-25-000073",
-   "date": "2025-11-12",
-   "name": "Bracht Berend",
-   "role": "VP & Pres.- Motion Sys. Grp.",
-   "code": "S",
-   "shares": 1229.0,
-   "price": 863.75,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000073/"
-  },
-  {
-   "acc": "0000076334-25-000073",
-   "date": "2025-11-12",
-   "name": "Bracht Berend",
-   "role": "VP & Pres.- Motion Sys. Grp.",
-   "code": "S",
-   "shares": 2278.0,
-   "price": 865.03,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000073/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 8,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-17T22:39:40Z",
+ "updated_at": "2026-12-18T01:55:07Z",
  "periodic_accs": [
   "0001730168-18-000019",
   "0001730168-18-000039",
@@ -800,6 +800,30 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001730168-26-000098",
+   "date": "2026-12-15",
+   "name": "O'Toole Amie Thuener",
+   "role": "Chief Financial Officer",
+   "code": "F",
+   "shares": 1550.0,
+   "price": 349.95,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/"
+  },
+  {
+   "acc": "0001730168-26-000096",
+   "date": "2026-12-15",
+   "name": "Brazeal Mark David",
+   "role": "Chief Legal & Corp Affairs Ofc",
+   "code": "F",
+   "shares": 8059.0,
+   "price": 349.95,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000096/"
+  },
   {
    "acc": "0001104659-26-137886",
    "date": "2026-12-14",

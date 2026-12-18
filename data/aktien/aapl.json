@@ -6,7 +6,7 @@
  "rank": 2,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0925",
- "updated_at": "2026-12-17T22:38:52Z",
+ "updated_at": "2026-12-18T01:54:30Z",
  "periodic_accs": [
   "0000320193-17-000009",
   "0000320193-17-000070",
@@ -853,6 +853,78 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001140361-26-048649",
+   "date": "2026-12-16",
+   "name": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "code": "S",
+   "shares": 114.0,
+   "price": 326.64,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/"
+  },
+  {
+   "acc": "0001140361-26-048649",
+   "date": "2026-12-15",
+   "name": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "code": "M",
+   "shares": 239.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/"
+  },
+  {
+   "acc": "0001140361-26-048649",
+   "date": "2026-12-15",
+   "name": "Borders Ben",
+   "role": "Principal Accounting Officer",
+   "code": "F",
+   "shares": 125.0,
+   "price": 327.68,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/"
+  },
+  {
+   "acc": "0001140361-26-048647",
+   "date": "2026-12-15",
+   "name": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "code": "S",
+   "shares": 2398.0,
+   "price": 332.42,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/"
+  },
+  {
+   "acc": "0001140361-26-048647",
+   "date": "2026-12-15",
+   "name": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "code": "M",
+   "shares": 30104.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/"
+  },
+  {
+   "acc": "0001140361-26-048647",
+   "date": "2026-12-15",
+   "name": "Newstead Jennifer",
+   "role": "SVP, GC and Government Affairs",
+   "code": "F",
+   "shares": 16216.0,
+   "price": 327.68,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/"
+  },
   {
    "acc": "0001140361-26-047716",
    "date": "2026-12-08",
@@ -2028,18 +2100,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000169088226000002/"
-  },
-  {
-   "acc": "0001462356-25-000012",
-   "date": "2025-11-12",
-   "name": "Adams Katherine L.",
-   "role": "SVP, GC and Secretary",
-   "code": "G",
-   "shares": 3750.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/320193/000146235625000012/"
   }
  ]
 }

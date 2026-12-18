@@ -6,7 +6,7 @@
  "rank": 73,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T23:10:57Z",
+ "updated_at": "2026-12-18T02:01:28Z",
  "periodic_accs": [
   "0000316709-21-000081",
   "0000316709-22-000009",
@@ -2907,54 +2907,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/316709/000119302425000008/"
-  },
-  {
-   "acc": "0001649599-25-000019",
-   "date": "2025-11-12",
-   "name": "Murtagh Nigel J",
-   "role": "Chief Risk Officer",
-   "code": "G",
-   "shares": 1032.4013,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000164959925000019/"
-  },
-  {
-   "acc": "0002028977-25-000015",
-   "date": "2025-11-12",
-   "name": "Beatty Jonathan S",
-   "role": "MD, Head of Advisor Services",
-   "code": "M",
-   "shares": 3072.0,
-   "price": 46.39,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000202897725000015/"
-  },
-  {
-   "acc": "0002028977-25-000015",
-   "date": "2025-11-12",
-   "name": "Beatty Jonathan S",
-   "role": "MD, Head of Advisor Services",
-   "code": "S",
-   "shares": 3072.0,
-   "price": 98.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000202897725000015/"
-  },
-  {
-   "acc": "0000923738-25-000039",
-   "date": "2025-11-12",
-   "name": "Schwab Charles R.",
-   "role": "Co-Chairman",
-   "code": "G",
-   "shares": 52500.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000092373825000039/"
   }
  ]
 }

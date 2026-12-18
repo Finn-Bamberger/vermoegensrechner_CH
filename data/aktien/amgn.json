@@ -6,7 +6,7 @@
  "rank": 51,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T22:46:15Z",
+ "updated_at": "2026-12-18T01:59:06Z",
  "periodic_accs": [
   "0000318154-18-000015",
   "0000318154-18-000022",
@@ -2243,42 +2243,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/"
-  },
-  {
-   "acc": "0000318154-25-000080",
-   "date": "2025-11-12",
-   "name": "REESE DAVID M",
-   "role": "EVP & Chief Technology Officer",
-   "code": "G",
-   "shares": 309.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000080/"
-  },
-  {
-   "acc": "0000318154-25-000082",
-   "date": "2025-11-12",
-   "name": "Khosla Rachna",
-   "role": "SVP, Business Development",
-   "code": "S",
-   "shares": 890.0,
-   "price": 336.2422,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000082/"
-  },
-  {
-   "acc": "0000318154-25-000081",
-   "date": "2025-11-12",
-   "name": "Gordon Murdo",
-   "role": "EVP, Global Commercial Ops",
-   "code": "S",
-   "shares": 6879.0,
-   "price": 336.8326,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000081/"
   }
  ]
 }

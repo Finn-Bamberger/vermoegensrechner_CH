@@ -6,7 +6,7 @@
  "rank": 47,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T22:43:44Z",
+ "updated_at": "2026-12-18T01:58:31Z",
  "periodic_accs": [
   "0000097745-19-000049",
   "0000097745-20-000009",
@@ -4224,18 +4224,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000166/"
-  },
-  {
-   "acc": "0000097745-25-000167",
-   "date": "2025-11-12",
-   "name": "Britt Lisa P.",
-   "role": "Sr. VP and Chief HR Officer",
-   "code": "S",
-   "shares": 1057.577,
-   "price": 588.265,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000167/"
   }
  ]
 }

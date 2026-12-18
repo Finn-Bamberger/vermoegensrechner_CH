@@ -6,7 +6,7 @@
  "rank": 18,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0103",
- "updated_at": "2026-12-17T22:40:15Z",
+ "updated_at": "2026-12-18T01:55:35Z",
  "periodic_accs": [
   "0000200406-18-000055",
   "0000200406-19-000009",
@@ -2578,18 +2578,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312525296047/"
-  },
-  {
-   "acc": "0001193125-25-282669",
-   "date": "2025-11-12",
-   "name": "JOHNSON & JOHNSON",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 1000.0,
-   "price": 10.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312525282669/"
   }
  ]
 }

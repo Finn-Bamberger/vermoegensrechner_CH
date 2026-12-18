@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-17T22:43:52Z",
+ "updated_at": "2026-12-18T01:58:40Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -788,6 +788,114 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 7456.0,
+   "price": 188.3187,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 21620.0,
+   "price": 189.2737,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 76716.0,
+   "price": 190.35,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 80259.0,
+   "price": 191.2995,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 77749.0,
+   "price": 192.2116,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 26647.0,
+   "price": 193.2124,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 7273.0,
+   "price": 194.2187,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 1960.0,
+   "price": 195.3429,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
+  {
+   "acc": "0001596532-26-000334",
+   "date": "2026-12-15",
+   "name": "BECHTOLSHEIM ANDREAS",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 320.0,
+   "price": 195.8524,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/"
+  },
   {
    "acc": "0001596532-26-000332",
    "date": "2026-12-14",
