@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-17T22:39:58Z",
+ "updated_at": "2026-12-18T22:59:40Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -723,11 +723,35 @@
   "filed": "2026-11-30"
  },
  "quote": {
-  "price": 120.12,
-  "date": "2026-12-17",
+  "price": 121.78,
+  "date": "2026-12-18",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001992808-26-000032",
+   "date": "2026-12-17",
+   "name": "Nicholas Christopher James",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 2900.0,
+   "price": 118.5703,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/"
+  },
+  {
+   "acc": "0001696737-26-000024",
+   "date": "2026-12-17",
+   "name": "Furner John R.",
+   "role": "President & CEO",
+   "code": "S",
+   "shares": 13125.0,
+   "price": 118.5656,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673726000024/"
+  },
   {
    "acc": "0001579299-26-000031",
    "date": "2026-12-01",

@@ -6,7 +6,7 @@
  "rank": 50,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-18T14:41:20Z",
+ "updated_at": "2026-12-18T23:04:08Z",
  "periodic_accs": [
   "0000319201-17-000045",
   "0000319201-18-000008",
@@ -754,11 +754,23 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 151.3,
-  "date": "2026-12-17",
+  "price": 152.82,
+  "date": "2026-12-18",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-503289",
+   "date": "2026-12-17",
+   "name": "Spears Kirsten M.",
+   "role": "Director",
+   "code": "A",
+   "shares": 1457.686,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526503289/"
+  },
   {
    "acc": "0001193125-26-499336",
    "date": "2026-12-15",
