@@ -6,7 +6,7 @@
  "rank": 73,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:26:38Z",
+ "updated_at": "2026-12-19T02:02:18Z",
  "periodic_accs": [
   "0000316709-21-000081",
   "0000316709-22-000009",
@@ -2895,18 +2895,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/316709/000173992925000018/"
-  },
-  {
-   "acc": "0001193024-25-000008",
-   "date": "2025-11-13",
-   "name": "SNEED PAULA A",
-   "role": "Director",
-   "code": "G",
-   "shares": 8680.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000119302425000008/"
   }
  ]
 }

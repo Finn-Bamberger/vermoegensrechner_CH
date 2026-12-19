@@ -6,7 +6,7 @@
  "rank": 82,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:37:18Z",
+ "updated_at": "2026-12-19T02:03:42Z",
  "periodic_accs": [
   "0001373715-23-000035",
   "0001373715-23-000166",
@@ -4831,42 +4831,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000119795225000016/"
-  },
-  {
-   "acc": "0001197952-25-000014",
-   "date": "2025-11-13",
-   "name": "ELMER RUSSELL S",
-   "role": "General Counsel",
-   "code": "S",
-   "shares": 62.0,
-   "price": 852.38,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000119795225000014/"
-  },
-  {
-   "acc": "0001259158-25-000004",
-   "date": "2025-11-13",
-   "name": "LUDDY FREDERIC B",
-   "role": "Director",
-   "code": "G",
-   "shares": 3515.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000125915825000004/"
-  },
-  {
-   "acc": "0001649609-25-000016",
-   "date": "2025-11-13",
-   "name": "Canney Jacqueline P",
-   "role": "Chief People & AI Enblmt. Off.",
-   "code": "S",
-   "shares": 66.0,
-   "price": 852.38,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000164960925000016/"
   }
  ]
 }

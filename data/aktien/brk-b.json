@@ -6,7 +6,7 @@
  "rank": 10,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T22:59:26Z",
+ "updated_at": "2026-12-19T01:57:10Z",
  "periodic_accs": [
   "0000950123-19-009995",
   "0000950170-22-022287",
@@ -626,6 +626,78 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 174381.0,
+   "price": 80.2218,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 1961061.0,
+   "price": 81.6324,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 274376.0,
+   "price": 81.9691,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-17",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 288396.0,
+   "price": 79.3968,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-17",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 377258.0,
+   "price": 79.9921,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "acc": "0001193125-26-503585",
+   "date": "2026-12-16",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 740290.0,
+   "price": 79.3953,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
   {
    "acc": "0001193125-26-468887",
    "date": "2026-11-17",

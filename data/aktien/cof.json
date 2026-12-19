@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:58:20Z",
+ "updated_at": "2026-12-19T02:06:17Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -3032,30 +3032,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/927628/000174127325000006/"
-  },
-  {
-   "acc": "0001497948-25-000007",
-   "date": "2025-11-13",
-   "name": "LaPrade,III Frank G.",
-   "role": "Chief Enterprise Srvcs Officer",
-   "code": "S",
-   "shares": 4276.0,
-   "price": 220.84,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000149794825000007/"
-  },
-  {
-   "acc": "0001497948-25-000007",
-   "date": "2025-11-13",
-   "name": "LaPrade,III Frank G.",
-   "role": "Chief Enterprise Srvcs Officer",
-   "code": "S",
-   "shares": 13564.0,
-   "price": 222.41,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/927628/000149794825000007/"
   }
  ]
 }

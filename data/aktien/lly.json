@@ -6,7 +6,7 @@
  "rank": 11,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T22:59:28Z",
+ "updated_at": "2026-12-19T01:57:12Z",
  "periodic_accs": [
   "0000059478-22-000068",
   "0000059478-22-000133",
@@ -3854,42 +3854,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000073/"
-  },
-  {
-   "acc": "0000316011-25-000071",
-   "date": "2025-11-13",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 45246.0,
-   "price": 1030.21,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000071/"
-  },
-  {
-   "acc": "0000316011-25-000071",
-   "date": "2025-11-13",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 1360.0,
-   "price": 1031.777,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000071/"
-  },
-  {
-   "acc": "0001561539-25-000006",
-   "date": "2025-11-13",
-   "name": "Zakrowski Donald A",
-   "role": "SVP, Finance, & CAO",
-   "code": "S",
-   "shares": 1000.0,
-   "price": 1010.5,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000156153925000006/"
   }
  ]
 }

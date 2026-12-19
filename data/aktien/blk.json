@@ -6,7 +6,7 @@
  "rank": 67,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:19:54Z",
+ "updated_at": "2026-12-19T02:01:44Z",
  "periodic_accs": [
   "0001193125-26-071966",
   "0001193125-26-208766",
@@ -2015,18 +2015,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238325002970/"
-  },
-  {
-   "acc": "0002012383-25-002952",
-   "date": "2025-11-13",
-   "name": "KAPITO ROBERT",
-   "role": "President",
-   "code": "G",
-   "shares": 1000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238325002952/"
   }
  ]
 }

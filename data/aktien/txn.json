@@ -6,7 +6,7 @@
  "rank": 42,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:02:59Z",
+ "updated_at": "2026-12-19T01:59:37Z",
  "periodic_accs": [
   "0000097476-19-000009",
   "0000097476-20-000009",
@@ -2511,30 +2511,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000071/"
-  },
-  {
-   "acc": "0000097476-25-000069",
-   "date": "2025-11-13",
-   "name": "Witzsche Christine",
-   "role": "Sr. Vice President",
-   "code": "M",
-   "shares": 1000.0,
-   "price": 52.93,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000069/"
-  },
-  {
-   "acc": "0000097476-25-000069",
-   "date": "2025-11-13",
-   "name": "Witzsche Christine",
-   "role": "Sr. Vice President",
-   "code": "S",
-   "shares": 1000.0,
-   "price": 164.3062,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000069/"
   }
  ]
 }
