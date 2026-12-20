@@ -6,7 +6,7 @@
  "rank": 97,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0630",
- "updated_at": "2026-12-18T23:54:47Z",
+ "updated_at": "2026-12-20T03:29:19Z",
  "periodic_accs": [
   "0000076334-18-000011",
   "0000076334-18-000046",
@@ -2516,30 +2516,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000081/"
-  },
-  {
-   "acc": "0000076334-25-000079",
-   "date": "2025-11-14",
-   "name": "Ives Angela R",
-   "role": "VP & Controller",
-   "code": "G",
-   "shares": 10.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000079/"
-  },
-  {
-   "acc": "0000076334-25-000079",
-   "date": "2025-11-14",
-   "name": "Ives Angela R",
-   "role": "VP & Controller",
-   "code": "G",
-   "shares": 10.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633425000079/"
   }
  ]
 }

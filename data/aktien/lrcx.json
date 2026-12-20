@@ -6,7 +6,7 @@
  "rank": 31,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0627",
- "updated_at": "2026-12-18T23:01:50Z",
+ "updated_at": "2026-12-20T03:22:48Z",
  "periodic_accs": [
   "0000707549-16-000014",
   "0000707549-16-000050",
@@ -2541,18 +2541,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/707549/000134360025000006/"
-  },
-  {
-   "acc": "0001469469-25-000004",
-   "date": "2025-11-14",
-   "name": "Bettinger Douglas R",
-   "role": "Chief Financial Officer & EVP",
-   "code": "S",
-   "shares": 40080.0,
-   "price": 150.6,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/707549/000146946925000004/"
   }
  ]
 }

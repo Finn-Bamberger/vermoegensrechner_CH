@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-19T02:05:06Z",
+ "updated_at": "2026-12-20T03:28:32Z",
  "periodic_accs": [
   "0000875320-20-000043",
   "0000875320-21-000006",
@@ -3175,66 +3175,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000236/"
-  },
-  {
-   "acc": "0000875320-25-000234",
-   "date": "2025-11-14",
-   "name": "LEIDEN JEFFREY M",
-   "role": "Executive Chairman",
-   "code": "M",
-   "shares": 13835.0,
-   "price": 91.05,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000234/"
-  },
-  {
-   "acc": "0000875320-25-000234",
-   "date": "2025-11-14",
-   "name": "LEIDEN JEFFREY M",
-   "role": "Executive Chairman",
-   "code": "M",
-   "shares": 39769.0,
-   "price": 86.52,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000234/"
-  },
-  {
-   "acc": "0000875320-25-000234",
-   "date": "2025-11-14",
-   "name": "LEIDEN JEFFREY M",
-   "role": "Executive Chairman",
-   "code": "S",
-   "shares": 32234.0,
-   "price": 440.3,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000234/"
-  },
-  {
-   "acc": "0000875320-25-000234",
-   "date": "2025-11-14",
-   "name": "LEIDEN JEFFREY M",
-   "role": "Executive Chairman",
-   "code": "S",
-   "shares": 21330.0,
-   "price": 441.35,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000234/"
-  },
-  {
-   "acc": "0000875320-25-000234",
-   "date": "2025-11-14",
-   "name": "LEIDEN JEFFREY M",
-   "role": "Executive Chairman",
-   "code": "S",
-   "shares": 40.0,
-   "price": 442.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000234/"
   }
  ]
 }

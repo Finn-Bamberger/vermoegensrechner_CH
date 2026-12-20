@@ -6,7 +6,7 @@
  "rank": 68,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:20:55Z",
+ "updated_at": "2026-12-20T03:25:45Z",
  "periodic_accs": [
   "0001163165-22-000006",
   "0001163165-22-000013",
@@ -1395,126 +1395,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525307055/"
-  },
-  {
-   "acc": "0001193125-25-286565",
-   "date": "2025-11-14",
-   "name": "Rose Kelly Brunetti",
-   "role": "SVP & General Counsel",
-   "code": "M",
-   "shares": 446.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286565/"
-  },
-  {
-   "acc": "0001193125-25-286565",
-   "date": "2025-11-14",
-   "name": "Rose Kelly Brunetti",
-   "role": "SVP & General Counsel",
-   "code": "F",
-   "shares": 446.0,
-   "price": 90.245,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286565/"
-  },
-  {
-   "acc": "0001193125-25-286564",
-   "date": "2025-11-14",
-   "name": "Olds Nicholas G",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 498.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286564/"
-  },
-  {
-   "acc": "0001193125-25-286564",
-   "date": "2025-11-14",
-   "name": "Olds Nicholas G",
-   "role": "Executive Vice President",
-   "code": "F",
-   "shares": 498.0,
-   "price": 90.245,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286564/"
-  },
-  {
-   "acc": "0001193125-25-286563",
-   "date": "2025-11-14",
-   "name": "LUNDQUIST ANDREW D",
-   "role": "Senior Vice President",
-   "code": "M",
-   "shares": 211.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286563/"
-  },
-  {
-   "acc": "0001193125-25-286563",
-   "date": "2025-11-14",
-   "name": "LUNDQUIST ANDREW D",
-   "role": "Senior Vice President",
-   "code": "F",
-   "shares": 211.0,
-   "price": 90.245,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286563/"
-  },
-  {
-   "acc": "0001193125-25-286561",
-   "date": "2025-11-14",
-   "name": "LEACH TIMOTHY A",
-   "role": "Director",
-   "code": "M",
-   "shares": 324.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286561/"
-  },
-  {
-   "acc": "0001193125-25-286561",
-   "date": "2025-11-14",
-   "name": "LEACH TIMOTHY A",
-   "role": "Director",
-   "code": "F",
-   "shares": 324.0,
-   "price": 90.245,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286561/"
-  },
-  {
-   "acc": "0001193125-25-286560",
-   "date": "2025-11-14",
-   "name": "Lance Ryan Michael",
-   "role": "Chairman and CEO",
-   "code": "M",
-   "shares": 2195.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286560/"
-  },
-  {
-   "acc": "0001193125-25-286560",
-   "date": "2025-11-14",
-   "name": "Lance Ryan Michael",
-   "role": "Chairman and CEO",
-   "code": "F",
-   "shares": 2195.0,
-   "price": 90.245,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312525286560/"
   }
  ]
 }

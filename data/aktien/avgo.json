@@ -6,7 +6,7 @@
  "rank": 8,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-18T22:59:23Z",
+ "updated_at": "2026-12-20T03:21:14Z",
  "periodic_accs": [
   "0001730168-18-000019",
   "0001730168-18-000039",
@@ -4963,18 +4963,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465925119782/"
-  },
-  {
-   "acc": "0001730168-25-000112",
-   "date": "2025-11-14",
-   "name": "PAGE JUSTINE",
-   "role": "Director",
-   "code": "S",
-   "shares": 800.0,
-   "price": 331.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000112/"
   }
  ]
 }

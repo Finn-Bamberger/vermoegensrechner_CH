@@ -6,7 +6,7 @@
  "rank": 72,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:25:29Z",
+ "updated_at": "2026-12-20T03:26:10Z",
  "periodic_accs": [
   "0000063908-17-000017",
   "0000063908-17-000025",
@@ -1807,18 +1807,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000065/"
-  },
-  {
-   "acc": "0000063908-25-000063",
-   "date": "2025-11-14",
-   "name": "Erlinger Joseph M.",
-   "role": "President, McDonald's USA",
-   "code": "S",
-   "shares": 3195.0,
-   "price": 305.82,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000063/"
   }
  ]
 }

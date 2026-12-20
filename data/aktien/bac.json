@@ -6,7 +6,7 @@
  "rank": 30,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-19T01:58:38Z",
+ "updated_at": "2026-12-20T03:22:39Z",
  "periodic_accs": [
   "0000070858-26-000157",
   "0000070858-26-000249",
@@ -6405,18 +6405,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000464/"
-  },
-  {
-   "acc": "0000070858-25-000469",
-   "date": "2025-11-14",
-   "name": "BANK OF AMERICA CORP /DE/",
-   "role": "10%-Aktionär",
-   "code": "P",
-   "shares": 1164.0,
-   "price": 24.76,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000469/"
   }
  ]
 }

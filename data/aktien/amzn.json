@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T22:59:06Z",
+ "updated_at": "2026-12-20T03:21:02Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -4190,18 +4190,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000151727625000005/"
-  },
-  {
-   "acc": "0001043298-25-000005",
-   "date": "2025-11-14",
-   "name": "BEZOS JEFFREY P",
-   "role": "Executive Chair",
-   "code": "G",
-   "shares": 42610.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000104329825000005/"
   }
  ]
 }

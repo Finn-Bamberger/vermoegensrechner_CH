@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:00:58Z",
+ "updated_at": "2026-12-20T03:22:11Z",
  "periodic_accs": [
   "0000021344-19-000014",
   "0000021344-19-000028",
@@ -2152,18 +2152,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000088/"
-  },
-  {
-   "acc": "0000021344-25-000086",
-   "date": "2025-11-14",
-   "name": "ARROYO MANUEL",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 139689.0,
-   "price": 70.8045,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000086/"
   }
  ]
 }

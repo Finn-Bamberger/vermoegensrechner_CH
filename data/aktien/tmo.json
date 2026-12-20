@@ -6,7 +6,7 @@
  "rank": 47,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-19T02:00:01Z",
+ "updated_at": "2026-12-20T03:23:58Z",
  "periodic_accs": [
   "0000097745-19-000049",
   "0000097745-20-000009",
@@ -4188,18 +4188,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000172/"
-  },
-  {
-   "acc": "0000097745-25-000169",
-   "date": "2025-11-14",
-   "name": "Williamson Stephen",
-   "role": "Sr. VP and CFO",
-   "code": "G",
-   "shares": 433.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000169/"
   }
  ]
 }

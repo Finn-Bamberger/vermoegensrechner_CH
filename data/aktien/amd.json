@@ -6,7 +6,7 @@
  "rank": 13,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-18T22:59:35Z",
+ "updated_at": "2026-12-20T03:21:21Z",
  "periodic_accs": [
   "0000002488-18-000068",
   "0000002488-18-000128",
@@ -5241,126 +5241,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "M",
-   "shares": 17108.0,
-   "price": 34.19,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1876.0,
-   "price": 235.87,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1100.0,
-   "price": 236.48,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 600.0,
-   "price": 238.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1700.0,
-   "price": 238.86,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 5277.0,
-   "price": 240.13,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1848.0,
-   "price": 240.92,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 2100.0,
-   "price": 242.39,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1600.0,
-   "price": 243.35,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
-  },
-  {
-   "acc": "0000002488-25-000168",
-   "date": "2025-11-14",
-   "name": "Papermaster Mark D",
-   "role": "Chief Technology Officer & EVP",
-   "code": "S",
-   "shares": 1007.0,
-   "price": 243.98,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000168/"
   }
  ]
 }
