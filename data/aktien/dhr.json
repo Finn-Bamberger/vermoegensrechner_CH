@@ -6,7 +6,7 @@
  "rank": 77,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:31:22Z",
+ "updated_at": "2026-12-21T02:32:24Z",
  "periodic_accs": [
   "0000313616-20-000093",
   "0000313616-20-000120",
@@ -1929,54 +1929,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000214/"
-  },
-  {
-   "acc": "0000313616-25-000212",
-   "date": "2025-11-15",
-   "name": "GRAY R BRADLEY",
-   "role": "SVP Strategic Development",
-   "code": "F",
-   "shares": 1402.0,
-   "price": 221.21,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000212/"
-  },
-  {
-   "acc": "0000313616-25-000211",
-   "date": "2025-11-15",
-   "name": "Leiken Jonathan",
-   "role": "SVP- General Counsel",
-   "code": "A",
-   "shares": 10172.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000211/"
-  },
-  {
-   "acc": "0000313616-25-000210",
-   "date": "2025-11-15",
-   "name": "Milosevich Gregory M",
-   "role": "Executive Vice President",
-   "code": "F",
-   "shares": 35.0,
-   "price": 221.21,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000210/"
-  },
-  {
-   "acc": "0000313616-25-000209",
-   "date": "2025-11-15",
-   "name": "Sawyer Montgomery Julie A",
-   "role": "Executive Vice President",
-   "code": "F",
-   "shares": 265.0,
-   "price": 221.21,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000209/"
   }
  ]
 }

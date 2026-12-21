@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-20T03:21:02Z",
+ "updated_at": "2026-12-21T02:26:12Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -4106,90 +4106,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000165971925000003/"
-  },
-  {
-   "acc": "0001018724-25-000129",
-   "date": "2025-11-15",
-   "name": "Herrington Douglas J",
-   "role": "CEO Worldwide Amazon Stores",
-   "code": "M",
-   "shares": 11959.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000129/"
-  },
-  {
-   "acc": "0001184756-25-000004",
-   "date": "2025-11-15",
-   "name": "STONESIFER PATRICIA Q",
-   "role": "Director",
-   "code": "M",
-   "shares": 2473.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000118475625000004/"
-  },
-  {
-   "acc": "0001209522-25-000007",
-   "date": "2025-11-15",
-   "name": "RUBINSTEIN JONATHAN",
-   "role": "Director",
-   "code": "M",
-   "shares": 2473.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000120952225000007/"
-  },
-  {
-   "acc": "0001018724-25-000127",
-   "date": "2025-11-15",
-   "name": "Huttenlocher Daniel P",
-   "role": "Director",
-   "code": "M",
-   "shares": 2473.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000127/"
-  },
-  {
-   "acc": "0001659719-25-000003",
-   "date": "2025-11-15",
-   "name": "Alexander Keith Brian",
-   "role": "Director",
-   "code": "M",
-   "shares": 2605.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000165971925000003/"
-  },
-  {
-   "acc": "0001284323-25-000004",
-   "date": "2025-11-15",
-   "name": "SMITH BRAD D",
-   "role": "Director",
-   "code": "M",
-   "shares": 2605.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000128432325000004/"
-  },
-  {
-   "acc": "0001517276-25-000005",
-   "date": "2025-11-15",
-   "name": "COOPER EDITH W",
-   "role": "Director",
-   "code": "M",
-   "shares": 2042.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000151727625000005/"
   }
  ]
 }

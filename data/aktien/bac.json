@@ -6,7 +6,7 @@
  "rank": 30,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-20T03:22:39Z",
+ "updated_at": "2026-12-21T02:27:58Z",
  "periodic_accs": [
   "0000070858-26-000157",
   "0000070858-26-000249",
@@ -6309,102 +6309,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000470/"
-  },
-  {
-   "acc": "0000070858-25-000467",
-   "date": "2025-11-15",
-   "name": "Schimpf Eric A.",
-   "role": "Pres, Merrill Wealth Mgmt",
-   "code": "M",
-   "shares": 1234.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000467/"
-  },
-  {
-   "acc": "0000070858-25-000467",
-   "date": "2025-11-15",
-   "name": "Schimpf Eric A.",
-   "role": "Pres, Merrill Wealth Mgmt",
-   "code": "F",
-   "shares": 524.0,
-   "price": 52.61,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000467/"
-  },
-  {
-   "acc": "0000070858-25-000466",
-   "date": "2025-11-15",
-   "name": "Hans Lindsay D.",
-   "role": "Pres, Merrill Wealth Mgmt",
-   "code": "M",
-   "shares": 975.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000466/"
-  },
-  {
-   "acc": "0000070858-25-000466",
-   "date": "2025-11-15",
-   "name": "Hans Lindsay D.",
-   "role": "Pres, Merrill Wealth Mgmt",
-   "code": "F",
-   "shares": 471.0,
-   "price": 52.61,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000466/"
-  },
-  {
-   "acc": "0000070858-25-000465",
-   "date": "2025-11-15",
-   "name": "Gopalkrishnan Hari",
-   "role": "Chief Tech & Info Officer",
-   "code": "M",
-   "shares": 2703.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000465/"
-  },
-  {
-   "acc": "0000070858-25-000465",
-   "date": "2025-11-15",
-   "name": "Gopalkrishnan Hari",
-   "role": "Chief Tech & Info Officer",
-   "code": "F",
-   "shares": 1383.0,
-   "price": 52.61,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000465/"
-  },
-  {
-   "acc": "0000070858-25-000464",
-   "date": "2025-11-15",
-   "name": "MOYNIHAN BRIAN T",
-   "role": "Chair and CEO",
-   "code": "M",
-   "shares": 17891.0,
-   "price": null,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000464/"
-  },
-  {
-   "acc": "0000070858-25-000464",
-   "date": "2025-11-15",
-   "name": "MOYNIHAN BRIAN T",
-   "role": "Chair and CEO",
-   "code": "D",
-   "shares": 17891.0,
-   "price": 52.61,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000464/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-18T23:04:12Z",
+ "updated_at": "2026-12-21T02:29:51Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -3307,30 +3307,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828025055852/"
-  },
-  {
-   "acc": "0001628280-25-052721",
-   "date": "2025-11-15",
-   "name": "Casper Mark",
-   "role": "EVP & Chief Legal Officer",
-   "code": "M",
-   "shares": 2486.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828025052721/"
-  },
-  {
-   "acc": "0001628280-25-052721",
-   "date": "2025-11-15",
-   "name": "Casper Mark",
-   "role": "EVP & Chief Legal Officer",
-   "code": "F",
-   "shares": 1233.0,
-   "price": 86.45,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828025052721/"
   }
  ]
 }
