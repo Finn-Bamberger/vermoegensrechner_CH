@@ -6,7 +6,7 @@
  "rank": 100,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-19T02:06:17Z",
+ "updated_at": "2026-12-21T19:29:20Z",
  "periodic_accs": [
   "0000927628-21-000175",
   "0000927628-21-000256",
@@ -33,6 +33,14 @@
   "0000927628-26-000152"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-21",
+   "report_date": "2026-12-20",
+   "items": "8.01,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/d193636d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm"
+  },
   {
    "form": "8-K",
    "date": "2026-12-15",
@@ -344,14 +352,6 @@
    "items": "5.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000280/cof-20251103.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000280/0000927628-25-000280-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2025-11-03",
-   "report_date": "2025-09-30",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000276/cof-20250930.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000276/0000927628-25-000276-index.htm"
   }
  ],
  "quarters": [

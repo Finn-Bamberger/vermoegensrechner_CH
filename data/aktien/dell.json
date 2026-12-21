@@ -6,7 +6,7 @@
  "rank": 35,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0129",
- "updated_at": "2026-12-18T23:02:13Z",
+ "updated_at": "2026-12-21T19:20:57Z",
  "periodic_accs": [
   "0001571996-24-000036",
   "0001571996-24-000062",
@@ -789,6 +789,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001215588-26-000006",
+   "date": "2026-12-17",
+   "name": "CLARKE JEFFREY W",
+   "role": "COO & Vice Chairman",
+   "code": "G",
+   "shares": 25500.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000121558826000006/"
+  },
   {
    "acc": "0002081802-26-000014",
    "date": "2026-12-11",
