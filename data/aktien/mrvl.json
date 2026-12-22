@@ -6,7 +6,7 @@
  "rank": 52,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0130",
- "updated_at": "2026-12-21T02:29:51Z",
+ "updated_at": "2026-12-22T01:46:50Z",
  "periodic_accs": [
   "0001835632-21-000010",
   "0001835632-21-000022",
@@ -759,11 +759,23 @@
   "filed": "2026-12-01"
  },
  "quote": {
-  "price": 175.2,
-  "date": "2026-12-18",
+  "price": 174.9,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-080638",
+   "date": "2026-12-18",
+   "name": "Durn Daniel",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 1525.0,
+   "price": 173.655,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080638/"
+  },
   {
    "acc": "0001628280-26-080036",
    "date": "2026-12-15",

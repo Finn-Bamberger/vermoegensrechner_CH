@@ -6,7 +6,7 @@
  "rank": 22,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:00:36Z",
+ "updated_at": "2026-12-22T01:43:41Z",
  "periodic_accs": [
   "0000950123-21-010430",
   "0001193125-20-292177",
@@ -772,11 +772,35 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 204.26,
-  "date": "2026-12-18",
+  "price": 207.04,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001823940-26-000016",
+   "date": "2026-12-17",
+   "name": "Glazer David A.",
+   "role": "See Remarks",
+   "code": "M",
+   "shares": 9000.0,
+   "price": 4.72,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/"
+  },
+  {
+   "acc": "0001823940-26-000016",
+   "date": "2026-12-17",
+   "name": "Glazer David A.",
+   "role": "See Remarks",
+   "code": "S",
+   "shares": 9000.0,
+   "price": 187.12,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/"
+  },
   {
    "acc": "0001823952-26-000028",
    "date": "2026-12-15",

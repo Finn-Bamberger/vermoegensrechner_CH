@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-18T23:02:23Z",
+ "updated_at": "2026-12-22T01:45:08Z",
  "periodic_accs": [
   "0001327567-20-000007",
   "0001327567-20-000017",
@@ -819,11 +819,23 @@
   "filed": "2026-11-19"
  },
  "quote": {
-  "price": 487.45,
-  "date": "2026-12-18",
+  "price": 493.26,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001493152-26-057677",
+   "date": "2026-12-17",
+   "name": "Bawa Aparna",
+   "role": "Director",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 456.83,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057677/"
+  },
   {
    "acc": "0001493152-26-057221",
    "date": "2026-12-15",

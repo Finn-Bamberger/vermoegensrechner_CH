@@ -6,7 +6,7 @@
  "rank": 95,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-18T23:52:15Z",
+ "updated_at": "2026-12-22T02:35:11Z",
  "periodic_accs": [
   "0000024741-25-000121",
   "0000024741-26-000124",
@@ -711,11 +711,35 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 111.62,
-  "date": "2026-12-18",
+  "price": 110.73,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000024741-26-000289",
+   "date": "2026-12-18",
+   "name": "Verkleeren Ronald L",
+   "role": "SVP Emerging Innovations Group",
+   "code": "G",
+   "shares": 1877.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000289/"
+  },
+  {
+   "acc": "0000024741-26-000289",
+   "date": "2026-12-17",
+   "name": "Verkleeren Ronald L",
+   "role": "SVP Emerging Innovations Group",
+   "code": "S",
+   "shares": 24060.0,
+   "price": 111.3347,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000289/"
+  },
   {
    "acc": "0000024741-26-000287",
    "date": "2026-12-15",

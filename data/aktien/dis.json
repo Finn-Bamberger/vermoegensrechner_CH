@@ -6,7 +6,7 @@
  "rank": 61,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1003",
- "updated_at": "2026-12-18T23:13:14Z",
+ "updated_at": "2026-12-22T01:56:44Z",
  "periodic_accs": [
   "0001193125-23-014219",
   "0001744489-20-000102",
@@ -739,11 +739,83 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 129.12,
-  "date": "2026-12-18",
+  "price": 130.73,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-080749",
+   "date": "2026-12-18",
+   "name": "WOODFORD BRENT",
+   "role": "EVP, Control, Fin Plan & Tax",
+   "code": "M",
+   "shares": 222.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080749/"
+  },
+  {
+   "acc": "0001628280-26-080749",
+   "date": "2026-12-18",
+   "name": "WOODFORD BRENT",
+   "role": "EVP, Control, Fin Plan & Tax",
+   "code": "F",
+   "shares": 222.0,
+   "price": 127.737,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080749/"
+  },
+  {
+   "acc": "0001628280-26-080748",
+   "date": "2026-12-18",
+   "name": "Walden Dana",
+   "role": "President&Chief Creative Ofcr",
+   "code": "M",
+   "shares": 488.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/"
+  },
+  {
+   "acc": "0001628280-26-080748",
+   "date": "2026-12-18",
+   "name": "Walden Dana",
+   "role": "President&Chief Creative Ofcr",
+   "code": "F",
+   "shares": 488.0,
+   "price": 127.737,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/"
+  },
+  {
+   "acc": "0001628280-26-080748",
+   "date": "2026-12-18",
+   "name": "Walden Dana",
+   "role": "President&Chief Creative Ofcr",
+   "code": "M",
+   "shares": 638.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/"
+  },
+  {
+   "acc": "0001628280-26-080748",
+   "date": "2026-12-18",
+   "name": "Walden Dana",
+   "role": "President&Chief Creative Ofcr",
+   "code": "F",
+   "shares": 638.0,
+   "price": 127.737,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/"
+  },
   {
    "acc": "0001628280-26-080171",
    "date": "2026-12-17",

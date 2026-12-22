@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-18T23:09:01Z",
+ "updated_at": "2026-12-22T01:52:34Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -449,11 +449,23 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 92.32,
-  "date": "2026-12-18",
+  "price": 91.85,
+  "date": "2026-12-21",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001242648-26-000079",
+   "date": "2026-12-20",
+   "name": "Shek Bernard",
+   "role": "Chief Legal Officer and Secty",
+   "code": "F",
+   "shares": 941.0,
+   "price": 92.32,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264826000079/"
+  },
   {
    "acc": "0001242648-26-000077",
    "date": "2026-12-07",
