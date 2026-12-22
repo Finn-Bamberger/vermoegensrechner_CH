@@ -6,7 +6,7 @@
  "rank": 32,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T01:44:44Z",
+ "updated_at": "2026-12-22T21:39:52Z",
  "periodic_accs": [
   "0000731766-21-000013",
   "0000731766-21-000021",
@@ -806,6 +806,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000731766-26-000304",
+   "date": "2026-12-18",
+   "name": "HEMSLEY STEPHEN J",
+   "role": "CEO, UHG",
+   "code": "G",
+   "shares": 23000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/"
+  },
   {
    "acc": "0000731766-26-000302",
    "date": "2026-12-15",

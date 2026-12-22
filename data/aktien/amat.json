@@ -6,7 +6,7 @@
  "rank": 33,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1026",
- "updated_at": "2026-12-22T01:44:45Z",
+ "updated_at": "2026-12-22T21:39:52Z",
  "periodic_accs": [
   "0000006951-13-000017",
   "0000006951-13-000034",
@@ -870,6 +870,78 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001628280-26-080916",
+   "date": "2026-12-19",
+   "name": "Nalamasu Omkaram",
+   "role": "Senior Vice President, CTO",
+   "code": "F",
+   "shares": 18986.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080916/"
+  },
+  {
+   "acc": "0001628280-26-080914",
+   "date": "2026-12-19",
+   "name": "Little Teri A.",
+   "role": "SVP, CLO",
+   "code": "F",
+   "shares": 15498.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080914/"
+  },
+  {
+   "acc": "0001628280-26-080913",
+   "date": "2026-12-19",
+   "name": "Deane Timothy M",
+   "role": "SVP, Applied Global Services",
+   "code": "F",
+   "shares": 17483.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080913/"
+  },
+  {
+   "acc": "0001628280-26-080907",
+   "date": "2026-12-19",
+   "name": "Hill Brice",
+   "role": "SVP, CFO",
+   "code": "F",
+   "shares": 26451.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080907/"
+  },
+  {
+   "acc": "0001628280-26-080902",
+   "date": "2026-12-19",
+   "name": "Raja Prabu G.",
+   "role": "President, Semi. Products Grp.",
+   "code": "F",
+   "shares": 31357.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080902/"
+  },
+  {
+   "acc": "0001628280-26-080901",
+   "date": "2026-12-19",
+   "name": "DICKERSON GARY E",
+   "role": "President and CEO",
+   "code": "F",
+   "shares": 126576.0,
+   "price": 328.26,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080901/"
+  },
   {
    "acc": "0001628280-26-079052",
    "date": "2026-12-10",

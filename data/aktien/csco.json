@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-22T01:43:43Z",
+ "updated_at": "2026-12-22T21:38:51Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -840,6 +840,30 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000858877-26-000222",
+   "date": "2026-12-21",
+   "name": "GARRETT MARK",
+   "role": "Director",
+   "code": "G",
+   "shares": 2279.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000222/"
+  },
+  {
+   "acc": "0000858877-26-000222",
+   "date": "2026-12-21",
+   "name": "GARRETT MARK",
+   "role": "Director",
+   "code": "G",
+   "shares": 2279.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000222/"
+  },
   {
    "acc": "0000858877-26-000220",
    "date": "2026-12-17",
