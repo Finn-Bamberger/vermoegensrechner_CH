@@ -6,7 +6,7 @@
  "rank": 6,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T01:42:30Z",
+ "updated_at": "2026-12-22T08:23:05Z",
  "periodic_accs": [
   "0001628280-26-052535",
   "0001628280-26-066880"
@@ -183,6 +183,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-139807",
+   "date": "2026-12-18",
+   "name": "Musk Elon",
+   "role": "CEO, CTO & Chairman",
+   "code": "G",
+   "shares": 10000000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/"
+  },
   {
    "acc": "0001104659-26-136663",
    "date": "2026-12-10",
