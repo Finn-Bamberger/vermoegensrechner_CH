@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-22T21:38:51Z",
+ "updated_at": "2026-12-23T01:58:10Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -835,8 +835,8 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 131.5,
-  "date": "2026-12-21",
+  "price": 130.62,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3584,54 +3584,6 @@
    "code": "S",
    "shares": 33992.0,
    "price": 77.6306,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"
-  },
-  {
-   "acc": "0000858877-25-000179",
-   "date": "2025-11-17",
-   "name": "Tuszik Oliver",
-   "role": "EVP, Global Sales",
-   "code": "S",
-   "shares": 15.0,
-   "price": 77.98,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000179/"
-  },
-  {
-   "acc": "0000858877-25-000178",
-   "date": "2025-11-17",
-   "name": "Stahlkopf Deborah L",
-   "role": "EVP and Chief Legal Officer",
-   "code": "S",
-   "shares": 20.0,
-   "price": 77.98,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000178/"
-  },
-  {
-   "acc": "0000858877-25-000176",
-   "date": "2025-11-17",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 150546.0,
-   "price": 77.8286,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"
-  },
-  {
-   "acc": "0000858877-25-000176",
-   "date": "2025-11-17",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 131314.0,
-   "price": 78.9548,
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"

@@ -6,7 +6,7 @@
  "rank": 27,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T01:44:00Z",
+ "updated_at": "2026-12-23T01:58:27Z",
  "periodic_accs": [
   "0000021344-19-000014",
   "0000021344-19-000028",
@@ -804,8 +804,8 @@
   "filed": "2026-10-28"
  },
  "quote": {
-  "price": 92.78,
-  "date": "2026-12-21",
+  "price": 93.28,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2128,30 +2128,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000002/"
-  },
-  {
-   "acc": "0000021344-25-000088",
-   "date": "2025-11-17",
-   "name": "QUAN NANCY",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 31625.0,
-   "price": 43.435,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000088/"
-  },
-  {
-   "acc": "0000021344-25-000088",
-   "date": "2025-11-17",
-   "name": "QUAN NANCY",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 31625.0,
-   "price": 71.1717,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000088/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-22T01:53:36Z",
+ "updated_at": "2026-12-23T02:08:01Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -808,8 +808,8 @@
   "filed": "2026-11-24"
  },
  "quote": {
-  "price": 368.22,
-  "date": "2026-12-21",
+  "price": 356.59,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4784,18 +4784,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/6281/000146573325000007/"
-  },
-  {
-   "acc": "0001465733-25-000005",
-   "date": "2025-11-17",
-   "name": "Jain Vivek",
-   "role": "EVP, Global Operations",
-   "code": "F",
-   "shares": 1162.862,
-   "price": 229.94,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6281/000146573325000005/"
   }
  ]
 }

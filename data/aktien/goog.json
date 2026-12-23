@@ -6,7 +6,7 @@
  "rank": 3,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T01:42:10Z",
+ "updated_at": "2026-12-23T01:56:25Z",
  "periodic_accs": [
   "0001652044-24-000022",
   "0001652044-24-000053",
@@ -740,8 +740,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 285.87,
-  "date": "2026-12-21",
+  "price": 286.02,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -11424,90 +11424,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525291724/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 878.0,
-   "price": 285.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 400.0,
-   "price": 286.39,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 300.0,
-   "price": 288.52,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 700.0,
-   "price": 290.05,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 100.0,
-   "price": 291.09,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 200.0,
-   "price": 292.24,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
-  },
-  {
-   "acc": "0001193125-25-288144",
-   "date": "2025-11-17",
-   "name": "O'Toole Amie Thuener",
-   "role": "VP, Chief Accounting Officer",
-   "code": "S",
-   "shares": 200.0,
-   "price": 293.6,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312525288144/"
   }
  ]
 }

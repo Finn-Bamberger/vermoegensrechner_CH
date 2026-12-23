@@ -6,7 +6,7 @@
  "rank": 76,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T02:13:33Z",
+ "updated_at": "2026-12-23T02:27:53Z",
  "periodic_accs": [
   "0000753308-19-000165",
   "0000753308-19-000207",
@@ -703,8 +703,8 @@
   "filed": "2026-04-23"
  },
  "quote": {
-  "price": 82.23,
-  "date": "2026-12-21",
+  "price": 83.04,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1775,54 +1775,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/753308/000179834425000004/"
-  },
-  {
-   "acc": "0001959910-25-000012",
-   "date": "2025-11-17",
-   "name": "Lemasney Mark",
-   "role": "EVP Power Generation Division",
-   "code": "F",
-   "shares": 64.0,
-   "price": 83.88,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/753308/000195991025000012/"
-  },
-  {
-   "acc": "0002070993-25-000002",
-   "date": "2025-11-17",
-   "name": "Gough William John",
-   "role": "VP, Controller & CAO",
-   "code": "F",
-   "shares": 79.0,
-   "price": 83.88,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/753308/000207099325000002/"
-  },
-  {
-   "acc": "0001427404-25-000005",
-   "date": "2025-11-17",
-   "name": "Pimentel Armando Jr",
-   "role": "",
-   "code": "M",
-   "shares": 145140.0,
-   "price": 27.918,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/753308/000142740425000005/"
-  },
-  {
-   "acc": "0001427404-25-000005",
-   "date": "2025-11-17",
-   "name": "Pimentel Armando Jr",
-   "role": "",
-   "code": "S",
-   "shares": 145140.0,
-   "price": 83.91,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/753308/000142740425000005/"
   }
  ]
 }

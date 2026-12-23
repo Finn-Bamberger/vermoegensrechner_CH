@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-22T02:30:47Z",
+ "updated_at": "2026-12-23T02:45:05Z",
  "periodic_accs": [
   "0000875320-20-000043",
   "0000875320-21-000006",
@@ -771,8 +771,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 524.14,
-  "date": "2026-12-21",
+  "price": 517.44,
+  "date": "2026-12-22",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3163,18 +3163,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000238/"
-  },
-  {
-   "acc": "0000875320-25-000236",
-   "date": "2025-11-17",
-   "name": "Atkinson Edward Morrow III",
-   "role": "EVP, Chief Technical Ops. Off.",
-   "code": "S",
-   "shares": 2500.0,
-   "price": 434.58,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000236/"
   }
  ]
 }
