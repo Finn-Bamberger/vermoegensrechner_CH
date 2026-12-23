@@ -6,7 +6,7 @@
  "rank": 93,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T02:47:11Z",
+ "updated_at": "2026-12-23T16:04:03Z",
  "periodic_accs": [
   "0000080661-22-000080",
   "0000080661-23-000006",
@@ -679,6 +679,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000080661-26-000400",
+   "date": "2026-12-21",
+   "name": "Broz Steven",
+   "role": "Chief Information Officer",
+   "code": "S",
+   "shares": 1227.0,
+   "price": 226.39,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000400/"
+  },
   {
    "acc": "0000080661-26-000398",
    "date": "2026-12-18",
