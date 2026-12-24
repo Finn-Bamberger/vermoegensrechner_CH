@@ -6,7 +6,7 @@
  "rank": 85,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T02:38:09Z",
+ "updated_at": "2026-12-24T02:16:20Z",
  "periodic_accs": [
   "0001543151-21-000014",
   "0001543151-21-000029",
@@ -766,8 +766,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 60.92,
-  "date": "2026-12-22",
+  "price": 61.22,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -8918,18 +8918,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1543151/000177529725000007/"
-  },
-  {
-   "acc": "0001626201-25-000010",
-   "date": "2025-11-18",
-   "name": "West Tony",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 3125.0,
-   "price": 92.1,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000162620125000010/"
   }
  ]
 }

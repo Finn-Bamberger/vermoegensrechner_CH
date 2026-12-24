@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T01:56:52Z",
+ "updated_at": "2026-12-24T01:39:30Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -748,11 +748,71 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 732.04,
-  "date": "2026-12-22",
+  "price": 730.22,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000950103-26-019780",
+   "date": "2026-12-21",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 837.0,
+   "price": 725.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/"
+  },
+  {
+   "acc": "0000950103-26-019780",
+   "date": "2026-12-21",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 725.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/"
+  },
+  {
+   "acc": "0000950103-26-019780",
+   "date": "2026-12-21",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 57.0,
+   "price": 725.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/"
+  },
+  {
+   "acc": "0000950103-26-019780",
+   "date": "2026-12-21",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 725.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/"
+  },
+  {
+   "acc": "0000950103-26-019780",
+   "date": "2026-12-21",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 408.0,
+   "price": 725.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/"
+  },
   {
    "acc": "0000950103-26-019375",
    "date": "2026-12-14",
@@ -7088,114 +7148,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015119/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 310.0,
-   "price": 590.6355,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 3188.0,
-   "price": 591.8894,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 4066.0,
-   "price": 592.6878,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 929.0,
-   "price": 593.7586,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 1750.0,
-   "price": 595.0295,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 964.0,
-   "price": 596.0598,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015120",
-   "date": "2025-11-18",
-   "name": "Bosworth Andrew",
-   "role": "Chief Technology Officer",
-   "code": "S",
-   "shares": 483.0,
-   "price": 596.9547,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015120/"
-  },
-  {
-   "acc": "0000950103-25-015119",
-   "date": "2025-11-18",
-   "name": "Newstead Jennifer",
-   "role": "Chief Legal Officer",
-   "code": "S",
-   "shares": 519.0,
-   "price": 591.6,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015119/"
-  },
-  {
-   "acc": "0000950103-25-015117",
-   "date": "2025-11-18",
-   "name": "Anderson Aaron",
-   "role": "Chief Accounting Officer",
-   "code": "S",
-   "shares": 726.0,
-   "price": 591.6,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015117/"
   }
  ]
 }

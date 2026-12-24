@@ -6,7 +6,7 @@
  "rank": 44,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-23T02:00:28Z",
+ "updated_at": "2026-12-24T01:42:55Z",
  "periodic_accs": [
   "0001535527-21-000013",
   "0001535527-21-000022",
@@ -33,6 +33,14 @@
   "0001535527-26-000038"
  ],
  "filings": [
+  {
+   "form": "8-K",
+   "date": "2026-12-23",
+   "report_date": "2026-12-21",
+   "items": "5.02,9.01",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/0001104659-26-140602-index.htm"
+  },
   {
    "form": "10-Q",
    "date": "2026-11-23",
@@ -344,14 +352,6 @@
    "items": "2.02,9.01",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552723000024/crwd-20231128.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552723000024/0001535527-23-000024-index.htm"
-  },
-  {
-   "form": "10-Q",
-   "date": "2023-08-31",
-   "report_date": "2023-07-31",
-   "items": "",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552723000020/crwd-20230731.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552723000020/0001535527-23-000020-index.htm"
   }
  ],
  "quarters": [
@@ -796,11 +796,275 @@
   "filed": "2026-11-23"
  },
  "quote": {
-  "price": 253.46,
-  "date": "2026-12-22",
+  "price": 257.07,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 720.0,
+   "price": 251.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 1861.0,
+   "price": 252.02,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 4062.0,
+   "price": 252.89,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 2557.0,
+   "price": 253.72,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 600.0,
+   "price": 254.78,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-22",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 200.0,
+   "price": 255.8,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001921602-26-000014",
+   "date": "2026-12-21",
+   "name": "Saha Anurag",
+   "role": "CHIEF ACCOUNTING OFFICER",
+   "code": "S",
+   "shares": 6062.0,
+   "price": 256.41,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000014/"
+  },
+  {
+   "acc": "0001968270-26-000017",
+   "date": "2026-12-21",
+   "name": "Sentonas Michael",
+   "role": "PRESIDENT",
+   "code": "S",
+   "shares": 48860.0,
+   "price": 256.41,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196827026000017/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 1317.0,
+   "price": 251.06,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 3067.0,
+   "price": 251.98,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 4249.0,
+   "price": 253.03,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 4956.0,
+   "price": 254.04,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 1140.0,
+   "price": 254.9,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 50543.0,
+   "price": 256.34,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 6210.0,
+   "price": 256.91,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 2640.0,
+   "price": 257.82,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 518.0,
+   "price": 258.95,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778564-26-000239",
+   "date": "2026-12-21",
+   "name": "Kurtz George",
+   "role": "PRESIDENT AND CEO",
+   "code": "S",
+   "shares": 100.0,
+   "price": 259.8,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/"
+  },
+  {
+   "acc": "0001778610-26-000031",
+   "date": "2026-12-21",
+   "name": "Podbere Burt W.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "code": "S",
+   "shares": 13049.0,
+   "price": 255.71,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/"
+  },
+  {
+   "acc": "0001778610-26-000031",
+   "date": "2026-12-21",
+   "name": "Podbere Burt W.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "code": "S",
+   "shares": 5114.0,
+   "price": 256.56,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/"
+  },
+  {
+   "acc": "0001778610-26-000031",
+   "date": "2026-12-21",
+   "name": "Podbere Burt W.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "code": "S",
+   "shares": 14879.0,
+   "price": 257.45,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/"
+  },
+  {
+   "acc": "0001778610-26-000031",
+   "date": "2026-12-21",
+   "name": "Podbere Burt W.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "code": "S",
+   "shares": 700.0,
+   "price": 258.33,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/"
+  },
   {
    "acc": "0001253512-26-000017",
    "date": "2026-12-21",

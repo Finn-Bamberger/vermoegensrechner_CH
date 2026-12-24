@@ -6,7 +6,7 @@
  "rank": 25,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0830",
- "updated_at": "2026-12-23T01:58:19Z",
+ "updated_at": "2026-12-24T01:40:45Z",
  "periodic_accs": [
   "0000909832-17-000004",
   "0000909832-17-000009",
@@ -796,11 +796,23 @@
   "filed": "2026-12-16"
  },
  "quote": {
-  "price": 1047.7,
-  "date": "2026-12-22",
+  "price": 1046.57,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000909832-26-000197",
+   "date": "2026-12-22",
+   "name": "Rubanenko Yoram",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 2473.087,
+   "price": 1043.2,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/"
+  },
   {
    "acc": "0000909832-26-000195",
    "date": "2026-12-15",

@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T02:10:07Z",
+ "updated_at": "2026-12-24T01:48:35Z",
  "periodic_accs": [
   "0000882095-18-000022",
   "0000882095-18-000029",
@@ -783,11 +783,35 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 161.51,
-  "date": "2026-12-22",
+  "price": 161.97,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001927648-26-000007",
+   "date": "2026-12-22",
+   "name": "Burkhart Erin",
+   "role": "SVP, Controllership",
+   "code": "M",
+   "shares": 555.0,
+   "price": null,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000192764826000007/"
+  },
+  {
+   "acc": "0001927648-26-000007",
+   "date": "2026-12-22",
+   "name": "Burkhart Erin",
+   "role": "SVP, Controllership",
+   "code": "F",
+   "shares": 191.0,
+   "price": 161.51,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000192764826000007/"
+  },
   {
    "acc": "0001782135-26-000041",
    "date": "2026-12-15",

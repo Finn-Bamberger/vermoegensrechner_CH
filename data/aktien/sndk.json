@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-23T02:07:00Z",
+ "updated_at": "2026-12-24T01:45:25Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -449,8 +449,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 86.34,
-  "date": "2026-12-22",
+  "price": 87.315,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2601,78 +2601,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000123/"
-  },
-  {
-   "acc": "0001363249-25-000117",
-   "date": "2025-11-18",
-   "name": "Suzuki Miyuki",
-   "role": "Director",
-   "code": "A",
-   "shares": 979.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000117/"
-  },
-  {
-   "acc": "0001363249-25-000116",
-   "date": "2025-11-18",
-   "name": "Shook Ellyn",
-   "role": "Director",
-   "code": "A",
-   "shares": 979.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000116/"
-  },
-  {
-   "acc": "0001363249-25-000115",
-   "date": "2025-11-18",
-   "name": "Sayiner Necip",
-   "role": "Director",
-   "code": "A",
-   "shares": 979.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000115/"
-  },
-  {
-   "acc": "0001363249-25-000114",
-   "date": "2025-11-18",
-   "name": "Caulfield Thomas",
-   "role": "Director",
-   "code": "A",
-   "shares": 979.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000114/"
-  },
-  {
-   "acc": "0001363249-25-000113",
-   "date": "2025-11-18",
-   "name": "Cassidy Richard B. II",
-   "role": "Director",
-   "code": "A",
-   "shares": 1143.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000113/"
-  },
-  {
-   "acc": "0001558880-25-000005",
-   "date": "2025-11-18",
-   "name": "KUMAR DEVINDER",
-   "role": "Director",
-   "code": "A",
-   "shares": 979.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000155888025000005/"
   }
  ]
 }

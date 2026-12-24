@@ -6,7 +6,7 @@
  "rank": 8,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-23T01:57:05Z",
+ "updated_at": "2026-12-24T01:39:40Z",
  "periodic_accs": [
   "0001730168-18-000019",
   "0001730168-18-000039",
@@ -795,11 +795,83 @@
   "filed": "2026-12-16"
  },
  "quote": {
-  "price": 388.94,
-  "date": "2026-12-22",
+  "price": 399.65,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001730168-26-000102",
+   "date": "2026-12-23",
+   "name": "TAN HOCK E",
+   "role": "President and CEO",
+   "code": "S",
+   "shares": 25000.0,
+   "price": 390.17,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/"
+  },
+  {
+   "acc": "0001730168-26-000100",
+   "date": "2026-12-23",
+   "name": "Brazeal Mark David",
+   "role": "Chief Legal & Corp Affairs Ofc",
+   "code": "S",
+   "shares": 12657.0,
+   "price": 398.77,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/"
+  },
+  {
+   "acc": "0001730168-26-000104",
+   "date": "2026-12-21",
+   "name": "O'Toole Amie Thuener",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 787.0,
+   "price": 394.19,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/"
+  },
+  {
+   "acc": "0001730168-26-000102",
+   "date": "2026-12-21",
+   "name": "TAN HOCK E",
+   "role": "President and CEO",
+   "code": "S",
+   "shares": 18836.0,
+   "price": 395.965,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/"
+  },
+  {
+   "acc": "0001608425-26-000004",
+   "date": "2026-12-21",
+   "name": "Kawwas Charlie B",
+   "role": "President, SSG",
+   "code": "S",
+   "shares": 9190.0,
+   "price": 395.6112,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/"
+  },
+  {
+   "acc": "0001730168-26-000100",
+   "date": "2026-12-21",
+   "name": "Brazeal Mark David",
+   "role": "Chief Legal & Corp Affairs Ofc",
+   "code": "G",
+   "shares": 7343.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/"
+  },
   {
    "acc": "0001730168-26-000098",
    "date": "2026-12-15",

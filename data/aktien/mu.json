@@ -6,7 +6,7 @@
  "rank": 12,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0902",
- "updated_at": "2026-12-23T01:57:14Z",
+ "updated_at": "2026-12-24T01:39:47Z",
  "periodic_accs": [
   "0000723125-17-000131",
   "0000723125-17-000166",
@@ -840,11 +840,47 @@
   "filed": "2026-12-18"
  },
  "quote": {
-  "price": 773.915,
-  "date": "2026-12-22",
+  "price": 771.03,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001354116-26-000004",
+   "date": "2026-12-23",
+   "name": "Wright MaryAnn",
+   "role": "Director",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 769.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/"
+  },
+  {
+   "acc": "0001354116-26-000004",
+   "date": "2026-12-22",
+   "name": "Wright MaryAnn",
+   "role": "Director",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 776.51,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/"
+  },
+  {
+   "acc": "0001354116-26-000004",
+   "date": "2026-12-21",
+   "name": "Wright MaryAnn",
+   "role": "Director",
+   "code": "S",
+   "shares": 2000.0,
+   "price": 798.96,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/"
+  },
   {
    "acc": "0001568238-26-000003",
    "date": "2026-10-16",

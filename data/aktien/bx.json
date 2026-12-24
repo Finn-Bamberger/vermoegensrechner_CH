@@ -6,7 +6,7 @@
  "rank": 89,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T08:25:32Z",
+ "updated_at": "2026-12-24T02:20:56Z",
  "periodic_accs": [
   "0001193125-17-335723",
   "0001193125-18-067079",
@@ -746,11 +746,35 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 114.26,
-  "date": "2026-12-22",
+  "price": 113.54,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001213900-26-132515",
+   "date": "2026-12-22",
+   "name": "Blackstone Holdings IV L.P.",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 95529.232,
+   "price": 26.17,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390026132515/"
+  },
+  {
+   "acc": "0001213900-26-132515",
+   "date": "2026-12-22",
+   "name": "Blackstone Holdings IV L.P.",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 164996.411,
+   "price": 26.17,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390026132515/"
+  },
   {
    "acc": "0001193125-26-492116",
    "date": "2026-12-07",

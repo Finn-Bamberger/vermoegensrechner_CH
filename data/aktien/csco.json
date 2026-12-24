@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-23T01:58:10Z",
+ "updated_at": "2026-12-24T01:40:38Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -835,8 +835,8 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 130.62,
-  "date": "2026-12-22",
+  "price": 131.09,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3539,54 +3539,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000183/"
-  },
-  {
-   "acc": "0000858877-25-000182",
-   "date": "2025-11-18",
-   "name": "Patterson Mark",
-   "role": "EVP and CFO",
-   "code": "S",
-   "shares": 48632.0,
-   "price": 77.1636,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000182/"
-  },
-  {
-   "acc": "0000858877-25-000182",
-   "date": "2025-11-18",
-   "name": "Patterson Mark",
-   "role": "EVP and CFO",
-   "code": "S",
-   "shares": 20284.0,
-   "price": 77.6267,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000182/"
-  },
-  {
-   "acc": "0000858877-25-000176",
-   "date": "2025-11-18",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 82742.0,
-   "price": 77.1658,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"
-  },
-  {
-   "acc": "0000858877-25-000176",
-   "date": "2025-11-18",
-   "name": "Robbins Charles",
-   "role": "Chair and CEO",
-   "code": "S",
-   "shares": 33992.0,
-   "price": 77.6306,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000176/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 77,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T02:29:01Z",
+ "updated_at": "2026-12-24T02:07:21Z",
  "periodic_accs": [
   "0000313616-20-000093",
   "0000313616-20-000120",
@@ -773,8 +773,8 @@
   "filed": "2026-10-21"
  },
  "quote": {
-  "price": 237.43,
-  "date": "2026-12-22",
+  "price": 236.64,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1905,30 +1905,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312525297318/"
-  },
-  {
-   "acc": "0000313616-25-000214",
-   "date": "2025-11-18",
-   "name": "List Teri",
-   "role": "Director",
-   "code": "M",
-   "shares": 3298.0,
-   "price": 71.88,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000214/"
-  },
-  {
-   "acc": "0000313616-25-000214",
-   "date": "2025-11-18",
-   "name": "List Teri",
-   "role": "Director",
-   "code": "S",
-   "shares": 3298.0,
-   "price": 226.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000214/"
   }
  ]
 }

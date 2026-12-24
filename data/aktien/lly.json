@@ -6,7 +6,7 @@
  "rank": 11,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-23T01:57:11Z",
+ "updated_at": "2026-12-24T01:39:46Z",
  "periodic_accs": [
   "0000059478-22-000068",
   "0000059478-22-000133",
@@ -730,8 +730,8 @@
   "filed": "2026-10-29"
  },
  "quote": {
-  "price": 1321.72,
-  "date": "2026-12-22",
+  "price": 1329.23,
+  "date": "2026-12-23",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3530,126 +3530,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000081/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 4304.0,
-   "price": 1030.317,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 1605.0,
-   "price": 1031.414,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 7208.0,
-   "price": 1032.635,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 6380.0,
-   "price": 1033.497,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 12198.0,
-   "price": 1034.652,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 13097.0,
-   "price": 1035.501,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 8067.0,
-   "price": 1036.576,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 2424.0,
-   "price": 1037.379,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 3950.0,
-   "price": 1038.48,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
-  },
-  {
-   "acc": "0000316011-25-000079",
-   "date": "2025-11-18",
-   "name": "LILLY ENDOWMENT INC",
-   "role": "10%-Aktionär",
-   "code": "S",
-   "shares": 980.0,
-   "price": 1039.61,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000079/"
   }
  ]
 }
