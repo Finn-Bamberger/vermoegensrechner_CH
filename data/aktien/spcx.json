@@ -6,7 +6,7 @@
  "rank": 6,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-24T01:39:29Z",
+ "updated_at": "2026-12-24T08:11:30Z",
  "periodic_accs": [
   "0001628280-26-052535",
   "0001628280-26-066880"
@@ -183,6 +183,138 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "C",
+   "shares": 652598.0,
+   "price": 0.0,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "G",
+   "shares": 652598.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "M",
+   "shares": 55550.0,
+   "price": 8.3998,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "M",
+   "shares": 29760.0,
+   "price": 11.2,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "M",
+   "shares": 38660.0,
+   "price": 19.4,
+   "ad": "A",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 41768.0,
+   "price": 151.66,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 71902.0,
+   "price": 152.19,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 3200.0,
+   "price": 153.22,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 2500.0,
+   "price": 154.56,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 3000.0,
+   "price": 155.56,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
+  {
+   "acc": "0001104659-26-140710",
+   "date": "2026-12-21",
+   "name": "Shotwell Gwynne",
+   "role": "President and COO",
+   "code": "S",
+   "shares": 1600.0,
+   "price": 156.28,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/"
+  },
   {
    "acc": "0001104659-26-139807",
    "date": "2026-12-18",
