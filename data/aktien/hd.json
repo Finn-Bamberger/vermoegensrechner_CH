@@ -6,7 +6,7 @@
  "rank": 39,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-24T01:42:12Z",
+ "updated_at": "2026-12-25T01:13:18Z",
  "periodic_accs": [
   "0000354950-18-000034",
   "0000354950-18-000051",
@@ -791,8 +791,8 @@
   "filed": "2026-11-20"
  },
  "quote": {
-  "price": 331.41,
-  "date": "2026-12-23",
+  "price": 332.4,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1719,30 +1719,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000249/"
-  },
-  {
-   "acc": "0000354950-25-000244",
-   "date": "2025-11-19",
-   "name": "McPhail Richard V",
-   "role": "EVP & CFO",
-   "code": "F",
-   "shares": 206.0,
-   "price": 334.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000244/"
-  },
-  {
-   "acc": "0000354950-25-000242",
-   "date": "2025-11-19",
-   "name": "Broggi Jordan",
-   "role": "EVP-Cust. Exp. & Pres.-Online",
-   "code": "F",
-   "shares": 89.0,
-   "price": 334.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000242/"
   }
  ]
 }

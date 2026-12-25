@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-24T01:39:30Z",
+ "updated_at": "2026-12-25T01:10:36Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -748,8 +748,8 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 730.22,
-  "date": "2026-12-23",
+  "price": 736.89,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -7136,18 +7136,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015185/"
-  },
-  {
-   "acc": "0000950103-25-015119",
-   "date": "2025-11-19",
-   "name": "Newstead Jennifer",
-   "role": "Chief Legal Officer",
-   "code": "G",
-   "shares": 2859.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015119/"
   }
  ]
 }

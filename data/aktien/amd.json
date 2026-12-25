@@ -6,7 +6,7 @@
  "rank": 13,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-24T01:39:52Z",
+ "updated_at": "2026-12-25T01:10:57Z",
  "periodic_accs": [
   "0000002488-18-000068",
   "0000002488-18-000128",
@@ -845,8 +845,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 487.62,
-  "date": "2026-12-23",
+  "price": 481.1,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -5181,66 +5181,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000171",
-   "date": "2025-11-19",
-   "name": "Norrod Forrest Eugene",
-   "role": "EVP & GM DESG",
-   "code": "M",
-   "shares": 8200.0,
-   "price": 34.19,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
-  },
-  {
-   "acc": "0000002488-25-000171",
-   "date": "2025-11-19",
-   "name": "Norrod Forrest Eugene",
-   "role": "EVP & GM DESG",
-   "code": "S",
-   "shares": 3300.0,
-   "price": 228.36,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
-  },
-  {
-   "acc": "0000002488-25-000171",
-   "date": "2025-11-19",
-   "name": "Norrod Forrest Eugene",
-   "role": "EVP & GM DESG",
-   "code": "S",
-   "shares": 10188.0,
-   "price": 229.21,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
-  },
-  {
-   "acc": "0000002488-25-000171",
-   "date": "2025-11-19",
-   "name": "Norrod Forrest Eugene",
-   "role": "EVP & GM DESG",
-   "code": "S",
-   "shares": 5142.0,
-   "price": 230.12,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
-  },
-  {
-   "acc": "0000002488-25-000171",
-   "date": "2025-11-19",
-   "name": "Norrod Forrest Eugene",
-   "role": "EVP & GM DESG",
-   "code": "S",
-   "shares": 820.0,
-   "price": 230.78,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000171/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 91,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-24T02:23:13Z",
+ "updated_at": "2026-12-25T01:51:45Z",
  "periodic_accs": [
   "0000875320-20-000043",
   "0000875320-21-000006",
@@ -771,8 +771,8 @@
   "filed": "2026-11-03"
  },
  "quote": {
-  "price": 522.31,
-  "date": "2026-12-23",
+  "price": 525.41,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3151,18 +3151,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000240/"
-  },
-  {
-   "acc": "0000875320-25-000238",
-   "date": "2025-11-19",
-   "name": "CARNEY LLOYD",
-   "role": "Director",
-   "code": "G",
-   "shares": 800.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532025000238/"
   }
  ]
 }

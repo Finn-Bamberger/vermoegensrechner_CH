@@ -6,7 +6,7 @@
  "rank": 37,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-24T01:42:02Z",
+ "updated_at": "2026-12-25T01:13:09Z",
  "periodic_accs": [
   "0000040545-19-000014",
   "0000040545-19-000024",
@@ -635,8 +635,8 @@
   "filed": "2026-10-20"
  },
  "quote": {
-  "price": 356.07,
-  "date": "2026-12-23",
+  "price": 360.12,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1731,18 +1731,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/40545/000090266425005176/"
-  },
-  {
-   "acc": "0001752122-25-000003",
-   "date": "2025-11-19",
-   "name": "Stokes Russell",
-   "role": "Senior Vice President",
-   "code": "S",
-   "shares": 8000.0,
-   "price": 297.71,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/40545/000175212225000003/"
   }
  ]
 }

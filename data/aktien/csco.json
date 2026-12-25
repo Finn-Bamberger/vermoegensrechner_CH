@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-24T01:40:38Z",
+ "updated_at": "2026-12-25T01:11:48Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -835,8 +835,8 @@
   "filed": "2026-11-17"
  },
  "quote": {
-  "price": 131.09,
-  "date": "2026-12-23",
+  "price": 133.23,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3515,30 +3515,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000185/"
-  },
-  {
-   "acc": "0000858877-25-000183",
-   "date": "2025-11-19",
-   "name": "Subaiya Thimaya K.",
-   "role": "EVP, Operations",
-   "code": "S",
-   "shares": 16062.0,
-   "price": 77.9026,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000183/"
-  },
-  {
-   "acc": "0000858877-25-000183",
-   "date": "2025-11-19",
-   "name": "Subaiya Thimaya K.",
-   "role": "EVP, Operations",
-   "code": "S",
-   "shares": 39976.0,
-   "price": 78.4969,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000183/"
   }
  ]
 }

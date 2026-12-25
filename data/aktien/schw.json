@@ -6,7 +6,7 @@
  "rank": 73,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-24T02:02:48Z",
+ "updated_at": "2026-12-25T01:31:03Z",
  "periodic_accs": [
   "0000316709-21-000081",
   "0000316709-22-000009",
@@ -731,8 +731,8 @@
   "filed": "2026-11-06"
  },
  "quote": {
-  "price": 95.33,
-  "date": "2026-12-23",
+  "price": 95.54,
+  "date": "2026-12-24",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2883,18 +2883,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/316709/000156156325000019/"
-  },
-  {
-   "acc": "0001739929-25-000018",
-   "date": "2025-11-19",
-   "name": "Ruffel Charles A.",
-   "role": "Director",
-   "code": "G",
-   "shares": 8372.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/316709/000173992925000018/"
   }
  ]
 }
