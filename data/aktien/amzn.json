@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:10:30Z",
+ "updated_at": "2026-12-26T00:50:23Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -4034,18 +4034,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000139733325000003/"
-  },
-  {
-   "acc": "0001018724-25-000132",
-   "date": "2025-11-20",
-   "name": "Huttenlocher Daniel P",
-   "role": "Director",
-   "code": "S",
-   "shares": 1237.0,
-   "price": 226.61,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000132/"
   }
  ]
 }

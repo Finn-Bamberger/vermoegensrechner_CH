@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-25T01:11:02Z",
+ "updated_at": "2026-12-26T00:51:02Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -4123,54 +4123,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/104169/000179457325000014/"
-  },
-  {
-   "acc": "0001696737-25-000011",
-   "date": "2025-11-20",
-   "name": "Furner John R.",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 3183.0,
-   "price": 103.3062,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/"
-  },
-  {
-   "acc": "0001696737-25-000011",
-   "date": "2025-11-20",
-   "name": "Furner John R.",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 4519.0,
-   "price": 104.1484,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/"
-  },
-  {
-   "acc": "0001696737-25-000011",
-   "date": "2025-11-20",
-   "name": "Furner John R.",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 2023.0,
-   "price": 105.7639,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/"
-  },
-  {
-   "acc": "0001696737-25-000011",
-   "date": "2025-11-20",
-   "name": "Furner John R.",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 3400.0,
-   "price": 106.317,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/"
   }
  ]
 }

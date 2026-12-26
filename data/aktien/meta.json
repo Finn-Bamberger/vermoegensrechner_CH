@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:10:36Z",
+ "updated_at": "2026-12-26T00:50:30Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -7112,30 +7112,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015373/"
-  },
-  {
-   "acc": "0000950103-25-015185",
-   "date": "2025-11-20",
-   "name": "LI SUSAN J",
-   "role": "Chief Financial Officer",
-   "code": "G",
-   "shares": 33583.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015185/"
-  },
-  {
-   "acc": "0000950103-25-015185",
-   "date": "2025-11-20",
-   "name": "LI SUSAN J",
-   "role": "Chief Financial Officer",
-   "code": "G",
-   "shares": 33583.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015185/"
   }
  ]
 }

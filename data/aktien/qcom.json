@@ -6,7 +6,7 @@
  "rank": 63,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0927",
- "updated_at": "2026-12-25T01:20:09Z",
+ "updated_at": "2026-12-26T01:04:09Z",
  "periodic_accs": [
   "0000804328-22-000021",
   "0000804328-23-000006",
@@ -4269,78 +4269,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
-  },
-  {
-   "acc": "0000804328-25-000090",
-   "date": "2025-11-20",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "M",
-   "shares": 364.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
-  },
-  {
-   "acc": "0000804328-25-000090",
-   "date": "2025-11-20",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "M",
-   "shares": 420.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
-  },
-  {
-   "acc": "0000804328-25-000090",
-   "date": "2025-11-20",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "M",
-   "shares": 311.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
-  },
-  {
-   "acc": "0000804328-25-000090",
-   "date": "2025-11-20",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "F",
-   "shares": 379.0,
-   "price": 159.59,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
-  },
-  {
-   "acc": "0000804328-25-000089",
-   "date": "2025-11-20",
-   "name": "ACHOUR BAAZIZ",
-   "role": "Chief Technology Officer",
-   "code": "M",
-   "shares": 1150.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000089/"
-  },
-  {
-   "acc": "0000804328-25-000089",
-   "date": "2025-11-20",
-   "name": "ACHOUR BAAZIZ",
-   "role": "Chief Technology Officer",
-   "code": "F",
-   "shares": 571.0,
-   "price": 159.59,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000089/"
   }
  ]
 }

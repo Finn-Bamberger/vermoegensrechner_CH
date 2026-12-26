@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-25T01:15:38Z",
+ "updated_at": "2026-12-26T00:57:39Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -2550,54 +2550,6 @@
    "code": "F",
    "shares": 319.0,
    "price": 200.27,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000123/"
-  },
-  {
-   "acc": "0001363249-25-000126",
-   "date": "2025-11-20",
-   "name": "Shek Bernard",
-   "role": "Chief Legal Officer & Secty",
-   "code": "F",
-   "shares": 109.0,
-   "price": 195.96,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000126/"
-  },
-  {
-   "acc": "0001363249-25-000125",
-   "date": "2025-11-20",
-   "name": "Pokorny Michael",
-   "role": "VP, Chief Accounting Officer",
-   "code": "F",
-   "shares": 821.0,
-   "price": 195.96,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000125/"
-  },
-  {
-   "acc": "0001363249-25-000124",
-   "date": "2025-11-20",
-   "name": "Goeckeler David",
-   "role": "Chief Executive Officer",
-   "code": "F",
-   "shares": 1299.0,
-   "price": 195.96,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000124/"
-  },
-  {
-   "acc": "0001363249-25-000123",
-   "date": "2025-11-20",
-   "name": "Ilkbahar Alper",
-   "role": "EVP, Chief Technology Officer",
-   "code": "F",
-   "shares": 162.0,
-   "price": 195.96,
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000123/"

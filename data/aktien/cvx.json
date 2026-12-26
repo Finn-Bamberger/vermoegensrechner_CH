@@ -6,7 +6,7 @@
  "rank": 24,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:11:49Z",
+ "updated_at": "2026-12-26T00:52:02Z",
  "periodic_accs": [
   "0000093410-19-000029",
   "0000093410-19-000038",
@@ -3921,54 +3921,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-20",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 220250.0,
-   "price": 150.5122,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-20",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 37441.0,
-   "price": 151.3677,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-20",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 17309.0,
-   "price": 152.4329,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000110",
-   "date": "2025-11-20",
-   "name": "Moyo Dambisa F",
-   "role": "Director",
-   "code": "G",
-   "shares": 662.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000110/"
   }
  ]
 }

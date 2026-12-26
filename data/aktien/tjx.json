@@ -6,7 +6,7 @@
  "rank": 79,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0201",
- "updated_at": "2026-12-25T01:38:14Z",
+ "updated_at": "2026-12-26T01:22:14Z",
  "periodic_accs": [
   "0000109198-20-000004",
   "0000109198-20-000007",
@@ -1651,18 +1651,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312525291452/"
-  },
-  {
-   "acc": "0001193125-25-291460",
-   "date": "2025-11-20",
-   "name": "Herrman Ernie",
-   "role": "CEO & President",
-   "code": "S",
-   "shares": 30000.0,
-   "price": 148.8142,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/109198/000119312525291460/"
   }
  ]
 }

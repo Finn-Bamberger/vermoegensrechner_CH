@@ -6,7 +6,7 @@
  "rank": 51,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:14:47Z",
+ "updated_at": "2026-12-26T00:54:53Z",
  "periodic_accs": [
   "0000318154-18-000015",
   "0000318154-18-000022",
@@ -2195,54 +2195,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000006/"
-  },
-  {
-   "acc": "0000318154-25-000083",
-   "date": "2025-11-20",
-   "name": "Grygiel Nancy A.",
-   "role": "SVP & CCO",
-   "code": "M",
-   "shares": 1500.0,
-   "price": 177.46,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/"
-  },
-  {
-   "acc": "0000318154-25-000083",
-   "date": "2025-11-20",
-   "name": "Grygiel Nancy A.",
-   "role": "SVP & CCO",
-   "code": "S",
-   "shares": 1500.0,
-   "price": 337.2625,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/"
-  },
-  {
-   "acc": "0000318154-25-000083",
-   "date": "2025-11-20",
-   "name": "Grygiel Nancy A.",
-   "role": "SVP & CCO",
-   "code": "M",
-   "shares": 1639.0,
-   "price": 162.6,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/"
-  },
-  {
-   "acc": "0000318154-25-000083",
-   "date": "2025-11-20",
-   "name": "Grygiel Nancy A.",
-   "role": "SVP & CCO",
-   "code": "S",
-   "shares": 1639.0,
-   "price": 337.2625,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/"
   }
  ]
 }
