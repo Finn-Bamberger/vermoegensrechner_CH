@@ -6,7 +6,7 @@
  "rank": 89,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:49:26Z",
+ "updated_at": "2026-12-27T02:57:16Z",
  "periodic_accs": [
   "0001193125-17-335723",
   "0001193125-18-067079",
@@ -2886,30 +2886,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525311548/"
-  },
-  {
-   "acc": "0001213900-25-114198",
-   "date": "2025-11-21",
-   "name": "Blackstone Holdings IV GP Management (Delaware) L.P.",
-   "role": "10%-Aktionär",
-   "code": "P",
-   "shares": 192604.006,
-   "price": 25.96,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390025114198/"
-  },
-  {
-   "acc": "0001213900-25-114198",
-   "date": "2025-11-21",
-   "name": "Blackstone Holdings IV GP Management (Delaware) L.P.",
-   "role": "10%-Aktionär",
-   "code": "P",
-   "shares": 192604.006,
-   "price": 25.96,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390025114198/"
   }
  ]
 }

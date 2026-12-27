@@ -6,7 +6,7 @@
  "rank": 63,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0927",
- "updated_at": "2026-12-26T01:04:09Z",
+ "updated_at": "2026-12-27T02:27:56Z",
  "periodic_accs": [
   "0000804328-22-000021",
   "0000804328-23-000006",
@@ -4257,18 +4257,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000091/"
-  },
-  {
-   "acc": "0000804328-25-000090",
-   "date": "2025-11-21",
-   "name": "Grech Patricia Y",
-   "role": "SVP & CAO",
-   "code": "S",
-   "shares": 513.0,
-   "price": 160.95,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000090/"
   }
  ]
 }

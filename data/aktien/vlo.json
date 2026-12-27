@@ -6,7 +6,7 @@
  "rank": 88,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:48:21Z",
+ "updated_at": "2026-12-27T02:56:12Z",
  "periodic_accs": [
   "0001035002-13-000008",
   "0001035002-13-000037",
@@ -1573,30 +1573,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828025058001/"
-  },
-  {
-   "acc": "0001628280-25-053855",
-   "date": "2025-11-21",
-   "name": "Fraser Jason W.",
-   "role": "EVP & CFO",
-   "code": "G",
-   "shares": 4877.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828025053855/"
-  },
-  {
-   "acc": "0001628280-25-053855",
-   "date": "2025-11-21",
-   "name": "Fraser Jason W.",
-   "role": "EVP & CFO",
-   "code": "S",
-   "shares": 9933.0,
-   "price": 174.0199,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828025053855/"
   }
  ]
 }

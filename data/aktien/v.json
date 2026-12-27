@@ -6,7 +6,7 @@
  "rank": 16,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0930",
- "updated_at": "2026-12-25T01:11:15Z",
+ "updated_at": "2026-12-27T02:12:25Z",
  "periodic_accs": [
   "0001403161-16-000015",
   "0001403161-16-000022",
@@ -2300,30 +2300,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000115/"
-  },
-  {
-   "acc": "0001403161-25-000104",
-   "date": "2025-11-21",
-   "name": "Fabara Paul D",
-   "role": "CHIEF RISK & CLIENT SVCS OFC",
-   "code": "S",
-   "shares": 2172.0,
-   "price": 325.9287,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000104/"
-  },
-  {
-   "acc": "0001403161-25-000102",
-   "date": "2025-11-21",
-   "name": "Taneja Rajat",
-   "role": "PRESIDENT, TECHNOLOGY",
-   "code": "S",
-   "shares": 6305.0,
-   "price": 330.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000102/"
   }
  ]
 }

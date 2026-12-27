@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-26T00:54:30Z",
+ "updated_at": "2026-12-27T02:15:39Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -11743,66 +11743,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000317/"
-  },
-  {
-   "acc": "0001596532-25-000314",
-   "date": "2025-11-21",
-   "name": "Battles Kelly Bodnar",
-   "role": "Director",
-   "code": "S",
-   "shares": 22.0,
-   "price": 115.3,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000314/"
-  },
-  {
-   "acc": "0001596532-25-000314",
-   "date": "2025-11-21",
-   "name": "Battles Kelly Bodnar",
-   "role": "Director",
-   "code": "S",
-   "shares": 52.0,
-   "price": 116.2177,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000314/"
-  },
-  {
-   "acc": "0001596532-25-000314",
-   "date": "2025-11-21",
-   "name": "Battles Kelly Bodnar",
-   "role": "Director",
-   "code": "S",
-   "shares": 264.0,
-   "price": 116.9681,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000314/"
-  },
-  {
-   "acc": "0001596532-25-000314",
-   "date": "2025-11-21",
-   "name": "Battles Kelly Bodnar",
-   "role": "Director",
-   "code": "S",
-   "shares": 42.0,
-   "price": 118.3786,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000314/"
-  },
-  {
-   "acc": "0001596532-25-000314",
-   "date": "2025-11-21",
-   "name": "Battles Kelly Bodnar",
-   "role": "Director",
-   "code": "S",
-   "shares": 42.0,
-   "price": 119.1605,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000314/"
   }
  ]
 }

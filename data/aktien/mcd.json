@@ -6,7 +6,7 @@
  "rank": 72,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-26T01:13:53Z",
+ "updated_at": "2026-12-27T02:37:43Z",
  "periodic_accs": [
   "0000063908-17-000017",
   "0000063908-17-000025",
@@ -1771,30 +1771,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000070/"
-  },
-  {
-   "acc": "0000063908-25-000067",
-   "date": "2025-11-21",
-   "name": "Borden Ian Frederick",
-   "role": "EVP - CFO",
-   "code": "M",
-   "shares": 17134.0,
-   "price": 116.73,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000067/"
-  },
-  {
-   "acc": "0000063908-25-000067",
-   "date": "2025-11-21",
-   "name": "Borden Ian Frederick",
-   "role": "EVP - CFO",
-   "code": "S",
-   "shares": 17134.0,
-   "price": 310.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000067/"
   }
  ]
 }

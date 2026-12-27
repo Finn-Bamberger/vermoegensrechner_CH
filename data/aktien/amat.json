@@ -6,7 +6,7 @@
  "rank": 33,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1026",
- "updated_at": "2026-12-25T01:12:50Z",
+ "updated_at": "2026-12-27T02:14:00Z",
  "periodic_accs": [
   "0000006951-13-000017",
   "0000006951-13-000034",
@@ -2297,18 +2297,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025054205/"
-  },
-  {
-   "acc": "0001628280-26-001411",
-   "date": "2025-11-21",
-   "name": "Raja Prabu G.",
-   "role": "President, Semi. Products Grp.",
-   "code": "G",
-   "shares": 45.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026001411/"
   }
  ]
 }

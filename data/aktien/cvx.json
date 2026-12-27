@@ -6,7 +6,7 @@
  "rank": 24,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-26T00:52:02Z",
+ "updated_at": "2026-12-27T02:12:59Z",
  "periodic_accs": [
   "0000093410-19-000029",
   "0000093410-19-000038",
@@ -3861,66 +3861,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000145/"
-  },
-  {
-   "acc": "0000093410-25-000114",
-   "date": "2025-11-21",
-   "name": "GUSTAVSON JEFF B",
-   "role": "Vice President",
-   "code": "M",
-   "shares": 9325.0,
-   "price": 83.29,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000114/"
-  },
-  {
-   "acc": "0000093410-25-000114",
-   "date": "2025-11-21",
-   "name": "GUSTAVSON JEFF B",
-   "role": "Vice President",
-   "code": "S",
-   "shares": 9325.0,
-   "price": 150.2716,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000114/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-21",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 31076.0,
-   "price": 149.4779,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-21",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 226367.0,
-   "price": 150.1976,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
-  },
-  {
-   "acc": "0000093410-25-000112",
-   "date": "2025-11-21",
-   "name": "HESS JOHN B",
-   "role": "Director",
-   "code": "S",
-   "shares": 17557.0,
-   "price": 150.8494,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000112/"
   }
  ]
 }
