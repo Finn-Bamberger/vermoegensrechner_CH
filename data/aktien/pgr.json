@@ -6,7 +6,7 @@
  "rank": 93,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-25T01:53:52Z",
+ "updated_at": "2026-12-28T19:21:07Z",
  "periodic_accs": [
   "0000080661-22-000080",
   "0000080661-23-000006",
@@ -674,11 +674,23 @@
   "filed": "2026-11-02"
  },
  "quote": {
-  "price": 230.46,
-  "date": "2026-12-24",
+  "price": 231.421,
+  "date": "2026-12-28",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000080661-26-000402",
+   "date": "2026-12-22",
+   "name": "DAVIS CHARLES A",
+   "role": "Director",
+   "code": "G",
+   "shares": 131900.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000402/"
+  },
   {
    "acc": "0000080661-26-000400",
    "date": "2026-12-21",
