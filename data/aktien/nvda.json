@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-28T18:26:30Z",
+ "updated_at": "2026-12-29T02:01:54Z",
  "periodic_accs": [
   "0001045810-21-000010",
   "0001045810-21-000064",
@@ -825,6 +825,30 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001219888-26-000004",
+   "date": "2026-12-23",
+   "name": "HUDSON DAWN E",
+   "role": "Director",
+   "code": "G",
+   "shares": 35000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/"
+  },
+  {
+   "acc": "0001197649-26-000017",
+   "date": "2026-12-22",
+   "name": "HUANG JEN HSUN",
+   "role": "President and CEO",
+   "code": "G",
+   "shares": 933000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/"
+  },
   {
    "acc": "0001696841-26-000022",
    "date": "2026-12-14",
