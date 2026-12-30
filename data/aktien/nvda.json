@@ -6,7 +6,7 @@
  "rank": 1,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2026-12-29T22:59:29Z",
+ "updated_at": "2026-12-30T03:22:41Z",
  "periodic_accs": [
   "0001045810-21-000010",
   "0001045810-21-000064",
@@ -4112,30 +4112,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765225000009/"
-  },
-  {
-   "acc": "0001197652-25-000007",
-   "date": "2025-11-24",
-   "name": "SEAWELL A BROOKE",
-   "role": "Director",
-   "code": "G",
-   "shares": 520000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765225000007/"
-  },
-  {
-   "acc": "0001818224-25-000005",
-   "date": "2025-11-24",
-   "name": "Dabiri John",
-   "role": "Director",
-   "code": "S",
-   "shares": 626.0,
-   "price": 179.42,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822425000005/"
   }
  ]
 }

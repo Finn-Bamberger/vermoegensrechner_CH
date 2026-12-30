@@ -6,7 +6,7 @@
  "rank": 81,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:31:55Z",
+ "updated_at": "2026-12-30T03:29:14Z",
  "periodic_accs": [
   "0000012927-19-000030",
   "0000012927-19-000063",
@@ -1683,18 +1683,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520825009632/"
-  },
-  {
-   "acc": "0001225208-25-009455",
-   "date": "2025-11-24",
-   "name": "DEASY DANA S",
-   "role": "CIDO, SVP IDT&S",
-   "code": "P",
-   "shares": 554.0,
-   "price": 178.885,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520825009455/"
   }
  ]
 }

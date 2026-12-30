@@ -6,7 +6,7 @@
  "rank": 13,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-29T23:00:14Z",
+ "updated_at": "2026-12-30T03:23:24Z",
  "periodic_accs": [
   "0000002488-18-000068",
   "0000002488-18-000128",
@@ -5097,90 +5097,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000175/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 1250.0,
-   "price": 206.57,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 1344.0,
-   "price": 207.34,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 1415.0,
-   "price": 208.91,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 4898.0,
-   "price": 210.06,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 3273.0,
-   "price": 211.13,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 1900.0,
-   "price": 211.97,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
-  },
-  {
-   "acc": "0000002488-25-000173",
-   "date": "2025-11-24",
-   "name": "Hu Jean X.",
-   "role": "EVP, CFO and Treasurer",
-   "code": "S",
-   "shares": 426.0,
-   "price": 212.7,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000173/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 35,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0129",
- "updated_at": "2026-12-29T23:02:06Z",
+ "updated_at": "2026-12-30T03:25:06Z",
  "periodic_accs": [
   "0001571996-24-000036",
   "0001571996-24-000062",
@@ -37136,18 +37136,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525316035/"
-  },
-  {
-   "acc": "0002086800-25-000009",
-   "date": "2025-11-24",
-   "name": "Kennedy David Alan",
-   "role": "Chief Financial Officer",
-   "code": "A",
-   "shares": 23581.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000208680025000009/"
   }
  ]
 }

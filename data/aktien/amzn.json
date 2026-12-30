@@ -6,7 +6,7 @@
  "rank": 5,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T22:59:49Z",
+ "updated_at": "2026-12-30T03:23:03Z",
  "periodic_accs": [
   "0001018724-21-000004",
   "0001018724-21-000010",
@@ -3566,18 +3566,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600625000009/"
-  },
-  {
-   "acc": "0001557979-25-000003",
-   "date": "2025-11-24",
-   "name": "Zapolsky David",
-   "role": "Senior Vice President",
-   "code": "S",
-   "shares": 13570.0,
-   "price": 222.49,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797925000003/"
   }
  ]
 }

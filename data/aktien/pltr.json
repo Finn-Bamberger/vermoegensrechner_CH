@@ -6,7 +6,7 @@
  "rank": 22,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:00:55Z",
+ "updated_at": "2026-12-30T03:24:03Z",
  "periodic_accs": [
   "0000950123-21-010430",
   "0001193125-20-292177",
@@ -4976,114 +4976,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395225000007/"
-  },
-  {
-   "acc": "0001705189-25-000004",
-   "date": "2025-11-24",
-   "name": "Buckley Jeffrey",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 1252.0,
-   "price": 157.5,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518925000004/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 1800.0,
-   "price": 157.76,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 2300.0,
-   "price": 158.59,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 1974.0,
-   "price": 159.7017,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 4309.0,
-   "price": 160.7836,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 4393.0,
-   "price": 161.7513,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 6900.0,
-   "price": 162.6896,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 6016.0,
-   "price": 164.0388,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
-  },
-  {
-   "acc": "0001823923-25-000007",
-   "date": "2025-11-24",
-   "name": "Taylor Ryan D.",
-   "role": "See Remarks",
-   "code": "S",
-   "shares": 8356.0,
-   "price": 164.6724,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392325000007/"
   }
  ]
 }

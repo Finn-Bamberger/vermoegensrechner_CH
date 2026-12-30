@@ -6,7 +6,7 @@
  "rank": 23,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-29T23:00:57Z",
+ "updated_at": "2026-12-30T03:24:04Z",
  "periodic_accs": [
   "0000858877-20-000015",
   "0000858877-21-000004",
@@ -3443,30 +3443,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000194/"
-  },
-  {
-   "acc": "0000858877-25-000191",
-   "date": "2025-11-24",
-   "name": "Wong Maria Victoria",
-   "role": "SVP & Chief Acctg Officer",
-   "code": "S",
-   "shares": 9701.0,
-   "price": 76.3736,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000191/"
-  },
-  {
-   "acc": "0000858877-25-000191",
-   "date": "2025-11-24",
-   "name": "Wong Maria Victoria",
-   "role": "SVP & Chief Acctg Officer",
-   "code": "S",
-   "shares": 100.0,
-   "price": 76.86,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000191/"
   }
  ]
 }
