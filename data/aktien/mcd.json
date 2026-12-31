@@ -6,7 +6,7 @@
  "rank": 72,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-31T00:36:02Z",
+ "updated_at": "2026-12-31T15:17:03Z",
  "periodic_accs": [
   "0000063908-17-000017",
   "0000063908-17-000025",
@@ -788,6 +788,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001962944-26-000011",
+   "date": "2026-12-29",
+   "name": "Flatley Edith Morgan",
+   "role": "EVP - Global CMO",
+   "code": "S",
+   "shares": 1774.0,
+   "price": 290.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000196294426000011/"
+  },
   {
    "acc": "0001943551-26-000007",
    "date": "2026-11-13",
