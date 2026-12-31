@@ -6,7 +6,7 @@
  "rank": 7,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-30T03:23:09Z",
+ "updated_at": "2026-12-31T00:17:00Z",
  "periodic_accs": [
   "0001326801-24-000069",
   "0001326801-24-000081",
@@ -748,11 +748,71 @@
  ],
  "shares_outstanding": null,
  "quote": {
-  "price": 722.07,
-  "date": "2026-12-29",
+  "price": 705.19,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000950103-26-020033",
+   "date": "2026-12-28",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 837.0,
+   "price": 725.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/"
+  },
+  {
+   "acc": "0000950103-26-020033",
+   "date": "2026-12-28",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 725.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/"
+  },
+  {
+   "acc": "0000950103-26-020033",
+   "date": "2026-12-28",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 57.0,
+   "price": 725.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/"
+  },
+  {
+   "acc": "0000950103-26-020033",
+   "date": "2026-12-28",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 82.0,
+   "price": 725.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/"
+  },
+  {
+   "acc": "0000950103-26-020033",
+   "date": "2026-12-28",
+   "name": "Olivan Javier",
+   "role": "Chief Operating Officer",
+   "code": "S",
+   "shares": 408.0,
+   "price": 725.77,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/"
+  },
   {
    "acc": "0000950103-26-019780",
    "date": "2026-12-21",
@@ -7088,18 +7148,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015482/"
-  },
-  {
-   "acc": "0000950103-25-015372",
-   "date": "2025-11-25",
-   "name": "Newstead Jennifer",
-   "role": "Chief Legal Officer",
-   "code": "S",
-   "shares": 519.0,
-   "price": 624.14,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010325015372/"
   }
  ]
 }

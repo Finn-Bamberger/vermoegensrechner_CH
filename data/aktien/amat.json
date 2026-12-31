@@ -6,7 +6,7 @@
  "rank": 33,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1026",
- "updated_at": "2026-12-29T23:01:51Z",
+ "updated_at": "2026-12-31T00:19:08Z",
  "periodic_accs": [
   "0000006951-13-000017",
   "0000006951-13-000034",
@@ -865,8 +865,8 @@
   "filed": "2026-12-11"
  },
  "quote": {
-  "price": 298.04,
-  "date": "2026-12-29",
+  "price": 291.13,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2285,18 +2285,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025055159/"
-  },
-  {
-   "acc": "0001628280-25-054205",
-   "date": "2025-11-25",
-   "name": "Little Teri A.",
-   "role": "SVP, CLO",
-   "code": "S",
-   "shares": 4000.0,
-   "price": 238.2355,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025054205/"
   }
  ]
 }

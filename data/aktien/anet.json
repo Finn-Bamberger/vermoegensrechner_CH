@@ -6,7 +6,7 @@
  "rank": 48,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:03:15Z",
+ "updated_at": "2026-12-31T00:20:40Z",
  "periodic_accs": [
   "0001596532-22-000220",
   "0001596532-22-000294",
@@ -783,8 +783,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 232.72,
-  "date": "2026-12-29",
+  "price": 233.24,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -11659,90 +11659,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000320/"
-  },
-  {
-   "acc": "0001596532-25-000318",
-   "date": "2025-11-25",
-   "name": "Ullal Jayshree",
-   "role": "CEO and Chairperson",
-   "code": "S",
-   "shares": 2400.0,
-   "price": 123.198,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000318/"
-  },
-  {
-   "acc": "0001596532-25-000318",
-   "date": "2025-11-25",
-   "name": "Ullal Jayshree",
-   "role": "CEO and Chairperson",
-   "code": "S",
-   "shares": 8100.0,
-   "price": 124.0545,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000318/"
-  },
-  {
-   "acc": "0001596532-25-000318",
-   "date": "2025-11-25",
-   "name": "Ullal Jayshree",
-   "role": "CEO and Chairperson",
-   "code": "S",
-   "shares": 12742.0,
-   "price": 125.0603,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000318/"
-  },
-  {
-   "acc": "0001596532-25-000318",
-   "date": "2025-11-25",
-   "name": "Ullal Jayshree",
-   "role": "CEO and Chairperson",
-   "code": "S",
-   "shares": 800.0,
-   "price": 125.6238,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000318/"
-  },
-  {
-   "acc": "0001596532-25-000317",
-   "date": "2025-11-25",
-   "name": "Duda Kenneth",
-   "role": "President and CTO",
-   "code": "J",
-   "shares": 79074.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000317/"
-  },
-  {
-   "acc": "0001596532-25-000317",
-   "date": "2025-11-25",
-   "name": "Duda Kenneth",
-   "role": "President and CTO",
-   "code": "J",
-   "shares": 79074.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000317/"
-  },
-  {
-   "acc": "0001596532-25-000317",
-   "date": "2025-11-25",
-   "name": "Duda Kenneth",
-   "role": "President and CTO",
-   "code": "J",
-   "shares": 158148.0,
-   "price": 0.0,
-   "ad": "A",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000317/"
   }
  ]
 }

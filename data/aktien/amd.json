@@ -6,7 +6,7 @@
  "rank": 13,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1226",
- "updated_at": "2026-12-30T03:23:24Z",
+ "updated_at": "2026-12-31T00:17:20Z",
  "periodic_accs": [
   "0000002488-18-000068",
   "0000002488-18-000128",
@@ -845,8 +845,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 476.95,
-  "date": "2026-12-29",
+  "price": 473.05,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -5085,18 +5085,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000177/"
-  },
-  {
-   "acc": "0000002488-25-000175",
-   "date": "2025-11-25",
-   "name": "Su Lisa T",
-   "role": "Chair, President & CEO",
-   "code": "G",
-   "shares": 40000.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000175/"
   }
  ]
 }

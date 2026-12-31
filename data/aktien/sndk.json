@@ -6,7 +6,7 @@
  "rank": 57,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0702",
- "updated_at": "2026-12-29T23:05:16Z",
+ "updated_at": "2026-12-31T00:21:47Z",
  "periodic_accs": [
   "0001628280-25-050698",
   "0001628280-26-004407",
@@ -449,8 +449,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 86.52,
-  "date": "2026-12-29",
+  "price": 85.55,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2469,42 +2469,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000124264825000003/"
-  },
-  {
-   "acc": "0001363249-25-000133",
-   "date": "2025-11-25",
-   "name": "Shek Bernard",
-   "role": "Chief Legal Officer & Secty",
-   "code": "F",
-   "shares": 211.0,
-   "price": 220.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000133/"
-  },
-  {
-   "acc": "0001363249-25-000132",
-   "date": "2025-11-25",
-   "name": "Goeckeler David",
-   "role": "Chief Executive Officer",
-   "code": "F",
-   "shares": 1569.0,
-   "price": 220.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000132/"
-  },
-  {
-   "acc": "0001363249-25-000131",
-   "date": "2025-11-25",
-   "name": "Ilkbahar Alper",
-   "role": "EVP, Chief Technology Officer",
-   "code": "F",
-   "shares": 653.0,
-   "price": 220.5,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000136324925000131/"
   }
  ]
 }

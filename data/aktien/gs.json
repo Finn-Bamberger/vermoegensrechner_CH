@@ -6,7 +6,7 @@
  "rank": 43,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:02:45Z",
+ "updated_at": "2026-12-31T00:20:07Z",
  "periodic_accs": [
   "0000886982-26-000091",
   "0000886982-26-000118",
@@ -528,8 +528,8 @@
   "filed": "2026-11-02"
  },
  "quote": {
-  "price": 813.62,
-  "date": "2026-12-29",
+  "price": 803.22,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4192,18 +4192,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526077683/"
-  },
-  {
-   "acc": "0001517277-25-000014",
-   "date": "2025-11-25",
-   "name": "ROGERS JOHN F.W.",
-   "role": "Executive Vice President",
-   "code": "G",
-   "shares": 1265.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/886982/000151727725000014/"
   }
  ]
 }

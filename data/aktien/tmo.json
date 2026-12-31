@@ -6,7 +6,7 @@
  "rank": 47,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:03:07Z",
+ "updated_at": "2026-12-31T00:20:31Z",
  "periodic_accs": [
   "0000097745-19-000049",
   "0000097745-20-000009",
@@ -764,8 +764,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 729.65,
-  "date": "2026-12-29",
+  "price": 724.79,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -4140,54 +4140,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000175/"
-  },
-  {
-   "acc": "0000097745-25-000172",
-   "date": "2025-11-25",
-   "name": "Shafer Michael D",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 8475.0,
-   "price": 253.99,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000172/"
-  },
-  {
-   "acc": "0000097745-25-000172",
-   "date": "2025-11-25",
-   "name": "Shafer Michael D",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 8475.0,
-   "price": 600.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000172/"
-  },
-  {
-   "acc": "0000097745-25-000172",
-   "date": "2025-11-25",
-   "name": "Shafer Michael D",
-   "role": "Executive Vice President",
-   "code": "M",
-   "shares": 2250.0,
-   "price": 294.02,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000172/"
-  },
-  {
-   "acc": "0000097745-25-000172",
-   "date": "2025-11-25",
-   "name": "Shafer Michael D",
-   "role": "Executive Vice President",
-   "code": "S",
-   "shares": 2250.0,
-   "price": 600.0,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000172/"
   }
  ]
 }

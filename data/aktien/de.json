@@ -6,7 +6,7 @@
  "rank": 66,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1101",
- "updated_at": "2026-12-29T23:15:00Z",
+ "updated_at": "2026-12-31T00:29:31Z",
  "periodic_accs": [
   "0001047469-15-009300",
   "0001047469-16-009947",
@@ -755,8 +755,8 @@
   "filed": "2026-12-17"
  },
  "quote": {
-  "price": 636.11,
-  "date": "2026-12-29",
+  "price": 627.68,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -2307,30 +2307,6 @@
    "ad": "A",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000210013425000007/"
-  },
-  {
-   "acc": "0001556144-25-000005",
-   "date": "2025-11-25",
-   "name": "May John C II",
-   "role": "Chairman & CEO",
-   "code": "M",
-   "shares": 11106.0,
-   "price": 254.83,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155614425000005/"
-  },
-  {
-   "acc": "0001556144-25-000005",
-   "date": "2025-11-25",
-   "name": "May John C II",
-   "role": "Chairman & CEO",
-   "code": "S",
-   "shares": 11106.0,
-   "price": 500.08,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/315189/000155614425000005/"
   }
  ]
 }

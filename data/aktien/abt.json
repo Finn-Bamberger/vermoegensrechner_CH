@@ -6,7 +6,7 @@
  "rank": 64,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-29T23:12:51Z",
+ "updated_at": "2026-12-31T00:27:21Z",
  "periodic_accs": [
   "0001047469-19-000624",
   "0001104659-18-048736",
@@ -811,8 +811,8 @@
   "filed": "2026-11-04"
  },
  "quote": {
-  "price": 106.98,
-  "date": "2026-12-29",
+  "price": 111.44,
+  "date": "2026-12-30",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1619,18 +1619,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056425000009/"
-  },
-  {
-   "acc": "0002058129-25-000009",
-   "date": "2025-11-25",
-   "name": "Shroff Eric",
-   "role": "Senior Vice President",
-   "code": "S",
-   "shares": 1586.0,
-   "price": 128.0218,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1800/000205812925000009/"
   }
  ]
 }
