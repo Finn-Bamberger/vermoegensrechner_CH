@@ -6,7 +6,7 @@
  "rank": 58,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1031",
- "updated_at": "2026-12-31T00:21:48Z",
+ "updated_at": "2026-12-31T21:33:26Z",
  "periodic_accs": [
   "0000006281-19-000089",
   "0000006281-19-000115",
@@ -813,6 +813,30 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0001589827-26-000005",
+   "date": "2026-12-29",
+   "name": "Frank Edward H.",
+   "role": "Director",
+   "code": "G",
+   "shares": 3000.0,
+   "price": 0.0,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000158982726000005/"
+  },
+  {
+   "acc": "0002009110-26-000017",
+   "date": "2026-12-29",
+   "name": "Puccio Richard C Jr",
+   "role": "Chief Financial Officer",
+   "code": "S",
+   "shares": 1500.0,
+   "price": 356.81,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000200911026000017/"
+  },
   {
    "acc": "0002169531-26-000002",
    "date": "2026-12-21",

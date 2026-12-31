@@ -6,7 +6,7 @@
  "rank": 30,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-31T00:18:55Z",
+ "updated_at": "2026-12-31T21:30:41Z",
  "periodic_accs": [
   "0000070858-26-000157",
   "0000070858-26-000249",
@@ -454,6 +454,54 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0000070858-26-000629",
+   "date": "2026-12-30",
+   "name": "BANK OF AMERICA CORP /DE/",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 3519.0,
+   "price": 8.84,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/"
+  },
+  {
+   "acc": "0000070858-26-000629",
+   "date": "2026-12-30",
+   "name": "BANK OF AMERICA CORP /DE/",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 1.0,
+   "price": 8.84,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/"
+  },
+  {
+   "acc": "0000070858-26-000629",
+   "date": "2026-12-30",
+   "name": "BANK OF AMERICA CORP /DE/",
+   "role": "10%-Aktionär",
+   "code": "P",
+   "shares": 1480.0,
+   "price": 8.84,
+   "ad": "A",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/"
+  },
+  {
+   "acc": "0000070858-26-000629",
+   "date": "2026-12-29",
+   "name": "BANK OF AMERICA CORP /DE/",
+   "role": "10%-Aktionär",
+   "code": "S",
+   "shares": 5000.0,
+   "price": 8.91,
+   "ad": "D",
+   "plan_10b5_1": false,
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/"
+  },
   {
    "acc": "0000070858-26-000627",
    "date": "2026-12-15",
