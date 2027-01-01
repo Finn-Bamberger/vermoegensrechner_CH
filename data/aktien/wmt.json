@@ -6,7 +6,7 @@
  "rank": 14,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0131",
- "updated_at": "2027-01-01T02:01:17Z",
+ "updated_at": "2027-01-01T09:37:39Z",
  "periodic_accs": [
   "0000104169-23-000097",
   "0000104169-23-000132",
@@ -728,6 +728,18 @@
   "source": "Yahoo Finance"
  },
  "insiders": [
+  {
+   "acc": "0002058309-26-000025",
+   "date": "2026-12-29",
+   "name": "Dallaire Seth",
+   "role": "Executive Vice President",
+   "code": "S",
+   "shares": 1150.0,
+   "price": 124.0,
+   "ad": "D",
+   "plan_10b5_1": true,
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000025/"
+  },
   {
    "acc": "0001992808-26-000032",
    "date": "2026-12-17",
