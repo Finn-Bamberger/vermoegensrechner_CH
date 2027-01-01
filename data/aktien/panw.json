@@ -6,7 +6,7 @@
  "rank": 38,
  "source": "SEC EDGAR",
  "fiscal_year_end": "0731",
- "updated_at": "2026-12-31T00:19:34Z",
+ "updated_at": "2027-01-01T02:03:28Z",
  "periodic_accs": [
   "0001327567-20-000007",
   "0001327567-20-000017",
@@ -819,8 +819,8 @@
   "filed": "2026-11-19"
  },
  "quote": {
-  "price": 522.92,
-  "date": "2026-12-30",
+  "price": 514.17,
+  "date": "2026-12-31",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3679,18 +3679,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525305332/"
-  },
-  {
-   "acc": "0001193125-25-303942",
-   "date": "2025-11-26",
-   "name": "Golechha Dipak",
-   "role": "EVP, Chief Financial Officer",
-   "code": "G",
-   "shares": 2500.0,
-   "price": 0.0,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525303942/"
   }
  ]
 }

@@ -6,7 +6,7 @@
  "rank": 56,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-31T00:21:43Z",
+ "updated_at": "2027-01-01T02:14:36Z",
  "periodic_accs": [
   "0001104659-14-076813",
   "0001104659-15-012575",
@@ -828,8 +828,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 77.75,
-  "date": "2026-12-30",
+  "price": 76.04,
+  "date": "2026-12-31",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -1648,18 +1648,6 @@
    "ad": "D",
    "plan_10b5_1": false,
    "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925117696/"
-  },
-  {
-   "acc": "0001104659-25-117307",
-   "date": "2025-11-26",
-   "name": "Lampo Craig A",
-   "role": "SR VP & CFO",
-   "code": "G",
-   "shares": 40000.0,
-   "price": null,
-   "ad": "D",
-   "plan_10b5_1": false,
-   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925117307/"
   }
  ]
 }

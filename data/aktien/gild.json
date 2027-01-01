@@ -6,7 +6,7 @@
  "rank": 60,
  "source": "SEC EDGAR",
  "fiscal_year_end": "1231",
- "updated_at": "2026-12-31T00:22:54Z",
+ "updated_at": "2027-01-01T02:18:47Z",
  "periodic_accs": [
   "0000882095-18-000022",
   "0000882095-18-000029",
@@ -783,8 +783,8 @@
   "filed": "2026-10-30"
  },
  "quote": {
-  "price": 164.59,
-  "date": "2026-12-30",
+  "price": 163.84,
+  "date": "2026-12-31",
   "source": "Yahoo Finance"
  },
  "insiders": [
@@ -3223,30 +3223,6 @@
    "ad": "D",
    "plan_10b5_1": true,
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000163864325000013/"
-  },
-  {
-   "acc": "0001629885-25-000005",
-   "date": "2025-11-26",
-   "name": "Kramer Kelly A.",
-   "role": "Director",
-   "code": "M",
-   "shares": 2806.0,
-   "price": 81.0,
-   "ad": "A",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000162988525000005/"
-  },
-  {
-   "acc": "0001629885-25-000005",
-   "date": "2025-11-26",
-   "name": "Kramer Kelly A.",
-   "role": "Director",
-   "code": "S",
-   "shares": 2806.0,
-   "price": 127.11,
-   "ad": "D",
-   "plan_10b5_1": true,
-   "url": "https://www.sec.gov/Archives/edgar/data/882095/000162988525000005/"
   }
  ]
 }
